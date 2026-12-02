@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <title>SmartPicTools - Fast, Private In-Browser Image, Exam &amp; PDF Suite</title>
+    <meta name="description" content="SmartPicTools is a free, private, client-side web studio for exact KB image compression, 300 DPI passport photos, photo-signature joining, multi-format conversion, and native vector PDF editing.">
+    <meta name="keywords" content="smartpictools, client side image tools, compress image to 20kb 50kb, passport size photo maker 300 dpi, photo and signature joiner, add name date on photo, crop pdf searchable text, split pdf online, convert image format">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <meta name="theme-color" content="#6366f1">
+    <link rel="canonical" href="https://smartpictools.in/">
+    
+    <!-- GOOGLE SEARCH CONSOLE & ADSENSE -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartpictools.in/">
+    <meta property="og:title" content="SmartPicTools - Fast, Private In-Browser Image &amp; PDF Suite">
+    <meta property="og:description" content="Free client-side image optimization, official exam photo preparation, and native vector PDF utility suite.">
+    <meta property="og:site_name" content="SmartPicTools">
+
+    <!-- SCHEMA MARKUP (E-E-A-T & INR CONSISTENT) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://smartpictools.in/#website",
+          "url": "https://smartpictools.in/",
+          "name": "SmartPicTools",
+          "alternateName": ["SmartPic Tools", "smartpictools.in"],
+          "description": "Free, private client-side image optimization, official exam photo preparation, and native PDF utility suite.",
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://smartpictools.in/#organization",
+          "name": "SmartPicTools",
+          "url": "https://smartpictools.in/",
+          "email": "support@smartpictools.in",
+          "founder": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://smartpictools.in/favicon.png",
+            "caption": "SmartPicTools Logo"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://smartpictools.in/#application",
+          "name": "SmartPicTools Browser Suite",
+          "url": "https://smartpictools.in/",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "description": "Client-side web suite to compress images to exact KB, create 300 DPI passport sheets, combine photos & signatures, convert image formats, and edit vector PDFs locally.",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        }
+      ]
+    }
+    </script>
+
+    <!-- HIGH-RES FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- TAILWIND & FONTS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        
+        /* 3D Card Tilt System */
+        .tilt-perspective-wrap { perspective: 1000px; }
+        .tilt-inner-card {
+            transform-style: preserve-3d;
+            transition: transform 0.08s ease-out;
+            will-change: transform;
+        }
+        .tilt-inner-card.is-resetting {
+            transition: transform 0.4s ease-out;
+        }
+        .tilt-layer-depth { transform: translateZ(28px); }
+        .tilt-layer-subtle { transform: translateZ(14px); }
+
+        /* Motion Animations */
+        @keyframes floatOrb {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.08); }
+        }
+        .motion-orb { animation: floatOrb 8s ease-in-out infinite; }
+
+        .motion-ring {
+            stroke-dasharray: 251;
+            stroke-dashoffset: 65;
+            transition: stroke-dashoffset 0.8s ease;
+        }
+
+        @keyframes dashMove {
+            to { stroke-dashoffset: -40; }
+        }
+        .anim-pipeline-dash {
+            stroke-dasharray: 8 6;
+            animation: dashMove 1.6s linear infinite;
+        }
+
+        @keyframes miniTap {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(0.92); }
+        }
+        .anim-mini-tap { animation: miniTap 2s ease-in-out infinite; }
+
+        @keyframes fileDrop {
+            0%, 100% { transform: translateY(-4px); }
+            50% { transform: translateY(4px); }
+        }
+        .anim-file-drop { animation: fileDrop 2.2s ease-in-out infinite; }
+
+        @keyframes sliderBarAnim {
+            0%, 100% { width: 35%; }
+            50% { width: 78%; }
+        }
+        .anim-slider-bar { animation: sliderBarAnim 2.6s ease-in-out infinite; }
+
+        @keyframes sliderKnobAnim {
+            0%, 100% { left: 32%; }
+            50% { left: 75%; }
+        }
+        .anim-slider-knob { animation: sliderKnobAnim 2.6s ease-in-out infinite; }
+
+        @keyframes downArrow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(3px); }
+        }
+        .anim-download-arrow { animation: downArrow 1.6s ease-in-out infinite; }
+
+        /* Step Card Highlight */
+        .step-motion-card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid #1e293b;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .step-motion-card.is-active {
+            border-color: #6366f1;
+            background: rgba(30, 41, 59, 0.95);
+            box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.35);
+            transform: translateY(-4px);
+        }
+        .step-motion-card.step-final.is-active {
+            border-color: #10b981;
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.35);
+        }
+
+        /* Scroll Reveal System */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-up.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- ============================================== -->
+    <!-- 1. RESPONSIVE HEADER                           -->
+    <!-- ============================================== -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
+            
+            <!-- Brand Logo -->
+            <a href="/" class="flex items-center gap-2.5 group flex-shrink-0">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center text-white text-base sm:text-lg shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    ⚡
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Browser Studio</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-5 lg:gap-6 text-xs sm:text-sm font-semibold text-slate-300" aria-label="Main Navigation">
+                <a href="#tools-section" class="text-indigo-400 font-bold hover:underline transition">All Tools ↓</a>
+                <a href="/about" class="hover:text-white transition">About Us</a>
+                <a href="/privacy" class="hover:text-white transition">Privacy Policy</a>
+                <a href="/terms" class="hover:text-white transition">Terms of Service</a>
+                <a href="/disclaimer" class="hover:text-white transition">Legal Disclaimer</a>
+                <a href="/contact" class="hover:text-white transition">Contact Us</a>
+            </nav>
+
+            <!-- Mobile Actions -->
+            <div class="flex md:hidden items-center gap-2">
+                <a href="#tools-section" class="px-3 py-1.5 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold">
+                    Tools ↓
+                </a>
+                <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" class="w-9 h-9 rounded-xl border border-slate-700 bg-slate-900 text-white flex items-center justify-center hover:border-indigo-500 transition">
+                    <svg id="icon-hamburger" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <nav id="mobile-nav-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900/95 px-4 py-3 space-y-1 shadow-2xl backdrop-blur-xl" aria-label="Mobile Navigation">
+            <a href="#tools-section" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-bold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20">Browse All Tools ↓</a>
+            <a href="/about" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800">About Us</a>
+            <a href="/privacy" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800">Privacy Policy</a>
+            <a href="/terms" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800">Terms of Service</a>
+            <a href="/disclaimer" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800">Legal Disclaimer</a>
+            <a href="/contact" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- ============================================== -->
+    <!-- 2. HERO WITH 3D TILT & QUICK SHORTCUTS         -->
+    <!-- ============================================== -->
+    <section class="border-b border-slate-800/80 relative overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900/60 to-slate-950">
+        <div class="absolute -top-24 right-8 w-80 h-80 rounded-full bg-indigo-600/15 blur-3xl motion-orb pointer-events-none"></div>
+        <div class="absolute bottom-0 left-6 w-72 h-72 rounded-full bg-purple-600/15 blur-3xl motion-orb pointer-events-none" style="animation-delay: -4s;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 relative z-10" id="hero-tilt-area">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- LEFT: Headline + Action + Quick Shortcuts -->
+                <div class="lg:col-span-6 space-y-5 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-400">Privacy-First Browser Engineering</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-[1.14]">
+                        Smart, Private Image &amp; PDF Processing — <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Built for Everyday Speed.</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        SmartPicTools replaces bloated desktop software and risky cloud upload websites with a complete suite of focused browser-native utilities. Compress exam photos to exact KB, print 300 DPI passport sheets, edit vector PDFs, and convert modern image formats directly on your device.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+                        <a href="#tools-section" class="px-6 py-3.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white shadow-lg shadow-indigo-500/30 transition active:scale-95 inline-flex items-center gap-2">
+                            <span>Browse All Tools</span>
+                            <span>↓</span>
+                        </a>
+                        <a href="#how-to-use" class="px-6 py-3.5 rounded-2xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-200 border border-slate-700 hover:border-indigo-500 hover:text-white transition shadow-sm">
+                            See How It Works
+                        </a>
+                    </div>
+
+                    <!-- Quick-Launch Popular Tool Shortcuts -->
+                    <div class="pt-1">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 block mb-2">Popular Quick-Launch:</span>
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                            <a href="/compress-image" class="px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-indigo-500 text-[11px] font-bold text-slate-300 hover:text-white transition shadow-sm">
+                                ⚡ Image Compressor
+                            </a>
+                            <a href="/passport-photo-maker" class="px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-indigo-500 text-[11px] font-bold text-slate-300 hover:text-white transition shadow-sm">
+                                👤 Passport Photo
+                            </a>
+                            <a href="/crop-pdf" class="px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-indigo-500 text-[11px] font-bold text-slate-300 hover:text-white transition shadow-sm">
+                                ✂️ Crop PDF
+                            </a>
+                            <a href="/image-to-pdf" class="px-3 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-indigo-500 text-[11px] font-bold text-slate-300 hover:text-white transition shadow-sm">
+                                📄 Image to PDF
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs font-semibold text-slate-400">
+                        <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-black">✓</span> Free With No Watermarks</span>
+                        <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-black">✓</span> Zero Account Required</span>
+                        <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-black">✓</span> Zero Permanent Storage</span>
+                    </div>
+                </div>
+
+                <!-- RIGHT: 3D Mouse Tilt Studio Preview -->
+                <div class="lg:col-span-6 flex items-center justify-center relative">
+                    <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-700 shadow-xl absolute -top-4 -left-4 z-20">
+                        <span class="w-2 h-2 rounded-full bg-indigo-400"></span>
+                        <span class="text-[11px] font-extrabold text-white">4.8MB ➔ 42KB</span>
+                    </div>
+
+                    <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-700 shadow-xl absolute -top-5 right-2 z-20">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                        <span class="text-[11px] font-extrabold text-white">300 DPI Studio</span>
+                    </div>
+
+                    <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-700 shadow-xl absolute -bottom-4 right-0 z-20">
+                        <span class="text-xs">🔒</span>
+                        <span class="text-[11px] font-extrabold text-white">In-Browser RAM</span>
+                    </div>
+
+                    <div class="tilt-perspective-wrap relative w-full max-w-md">
+                        <div id="hero-3d-card" class="tilt-inner-card bg-slate-900/90 rounded-3xl border border-slate-800 shadow-2xl p-6 space-y-5 backdrop-blur-xl">
+                            <div class="flex items-center justify-between tilt-layer-subtle">
+                                <div>
+                                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-400">SmartPicTools Core Engine</span>
+                                    <h2 class="text-base font-extrabold text-white mt-0.5">Local Client-Side Studio</h2>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-extrabold">● Active in RAM</span>
+                            </div>
+
+                            <div class="flex items-center gap-5 bg-slate-950/80 border border-slate-800 rounded-2xl p-4 tilt-layer-depth">
+                                <div class="relative w-24 h-24 flex-shrink-0 flex items-center justify-center">
+                                    <svg class="w-24 h-24 -rotate-90" viewBox="0 0 100 100">
+                                        <circle cx="50" cy="50" r="40" fill="none" stroke="#1e293b" stroke-width="9"/>
+                                        <circle cx="50" cy="50" r="40" fill="none" stroke="url(#indigoGrad)" stroke-width="9" stroke-linecap="round" class="motion-ring"/>
+                                        <defs>
+                                            <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#818cf8"/>
+                                                <stop offset="50%" stop-color="#6366f1"/>
+                                                <stop offset="100%" stop-color="#a855f7"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                                        <span class="text-base font-extrabold text-white leading-none">
+                                            -<span class="count-up" data-target="90">90</span>%
+                                        </span>
+                                        <span class="text-[9px] font-bold text-slate-400 mt-0.5">File Weight</span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2 flex-1">
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="font-semibold text-slate-400">Exact KB Target</span>
+                                        <span class="font-extrabold text-white">20KB / 50KB</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="font-semibold text-slate-400">Print Resolution</span>
+                                        <span class="font-extrabold text-indigo-400">
+                                            <span class="count-up" data-target="300">300</span> DPI HD
+                                        </span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="font-semibold text-slate-400">Engine Latency</span>
+                                        <span class="font-extrabold text-emerald-400">
+                                            ~<span class="count-up-decimal" data-target="0.18">0.18</span>s
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-2.5 text-center tilt-layer-subtle">
+                                <div class="rounded-xl bg-slate-950 border border-slate-800 p-2.5 flex flex-col items-center">
+                                    <span class="w-7 h-7 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-xs mb-1">👤</span>
+                                    <span class="text-[10px] font-bold text-slate-200">Photo &amp; Exam</span>
+                                </div>
+                                <div class="rounded-xl bg-slate-950 border border-slate-800 p-2.5 flex flex-col items-center">
+                                    <span class="w-7 h-7 rounded-lg bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-xs mb-1">📄</span>
+                                    <span class="text-[10px] font-bold text-slate-200">Vector PDF</span>
+                                </div>
+                                <div class="rounded-xl bg-slate-950 border border-slate-800 p-2.5 flex flex-col items-center">
+                                    <span class="w-7 h-7 rounded-lg bg-pink-500/10 border border-pink-500/20 text-pink-400 flex items-center justify-center text-xs mb-1">🔄</span>
+                                    <span class="text-[10px] font-bold text-slate-200">10 Formats</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 3. ALL SMARTPICTOOLS UTILITIES GRID            -->
+    <!-- ============================================== -->
+    <section id="tools-section" class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-14 sm:py-18 space-y-7">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-800">
+            <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Complete Suite</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mt-2">All Professional Utilities</h2>
+                <p class="text-xs text-slate-400 mt-0.5">Click any tool card below to launch directly in your browser with zero permanent file storage.</p>
+            </div>
+
+            <div class="relative w-full sm:w-80">
+                <input type="text" id="tool-search-input" oninput="filterToolsLive(this.value)" placeholder="Search tools (e.g. 20kb, pdf, passport)..." class="w-full bg-slate-900 border border-slate-700 focus:border-indigo-500 rounded-xl pl-4 pr-9 py-2.5 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none transition shadow-inner">
+                <button type="button" id="search-clear-btn" onclick="clearToolSearch()" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-slate-800 hover:bg-indigo-600 text-slate-300 hover:text-white text-[10px] font-bold flex items-center justify-center transition">
+                    ✕
+                </button>
+            </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="setCategoryFilter('all')" data-cat="all" class="cat-pill bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow-sm">All Tools</button>
+                <button type="button" onclick="setCategoryFilter('photo')" data-cat="photo" class="cat-pill bg-slate-900 text-slate-300 hover:text-indigo-400 border border-slate-800 px-4 py-2 rounded-xl text-xs font-bold transition">Photo &amp; Exam</button>
+                <button type="button" onclick="setCategoryFilter('pdf')" data-cat="pdf" class="cat-pill bg-slate-900 text-slate-300 hover:text-indigo-400 border border-slate-800 px-4 py-2 rounded-xl text-xs font-bold transition">PDF Suite</button>
+                <button type="button" onclick="setCategoryFilter('converter')" data-cat="converter" class="cat-pill bg-slate-900 text-slate-300 hover:text-indigo-400 border border-slate-800 px-4 py-2 rounded-xl text-xs font-bold transition">Converters</button>
+                <button type="button" onclick="setCategoryFilter('utility')" data-cat="utility" class="cat-pill bg-slate-900 text-slate-300 hover:text-indigo-400 border border-slate-800 px-4 py-2 rounded-xl text-xs font-bold transition">Utilities</button>
+            </div>
+            <span id="visible-tools-counter" class="text-xs font-semibold text-slate-400">Showing all tools</span>
+        </div>
+
+        <!-- Static Tool Cards Grid (Pure Standalone Suite) -->
+        <div id="tools-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 py-2">
+
+            <!-- 1. Compress Image -->
+            <a href="/compress-image" data-cat="photo" data-keys="compress image 20kb 50kb 100kb shrink size exam signature photo target kb" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">⚡</div>
+                        <span class="text-[11px] font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full border border-indigo-500/20">Exact KB</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Exact KB Image Compressor</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Target exact file weights (20KB, 50KB, 100KB, 200KB) with live preview and batch ZIP compilation.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 2. Passport Photo Maker -->
+            <a href="/passport-photo-maker" data-cat="photo" data-keys="passport photo maker ssc upsc visa 3.5x4.5 2x2 sheet print a4 4x6 300 dpi" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">👤</div>
+                        <span class="text-[11px] font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">300 DPI</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Passport Photo Maker</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">3.5×4.5cm, 2×2 Visa &amp; 4×6 / A4 printable studio sheets with zero-gap single-cut borders.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 3. Photo & Signature Joiner -->
+            <a href="/photo-signature-joiner" data-cat="photo" data-keys="photo signature joiner ssc up police merge sign 80 20 under 50kb exam" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">🪪</div>
+                        <span class="text-[11px] font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full border border-indigo-500/20">Exam Standard</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Photo &amp; Signature Joiner</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Combine photo &amp; signature in 80/20 ratio with automatic paper tone blending under 50KB.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 4. Add Name & Date on Photo -->
+            <a href="/add-name-date-on-photo" data-cat="photo" data-keys="add name date photo dop dob ssc police passport admit card dop strip" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">📅</div>
+                        <span class="text-[11px] font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full border border-amber-500/20">DOP Maker</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Add Name &amp; Date on Photo</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Print candidate name &amp; Date of Photo (DOP) on official 300 DPI high-contrast bottom strip.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 5. Crop Image Aspect Ratios -->
+            <a href="/crop-image" data-cat="photo" data-keys="crop image aspect ratio square horizontal vertical portrait 1:1 16:9 9:16 4:5 freeform clamp" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">✂️</div>
+                        <span class="text-[11px] font-bold text-purple-400 bg-purple-500/10 px-2.5 py-1 rounded-full border border-purple-500/20">Lossless Clamp</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Crop Image Aspect Ratios</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Freeform drag or 1:1, 16:9, 9:16 &amp; 4:5 geometric templates with boundary clamping.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 6. Resize Image Dimensions -->
+            <a href="/resize-image" data-cat="photo" data-keys="resize image dimensions pixel width height 200x230 140x60 1000x1000 ibps banking catalog" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-500/10 text-blue-400 border border-blue-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">📐</div>
+                        <span class="text-[11px] font-bold text-blue-400 bg-blue-500/10 px-2.5 py-1 rounded-full border border-blue-500/20">Exact Pixels</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Resize Image Dimensions</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Exact pixel scaling (200×230, 140×60, 1000×1000) with proportion lock and live canvas scale.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 7. Image to PDF Maker -->
+            <a href="/image-to-pdf" data-cat="pdf" data-keys="image to pdf maker merge photo jpg png a4 zero border edge fit tiff svg heic" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">📄</div>
+                        <span class="text-[11px] font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full border border-amber-500/20">0% Margin</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Image to PDF Maker</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Merge JPG, PNG, SVG, TIFF &amp; HEIC into edge-to-edge or standard A4 PDF documents.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 8. Crop PDF & Shipping Labels -->
+            <a href="/crop-pdf" data-cat="pdf" data-keys="crop pdf shipping label 4x6 thermal barcode trim searchable ctrl+f" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">✂️</div>
+                        <span class="text-[11px] font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">Ctrl+F Safe</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Crop PDF &amp; Shipping Labels</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Trim white margins or crop bulk A4 slips to 4×6 thermal roll format with 100% sharp barcodes.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 9. Split & Extract PDF Pages -->
+            <a href="/split-pdf" data-cat="pdf" data-keys="split pdf extract separate pages zip ctrl+f bulk invoices" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-rose-500/10 text-rose-400 border border-rose-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">📑</div>
+                        <span class="text-[11px] font-bold text-rose-400 bg-rose-500/10 px-2.5 py-1 rounded-full border border-rose-500/20">Extract ZIP</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Split &amp; Extract PDF Pages</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Extract selected pages visually or split all sheets into individual files in a structured ZIP.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 10. Protect & Unlock PDF -->
+            <a href="/pdf-password" data-cat="pdf" data-keys="protect unlock pdf password lock decrypt encrypt aes 256 bank statement security" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">🔐</div>
+                        <span class="text-[11px] font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full border border-indigo-500/20">AES-256</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Protect &amp; Unlock PDF</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Add military AES-256 encryption or remove bank statement passwords permanently in 0.05s.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 11. All-in-One Multi-Format Converter -->
+            <a href="/convert-image" data-cat="converter" data-keys="image format converter all in one batch zip jpg png webp avif svg tiff bmp gif jfif heic" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-pink-500/10 text-pink-400 border border-pink-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">🔄</div>
+                        <span class="text-[11px] font-bold text-pink-400 bg-pink-500/10 px-2.5 py-1 rounded-full border border-pink-500/20">10 Formats</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">All-in-One Image Converter</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Batch convert between JPG, PNG, WEBP, AVIF, SVG, TIFF, BMP, GIF, JFIF, and HEIC with 1-click ZIP.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 12. QR Code & Barcode Maker -->
+            <a href="/qr-code-generator" data-cat="utility" data-keys="qr code barcode generator static upi wifi url code128 ean13" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-teal-500/10 text-teal-400 border border-teal-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">📊</div>
+                        <span class="text-[11px] font-bold text-teal-400 bg-teal-500/10 px-2.5 py-1 rounded-full border border-teal-500/20">Static QR</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">QR &amp; Barcode Maker</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Permanent URL/UPI payment QR codes &amp; Code128/EAN13 barcodes with zero expiration.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 13. Add Watermark -->
+            <a href="/add-watermark" data-cat="utility" data-keys="add watermark protect copyright diagonal grid stamp kyc aadhaar pan" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">🏷️</div>
+                        <span class="text-[11px] font-bold text-yellow-400 bg-yellow-500/10 px-2.5 py-1 rounded-full border border-yellow-500/20">Anti-Theft</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Add Watermark to Photo</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Protect photos with 45° diagonal KYC security grids or clean corner brand stamps.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 14. Rotate & Flip Image -->
+            <a href="/rotate-image" data-cat="utility" data-keys="rotate image flip mirror horizontal vertical 90 degree exif orientation" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">🔁</div>
+                        <span class="text-[11px] font-bold text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-full border border-cyan-500/20">Permanent Fix</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Rotate &amp; Flip Image</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Permanently bake sideways camera EXIF orientation upright or mirror-flip text cleanly in 0.05s.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+            <!-- 15. Favicon Converter -->
+            <a href="/favicon-converter" data-cat="utility" data-keys="favicon converter ico icon website logo 256px apple touch transparent png" class="berry-tool-card bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/60 p-6 rounded-3xl transition duration-200 group shadow-lg flex flex-col justify-between min-h-[195px]">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-2xl group-hover:scale-110 transition">⭐</div>
+                        <span class="text-[11px] font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full border border-amber-500/20">Binary .ICO</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-indigo-400 transition">Favicon Converter</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">Multi-resolution binary .ICO (16px to 256px) &amp; Apple Touch Icons with clean alpha transparency.</p>
+                </div>
+                <span class="text-xs font-bold text-indigo-400 mt-5 inline-flex items-center gap-1 group-hover:translate-x-1.5 transition">Open Tool →</span>
+            </a>
+
+        </div>
+
+        <div id="tools-no-results" class="hidden text-center py-12 bg-slate-900/60 rounded-2xl border border-slate-800">
+            <p class="text-sm font-bold text-white">No matching tools found</p>
+            <p class="text-xs text-slate-400 mt-1">Try searching for compress, passport, pdf, qr, or watermark.</p>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 4. ABOUT & PRIVACY ARCHITECTURE BLOCK          -->
+    <!-- ============================================== -->
+    <section class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-14 sm:py-18 border-t border-slate-800 reveal-up">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-4">
+                <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">About SmartPicTools</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+                    Why We Built an All-in-One Browser Studio
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Most everyday photo and PDF tasks should take 15 seconds — not 20 minutes of hunting through ad-heavy websites, installing heavy desktop programs, or worrying about where your personal documents are being stored.
+                </p>
+                <div class="grid grid-cols-2 gap-3 pt-2">
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800">
+                        <span class="text-2xl font-black text-indigo-400 block">All-in-One</span>
+                        <span class="text-xs font-semibold text-slate-300 block mt-0.5">Focused Studio Utilities</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800">
+                        <span class="text-2xl font-black text-emerald-400 block">100%</span>
+                        <span class="text-xs font-semibold text-slate-300 block mt-0.5">Free With Zero Limits</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-slate-900/60 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                <p>
+                    <strong class="text-white">SmartPicTools.in</strong>, developed by <strong class="text-white">Pranjal Rajput</strong> in <strong class="text-white">U.P., India</strong>, was engineered to solve real, recurring formatting problems faced by students, e-commerce sellers, office professionals, and digital creators. Whether you are compressing a 6 MB mobile portrait down to an exact 48 KB for an SSC or UPSC application, printing a 4×6 studio passport photo sheet at true 300 DPI, or cropping 200 A4 shipping slips into thermal printer labels — conventional tools either blur your files, lock features behind paywalls, or retain your sensitive records on remote servers.
+                </p>
+                <p>
+                    Instead of keeping your private files on remote storage, SmartPicTools brings processing engines directly inside your web browser using <strong class="text-white">HTML5 Canvas, WebAssembly, Cropper.js, jsPDF, and PDF-Lib</strong>. Every standard edit happens locally inside your device's temporary memory (RAM) at native hardware speed.
+                </p>
+                <p>
+                    For specialized cryptographic and vector tasks — such as industry-standard <strong class="text-white">AES-256 PDF password encryption/unlocking</strong>, <strong class="text-white">PDF-to-SVG curve extraction</strong>, or <strong class="text-white">AVIF fallback conversion</strong> — our Python backend operates on a strict <strong class="text-white">Zero Permanent Storage of User Files</strong> policy: files are processed strictly in ephemeral server RAM and purged immediately after your download completes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 5. WHY CHOOSE SMARTPICTOOLS                    -->
+    <!-- ============================================== -->
+    <section class="border-y border-slate-800 bg-slate-900/40 py-16 sm:py-20 px-4 sm:px-6 reveal-up">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Why Choose SmartPicTools</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight mt-3">Built for Privacy, Clarity &amp; Zero Friction</h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-2">How our browser-first engineering delivers a cleaner experience than typical cloud upload websites.</p>
+            </div>
+
+            <div class="bg-slate-900/80 rounded-3xl border border-slate-800 shadow-xl p-6 sm:p-10 space-y-6 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                <p>
+                    <strong class="text-white">1. Local Device Privacy &amp; Instant Execution:</strong> Most online file editors require you to upload personal identity documents, passport photos, handwritten signatures, and bank statements to remote cloud drives—introducing both privacy exposure and slow server queues. SmartPicTools executes core image and PDF transformations directly inside your browser's RAM using hardware-accelerated Canvas and WebAssembly. Your files process in fractions of a second without leaving your device, while specialized AES-256 PDF security routes operate strictly in ephemeral server RAM with zero permanent storage of user files.
+                </p>
+
+                <p>
+                    <strong class="text-white">2. Real Optical &amp; Document Precision:</strong> Hitting strict 20KB or 50KB portal ceilings often causes ordinary compressors to crush JPEG clarity into blurry blocks. Our dual-axis optimizer balances resolution with high encoding quality (60%–85%) so faces and ink strokes stay crisp. Similarly, our Passport Studio exports exact physical 300 DPI sheets (4×6 and A4), our Signature Joiner blends paper-edge RGB tones automatically, and our native PDF-Lib tools trim or split documents while preserving 100% searchable Ctrl+F text and sharp thermal shipping barcodes.
+                </p>
+
+                <p>
+                    <strong class="text-white">3. Free to Use With Zero Paywalls or Watermarks:</strong> Many utility websites advertise free access only to lock batch ZIP downloads, Apple HEIC decoding, or high-resolution exports behind forced logins and daily quotas. SmartPicTools stays open for both personal and professional work at no cost—no account sign-up, no forced branding watermarks, and unlimited usage across desktop and mobile browsers.
+                </p>
+
+                <!-- 4 Compact Key Summary Pills -->
+                <div class="pt-4 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                    <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800">
+                        <span class="text-xs font-extrabold text-emerald-400 block">✓ Zero Permanent Storage</span>
+                        <span class="text-[10px] text-slate-400">Local &amp; Ephemeral RAM</span>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800">
+                        <span class="text-xs font-extrabold text-emerald-400 block">✓ 300 DPI &amp; Exact KB</span>
+                        <span class="text-[10px] text-slate-400">Exam &amp; Print Ready</span>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800">
+                        <span class="text-xs font-extrabold text-emerald-400 block">✓ Ctrl+F Vector PDF</span>
+                        <span class="text-[10px] text-slate-400">Sharp Barcodes Intact</span>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800">
+                        <span class="text-xs font-extrabold text-emerald-400 block">✓ Free at No Cost</span>
+                        <span class="text-[10px] text-slate-400">No Login or Limits</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 6. ANIMATED STEP-BY-STEP MOTION GUIDE + FORMATS -->
+    <!-- ============================================== -->
+    <section id="how-to-use" class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-16 sm:py-20 reveal-up">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Animated Workflow</span>
+            <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight mt-3">How to Use SmartPicTools in 4 Simple Steps</h2>
+            <p class="text-xs sm:text-sm text-slate-400 mt-2">Watch how your files move smoothly from selection to instant export — entirely inside your browser.</p>
+        </div>
+
+        <!-- Animated Desktop Connecting Pipeline SVG -->
+        <div class="hidden lg:block relative max-w-5xl mx-auto mb-4 px-12">
+            <svg class="w-full h-8" viewBox="0 0 900 32" fill="none" preserveAspectRatio="none">
+                <path d="M40 16 H860" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+                <path d="M40 16 H860" stroke="url(#stepPipeGrad)" stroke-width="3" stroke-linecap="round" class="anim-pipeline-dash"/>
+                <circle cx="40" cy="16" r="6" fill="#6366f1"/>
+                <circle cx="313" cy="16" r="6" fill="#818cf8"/>
+                <circle cx="586" cy="16" r="6" fill="#a855f7"/>
+                <circle cx="860" cy="16" r="6" fill="#10b981"/>
+                <defs>
+                    <linearGradient id="stepPipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#6366f1"/>
+                        <stop offset="65%" stop-color="#a855f7"/>
+                        <stop offset="100%" stop-color="#10b981"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <!-- 4 Motion-Graphic Step Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" id="motion-steps-grid">
+
+            <!-- Step 1 -->
+            <div class="step-motion-card is-active rounded-3xl p-6 space-y-4 shadow-xl" data-step="0">
+                <div class="flex items-center justify-between">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-extrabold flex items-center justify-center text-xs shadow-md shadow-indigo-500/20">01</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Select</span>
+                </div>
+                <div class="h-24 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-center p-3 overflow-hidden">
+                    <div class="grid grid-cols-2 gap-2 w-28">
+                        <div class="h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center shadow-sm anim-mini-tap text-xs">⚡</div>
+                        <div class="h-8 rounded-lg bg-slate-900 border border-slate-800"></div>
+                        <div class="h-8 rounded-lg bg-slate-900 border border-slate-800"></div>
+                        <div class="h-8 rounded-lg bg-indigo-500/10 border border-indigo-500/30"></div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-white">Pick Your Tool</h3>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        Choose any utility from our standalone tools suite — zero sign-up needed.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step-motion-card rounded-3xl p-6 space-y-4 shadow-xl" data-step="1">
+                <div class="flex items-center justify-between">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-extrabold flex items-center justify-center text-xs shadow-md shadow-indigo-500/20">02</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Load</span>
+                </div>
+                <div class="h-24 rounded-2xl bg-slate-950 border-2 border-dashed border-indigo-500/40 flex flex-col items-center justify-center p-3 overflow-hidden">
+                    <div class="w-10 h-11 rounded-xl bg-slate-900 border border-indigo-500/30 shadow-sm flex items-center justify-center text-indigo-400 text-base anim-file-drop">📄</div>
+                    <span class="text-[9px] font-extrabold text-indigo-400 mt-1.5">Loaded in RAM</span>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-white">Drop Files Locally</h3>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        Drag single or multiple photos &amp; PDFs into the workspace — zero remote upload wait.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step-motion-card rounded-3xl p-6 space-y-4 shadow-xl" data-step="2">
+                <div class="flex items-center justify-between">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-extrabold flex items-center justify-center text-xs shadow-md shadow-indigo-500/20">03</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Tune</span>
+                </div>
+                <div class="h-24 rounded-2xl bg-slate-950 border border-slate-800 flex flex-col justify-center gap-2.5 px-4 overflow-hidden">
+                    <div class="flex justify-between items-center text-[10px] font-extrabold">
+                        <span class="text-slate-400">Live Preview</span>
+                        <span class="text-indigo-400">42 KB ✓</span>
+                    </div>
+                    <div class="relative w-full h-2.5 bg-slate-900 rounded-full border border-slate-800">
+                        <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full anim-slider-bar"></div>
+                        <div class="w-4 h-4 rounded-full bg-white border-2 border-indigo-500 shadow-md absolute top-1/2 -translate-y-1/2 left-3 anim-slider-knob"></div>
+                    </div>
+                    <div class="flex justify-between text-[9px] font-bold text-slate-500">
+                        <span>20KB</span>
+                        <span>50KB</span>
+                        <span>300 DPI</span>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-white">Customize Live</h3>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        Pick official exam presets, drag crop handles, or adjust sliders while watching output update live.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step-motion-card step-final rounded-3xl p-6 space-y-4 shadow-xl" data-step="3">
+                <div class="flex items-center justify-between">
+                    <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white font-extrabold flex items-center justify-center text-xs shadow-md shadow-emerald-600/20">04</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">Ready ✓</span>
+                </div>
+                <div class="h-24 rounded-2xl bg-emerald-950/20 border border-emerald-500/25 flex flex-col items-center justify-center p-3 overflow-hidden">
+                    <div class="w-11 h-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg shadow-emerald-600/30">
+                        <svg class="w-5 h-5 anim-download-arrow" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 11 12 16 17 11"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
+                    </div>
+                    <span class="text-[9px] font-extrabold text-emerald-400 mt-1.5">Saved • RAM Purged</span>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-white">Download Instantly</h3>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        Export clean JPG, PNG, PDF, SVG, or ZIP straight to your device. Closing the tab clears memory.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Supported Formats & Devices Card -->
+        <div class="mt-14 bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-9 shadow-xl space-y-5 text-center max-w-5xl mx-auto">
+            <div class="space-y-1.5">
+                <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Broad Compatibility</span>
+                <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight">Supported File Formats &amp; Devices</h3>
+                <p class="text-xs sm:text-sm text-slate-400 max-w-xl mx-auto">Works seamlessly on Android, iOS, Windows, macOS, and Linux inside Chrome, Edge, Safari, and Firefox.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2 pt-2">
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">JPG / JPEG</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">PNG (Alpha)</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">WEBP</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">AVIF</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">Apple HEIC / HEIF</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">SVG Vector</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">TIFF Print</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-xs font-bold text-indigo-400">PDF (ISO 32000)</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">24-bit BMP</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">GIF89a</span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold text-white">Binary .ICO</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 7. DETAILED FAQS                               -->
+    <!-- ============================================== -->
+    <section id="faq" class="max-w-4xl mx-auto w-full px-4 sm:px-6 pb-20 reveal-up">
+        <div class="text-center mb-10">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Help Center</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mt-2.5">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-3 text-xs sm:text-sm">
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Are my personal photos, signatures, or bank statements saved on your server?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    No. Core photo and PDF utilities execute 100% locally inside your browser's RAM using HTML5 Canvas, WebAssembly, and PDF-Lib. For specialized AES-256 PDF security, PDF-to-SVG curve, and AVIF fallback tasks, files are processed ephemerally in temporary server RAM and purged immediately after download with zero permanent storage of user files.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Will compressing a photo to 20KB or 50KB make it blurry for exam forms?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    No. Our dual-axis optimizer balances pixel dimensions alongside JPEG quantization so encoding quality remains between 60% and 85%, keeping facial features and handwritten signatures crisp and readable for automated portal verification.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Does cropping or splitting a PDF break Ctrl+F text search or barcode clarity?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    Not at all. SmartPicTools modifies native PDF page dictionaries directly rather than converting pages to raster images. Selectable text, embedded fonts, hyperlinks, and thermal shipping barcodes stay 100% vector-sharp.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Can I print the downloaded passport photo sheets at any local photo lab?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    Yes. Sheets export at physical 300 DPI dimensions (1800×1200 px for 4×6 inch photo paper and 2480×3508 px for A4 paper). Simply print at 100% actual scale at any local studio or home color printer.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Do QR codes generated on SmartPicTools expire?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    Static QR codes do not expire because your URL, text, or payment link is encoded directly inside the visual matrix with zero intermediary redirect servers or recurring subscriptions.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Can I convert heavy Apple iPhone HEIC pictures without extra software?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    Yes. Modern Apple iPhone photos (.heic and .heif) are decoded client-side inside your browser via WebAssembly. You can convert them directly to universal JPG, PNG, WEBP, or PDF formats on any PC or mobile phone.
+                </p>
+            </details>
+
+            <details class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 hover:border-indigo-500/40 cursor-pointer group transition shadow-lg">
+                <summary class="font-bold text-white flex justify-between items-center group-hover:text-indigo-400 transition">
+                    Is SmartPicTools free for personal and commercial use?
+                    <span class="text-indigo-400 font-black ml-2">+</span>
+                </summary>
+                <p class="text-slate-400 mt-2.5 leading-relaxed">
+                    Yes. Every utility is free to use at no cost without account registration, branding watermarks, or daily conversion quotas.
+                </p>
+            </details>
+        </div>
+    </section>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <!-- ============================================== -->
+    <!-- LIGHTWEIGHT CONTROLLER                         -->
+    <!-- ============================================== -->
+    <script>
+        let currentCategory = 'all';
+        let searchQuery = '';
+
+        // 1. Mobile Hamburger Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-nav-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const iconOpen = document.getElementById('icon-hamburger');
+            const iconClose = document.getElementById('icon-close');
+            const isHidden = menu.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!isHidden));
+            iconOpen.classList.toggle('hidden', !isHidden);
+            iconClose.classList.toggle('hidden', isHidden);
+        }
+
+        // 2. Instant Filter on Static HTML Tool Cards
+        function setCategoryFilter(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                const isMatch = btn.getAttribute('data-cat') === cat;
+                btn.className = isMatch
+                    ? 'cat-pill bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-4 py-2 rounded-xl text-xs font-bold transition shadow-sm'
+                    : 'cat-pill bg-slate-900 text-slate-300 hover:text-indigo-400 border border-slate-800 px-4 py-2 rounded-xl text-xs font-bold transition';
+            });
+            applyStaticFilters();
+        }
+
+        function filterToolsLive(val) {
+            searchQuery = (val || '').toLowerCase().trim();
+            const clearBtn = document.getElementById('search-clear-btn');
+            if (clearBtn) {
+                clearBtn.classList.toggle('hidden', searchQuery.length === 0);
+            }
+            applyStaticFilters();
+        }
+
+        function clearToolSearch() {
+            const input = document.getElementById('tool-search-input');
+            if (input) {
+                input.value = '';
+                input.focus();
+            }
+            filterToolsLive('');
+        }
+
+        function applyStaticFilters() {
+            const cards = document.querySelectorAll('#tools-grid-container .berry-tool-card');
+            let visible = 0;
+
+            cards.forEach(card => {
+                const cat = card.getAttribute('data-cat') || '';
+                const keys = (card.getAttribute('data-keys') || '').toLowerCase();
+                const text = card.innerText.toLowerCase();
+
+                const catOk = (currentCategory === 'all' || cat === currentCategory);
+                const searchOk = (!searchQuery || keys.includes(searchQuery) || text.includes(searchQuery));
+
+                if (catOk && searchOk) {
+                    card.style.display = 'flex';
+                    visible++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            const counter = document.getElementById('visible-tools-counter');
+            if (counter) {
+                counter.innerText = visible === cards.length
+                    ? `Showing all tools`
+                    : `Showing ${visible} of ${cards.length} tools`;
+            }
+            document.getElementById('tools-no-results').classList.toggle('hidden', visible > 0);
+        }
+
+        // 3. 3D Card Tilt on Hero Section
+        const tiltArea = document.getElementById('hero-tilt-area');
+        const tiltCard = document.getElementById('hero-3d-card');
+
+        if (tiltArea && tiltCard) {
+            tiltArea.addEventListener('mousemove', (e) => {
+                const rect = tiltCard.getBoundingClientRect();
+                const cardCenterX = rect.left + rect.width / 2;
+                const cardCenterY = rect.top + rect.height / 2;
+                const deltaX = (e.clientX - cardCenterX) / (window.innerWidth / 2);
+                const deltaY = (e.clientY - cardCenterY) / (window.innerHeight / 2);
+
+                tiltCard.classList.remove('is-resetting');
+                tiltCard.style.transform = `rotateX(${(-deltaY * 8.5).toFixed(2)}deg) rotateY(${(deltaX * 8.5).toFixed(2)}deg)`;
+            });
+
+            tiltArea.addEventListener('mouseleave', () => {
+                tiltCard.classList.add('is-resetting');
+                tiltCard.style.transform = `rotateX(0deg) rotateY(0deg)`;
+            });
+        }
+
+        // 4. Sequential Step-by-Step Motion Highlight Loop
+        const stepCards = document.querySelectorAll('#motion-steps-grid .step-motion-card');
+        let activeStepIdx = 0;
+        let stepPaused = false;
+
+        function highlightStep(index) {
+            stepCards.forEach((c, i) => c.classList.toggle('is-active', i === index));
+        }
+
+        stepCards.forEach((card, idx) => {
+            card.addEventListener('mouseenter', () => {
+                stepPaused = true;
+                activeStepIdx = idx;
+                highlightStep(idx);
+            });
+            card.addEventListener('mouseleave', () => {
+                stepPaused = false;
+            });
+        });
+
+        setInterval(() => {
+            if (!stepPaused && stepCards.length > 0) {
+                activeStepIdx = (activeStepIdx + 1) % stepCards.length;
+                highlightStep(activeStepIdx);
+            }
+        }, 2400);
+
+        // 5. Live Counter Roll-Up on Load
+        function startCounters() {
+            document.querySelectorAll('.count-up').forEach(el => {
+                const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+                const duration = 900;
+                const startTime = performance.now();
+                function tick(now) {
+                    const p = Math.min((now - startTime) / duration, 1);
+                    el.innerText = Math.round(target * (1 - Math.pow(1 - p, 3)));
+                    if (p < 1) requestAnimationFrame(tick);
+                }
+                requestAnimationFrame(tick);
+            });
+
+            document.querySelectorAll('.count-up-decimal').forEach(el => {
+                const target = parseFloat(el.getAttribute('data-target')) || 0;
+                const duration = 1000;
+                const startTime = performance.now();
+                function tickDec(now) {
+                    const p = Math.min((now - startTime) / duration, 1);
+                    el.innerText = (target * (1 - Math.pow(1 - p, 3))).toFixed(2);
+                    if (p < 1) requestAnimationFrame(tickDec);
+                }
+                requestAnimationFrame(tickDec);
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            startCounters();
+            applyStaticFilters();
+
+            const urlCat = new URLSearchParams(window.location.search).get('cat');
+            if (urlCat && ['all', 'photo', 'pdf', 'converter', 'utility'].includes(urlCat)) {
+                setCategoryFilter(urlCat);
+            }
+        });
+
+        // 6. Smooth Scroll Reveal
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal-up').forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

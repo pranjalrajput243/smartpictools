@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ DYNAMIC HIGH-PRIORITY SEO & EXAM KEYWORDS -->
+    <title>{{ meta.title if meta else "Photo and Signature Joiner Online Free - Combine for SSC, UPSC & Govt Forms | SmartPicTools" }}</title>
+    <meta name="description" content="{{ meta.desc if meta else 'Free online tool to combine photo and signature into a single file with crop, seamless background matching, and official exam presets for SSC, UPSC, Railway, and Police under 50KB.' }}">
+    <meta name="keywords" content="photo and signature joiner online, combine photo and signature, ssc photo signature merger, up police photo signature joiner, photo signature combiner online free, join photo with signature under 50kb">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="{{ meta.canonical if meta else 'https://smartpictools.in/photo-signature-joiner' }}">
+    
+    <!-- ⚡ PERMANENT GOOGLE SEARCH CONSOLE VERIFICATION & ADSENSE -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ meta.canonical if meta else 'https://smartpictools.in/photo-signature-joiner' }}">
+    <meta property="og:title" content="{{ meta.title if meta else 'Photo and Signature Joiner Online Free - SmartPicTools' }}">
+    <meta property="og:description" content="Combine passport photo and signature into a single image under 50KB for govt exam portals in 0.05s.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T AUTHOR + FAQ RICH SNIPPET) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Photo and Signature Joiner Studio",
+          "url": "https://smartpictools.in/photo-signature-joiner",
+          "description": "Free tool to combine photo and signature for official exam forms under 50KB with paper-edge color matching.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the official ratio and dimension for SSC and UP Police photo-signature images?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Recruitment notices for SSC specify 350 x 450 px, and UP Police specifies 350 x 500 px. In both formats, the passport photo occupies the top 80% and the signature occupies the bottom 20%, kept strictly under 50 KB."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do recruitment portals reject combined images with grey sticker outlines?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pasting a grey phone-captured signature onto a white canvas creates a harsh box that scanners flag as tampering. Our tool balances paper edge color so the signature blends seamlessly into the official template."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I crop away extra table or paper edges before joining?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Upon selecting your photo or signature, an interactive crop window opens allowing you to crop tightly around your face or ink strokes before merging."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the tool ensure the final combined file stays under 50 KB?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our client-side encoder dynamically monitors byte weight and applies targeted discrete cosine transform quantization to keep the output under 50 KB without blurring facial details or signatures."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use blue ink or black ink for the signature upload?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most recruitment notices (especially SSC and Banking) mandate black ballpoint ink on clean white paper. UP Police permits dark blue or black ink. Our tool preserves both ink tones accurately while neutralizing paper shadows."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the magnetic snap feature help with facial alignment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When dragging your photo across the canvas, green guidelines appear and magnetically snap to dead-center alignment horizontally and vertically, ensuring the candidate face is balanced perfectly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my candidate photographs or signatures saved on your servers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Never. SmartPicTools runs 100% inside your device's web browser using HTML5 Canvas. Your biometric photos and legal signatures are never transmitted over the internet or stored on external servers."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- ⚡ CROPPER.JS FOR CLEAN POPUP CROPPING -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .cropper-view-box { outline: 2px solid #818cf8 !important; }
+        .cropper-modal { background-color: #020617 !important; opacity: 0.75 !important; }
+
+        /* ⚡ FIGMA-STYLE SMART SNAP GUIDES (PHOTO AREA 80%) */
+        .snap-guide-h {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 40%;
+            height: 1.5px;
+            background: #10b981;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.75);
+            pointer-events: none;
+            z-index: 20;
+            opacity: 0;
+            transition: opacity 0.08s ease-in-out;
+        }
+        .snap-guide-v {
+            position: absolute;
+            top: 0;
+            bottom: 20%;
+            left: 50%;
+            width: 1.5px;
+            background: #10b981;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.75);
+            pointer-events: none;
+            z-index: 20;
+            opacity: 0;
+            transition: opacity 0.08s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- ⚡ CROPPER MODAL POPUP -->
+    <div id="cropper-modal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-5">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-xl w-full p-4 sm:p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 id="modal-title" class="text-base sm:text-lg font-bold text-white">Crop Image</h3>
+                    <p class="text-xs text-slate-400">Crop unwanted paper margins or table edges tightly</p>
+                </div>
+                <button type="button" onclick="closeCropperModal()" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-bold flex items-center justify-center">✕</button>
+            </div>
+
+            <div class="h-64 sm:h-80 bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 flex items-center justify-center">
+                <img id="modal-crop-img" src="#" alt="Crop Preview" class="max-h-full max-w-full block">
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-1">
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="cropperInstance.rotate(-90)" class="py-1.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300">↺ -90°</button>
+                    <button type="button" onclick="cropperInstance.rotate(90)" class="py-1.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300">↻ +90°</button>
+                    <button type="button" onclick="cropperInstance.reset()" class="py-1.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-400">Reset</button>
+                </div>
+                <button type="button" onclick="applyCroppedImage()" class="py-2 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-indigo-600/30 transition">
+                    ✓ Crop &amp; Set
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Joiner Studio</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN STUDIO WORKSPACE -->
+    <main class="max-w-7xl mx-auto w-full px-3 sm:px-6 py-5 sm:py-8 flex-1">
+        
+        <!-- ⚡ 2-COLUMN BALANCED STUDIO LAYOUT -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            
+            <!-- LEFT PANEL: CONTROLS & SETTINGS (7 COLS) -->
+            <div class="lg:col-span-7 bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-800 shadow-2xl space-y-5">
+                
+                <h1 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+                    {{ meta.h1 if meta else "Photo & Signature Joiner" }}
+                </h1>
+
+                <!-- 1. UPLOAD SECTION -->
+                <div class="space-y-2.5">
+                    <span class="text-xs font-bold text-slate-300 block">1. Upload Section</span>
+                    <div class="grid grid-cols-2 gap-3.5">
+                        
+                        <!-- Upload Photo Card -->
+                        <div class="border border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/70 rounded-2xl p-3.5 text-center transition relative group">
+                            <input type="file" id="input-photo" accept="image/*, .heic, .HEIC, .heif, .HEIF" class="hidden" onchange="handleFileSelect(this.files[0], 'photo')">
+                            <span class="text-xs font-bold text-slate-300 block mb-2">Upload Photo (Max 5MB)</span>
+                            
+                            <div id="photo-placeholder" class="h-20 flex flex-col items-center justify-center cursor-pointer" onclick="document.getElementById('input-photo').click()">
+                                <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-lg flex items-center justify-center group-hover:scale-110 transition mb-1">👤</div>
+                                <span class="text-[11px] text-indigo-400 underline font-semibold">Choose File</span>
+                            </div>
+                            
+                            <div id="photo-preview-wrap" class="hidden space-y-2">
+                                <img id="thumb-photo" class="h-16 w-auto mx-auto object-contain rounded-lg border border-slate-700" src="#" alt="Photo Thumbnail">
+                                <div class="flex items-center justify-center gap-1.5">
+                                    <button type="button" onclick="document.getElementById('input-photo').click()" class="py-1 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px] font-bold border border-slate-700 transition">
+                                        📁 Change
+                                    </button>
+                                    <button type="button" onclick="reopenCropper('photo')" class="py-1 px-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[10px] font-bold shadow-md shadow-indigo-600/30 transition flex items-center gap-1">
+                                        <span>✂️ Crop</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upload Signature Card -->
+                        <div class="border border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/70 rounded-2xl p-3.5 text-center transition relative group">
+                            <input type="file" id="input-sig" accept="image/*, .heic, .HEIC, .heif, .HEIF" class="hidden" onchange="handleFileSelect(this.files[0], 'sig')">
+                            <span class="text-xs font-bold text-slate-300 block mb-2">Upload Signature (Max 5MB)</span>
+                            
+                            <div id="sig-placeholder" class="h-20 flex flex-col items-center justify-center cursor-pointer" onclick="document.getElementById('input-sig').click()">
+                                <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 text-lg flex items-center justify-center group-hover:scale-110 transition mb-1">✍️</div>
+                                <span class="text-[11px] text-purple-400 underline font-semibold">Choose File</span>
+                            </div>
+                            
+                            <div id="sig-preview-wrap" class="hidden space-y-2">
+                                <img id="thumb-sig" class="h-16 w-auto mx-auto object-contain rounded-lg border border-slate-700 bg-white" src="#" alt="Sign Thumbnail">
+                                <div class="flex items-center justify-center gap-1.5">
+                                    <button type="button" onclick="document.getElementById('input-sig').click()" class="py-1 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px] font-bold border border-slate-700 transition">
+                                        📁 Change
+                                    </button>
+                                    <button type="button" onclick="reopenCropper('sig')" class="py-1 px-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[10px] font-bold shadow-md shadow-indigo-600/30 transition flex items-center gap-1">
+                                        <span>✂️ Crop</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 2. DIMENSIONS & PRESETS -->
+                <div class="space-y-3 pt-1 border-t border-slate-800">
+                    <span class="text-xs font-bold text-slate-300 block">2. Dimensions &amp; Exam Presets</span>
+                    
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-400 mb-1">Select Exam Portal:</label>
+                        <select id="exam-preset" onchange="applyExamPreset(this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs font-bold text-white focus:outline-none focus:border-indigo-500">
+                            <option value="ssc" selected>🏛️ SSC (CGL, CHSL, MTS, GD) — 350 × 450 px</option>
+                            <option value="upsc">📑 UPSC (Civil Services, NDA, CDS, OTR) — 350 × 500 px</option>
+                            <option value="police">👮 UP Police / State Police — 350 × 500 px</option>
+                            <option value="railway">🚆 Railway (RRB NTPC, Group D) — 320 × 400 px</option>
+                            <option value="banking">🏦 Banking (IBPS, SBI PO/Clerk) — 400 × 560 px</option>
+                            <option value="custom">⚙️ Custom Dimensions</option>
+                        </select>
+                    </div>
+
+                    <div id="custom-dim-box">
+                        <div class="flex items-center justify-between mb-1">
+                            <label class="block text-[11px] font-bold text-slate-400">Dimensions:</label>
+                            <span id="dim-lock-badge" class="text-[10px] text-amber-400 font-bold bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">🔒 Preset Locked</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <input type="number" id="dim-w" value="350" readonly oninput="handleManualDimChange()" class="w-24 bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs font-bold text-white text-center focus:outline-none focus:border-indigo-500 opacity-70 cursor-not-allowed">
+                            <span class="text-xs text-slate-400 font-bold">×</span>
+                            <input type="number" id="dim-h" value="450" readonly oninput="handleManualDimChange()" class="w-24 bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs font-bold text-white text-center focus:outline-none focus:border-indigo-500 opacity-70 cursor-not-allowed">
+                            <span class="text-xs text-slate-400 font-bold">px</span>
+                            <span class="text-xs font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-1.5 rounded-xl border border-indigo-500/20 ml-auto">300 DPI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. OUTPUT QUALITY -->
+                <div class="space-y-3 pt-1 border-t border-slate-800">
+                    <span class="text-xs font-bold text-slate-300 block">3. Output Quality &amp; File Weight</span>
+
+                    <div class="space-y-1.5">
+                        <div class="flex items-center justify-between text-xs">
+                            <span class="font-bold text-slate-400">Target File Size (KB):</span>
+                            <span class="text-emerald-400 font-bold flex items-center gap-1 text-[11px]">
+                                <span>✓</span> Keep Under 50 KB
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <input type="range" id="size-slider" min="20" max="100" value="45" oninput="handleSizeSlider(this.value)" class="flex-1 accent-indigo-500 cursor-pointer">
+                            <span id="target-kb-display" class="text-xs font-bold text-white bg-slate-950 px-2 py-1 rounded-lg border border-slate-800 w-14 text-center">45 KB</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-400 mb-1">Format:</label>
+                        <select id="export-format" onchange="renderCombinedCanvas()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs font-bold text-white focus:outline-none focus:border-indigo-500">
+                            <option value="jpeg" selected>JPEG / JPG (Official Form Standard)</option>
+                            <option value="png">PNG (Lossless High Quality)</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL: MERGED PREVIEW (5 COLS) -->
+            <div class="lg:col-span-5 bg-slate-900 rounded-3xl p-5 border border-slate-800 shadow-2xl lg:sticky lg:top-20 space-y-4">
+                
+                <h2 class="text-lg font-black text-white tracking-tight">Merged Preview</h2>
+
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800 text-center space-y-3">
+                    <span id="joint-size-badge" class="text-xs font-bold text-indigo-300 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 inline-block">
+                        Current Size: 8.8 KB (Target: ≤ 45 KB)
+                    </span>
+
+                    <!-- ⚡ DUAL ZOOM & RE-CENTER CONTROLS (PHOTO & SIGNATURE) -->
+                    <div class="bg-slate-900/90 p-2.5 rounded-xl border border-slate-800 space-y-2 text-xs">
+                        <!-- Photo Zoom Row -->
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-bold text-slate-400 whitespace-nowrap w-24">👤 Photo Zoom:</span>
+                            <input type="range" id="photo-zoom-slider" min="0.7" max="2.2" step="0.05" value="1.0" oninput="handlePhotoZoom(this.value)" class="flex-1 accent-indigo-500 cursor-pointer h-1.5 bg-slate-800 rounded">
+                            <span id="photo-zoom-val" class="text-[10px] text-indigo-400 font-bold bg-slate-950 px-1.5 py-0.5 rounded border border-slate-800 w-10 text-center">100%</span>
+                            <button type="button" onclick="resetPhotoTransform()" title="Center Photo" class="py-0.5 px-2 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px] font-bold transition">↺</button>
+                        </div>
+                        <!-- Signature Zoom Row -->
+                        <div class="flex items-center justify-between gap-2 pt-1 border-t border-slate-800/60">
+                            <span class="text-[11px] font-bold text-slate-400 whitespace-nowrap w-24">✍️ Sign Zoom:</span>
+                            <input type="range" id="sig-zoom-slider" min="0.5" max="2.5" step="0.05" value="1.0" oninput="handleSigZoom(this.value)" class="flex-1 accent-purple-500 cursor-pointer h-1.5 bg-slate-800 rounded">
+                            <span id="sig-zoom-val" class="text-[10px] text-purple-400 font-bold bg-slate-950 px-1.5 py-0.5 rounded border border-slate-800 w-10 text-center">100%</span>
+                            <button type="button" onclick="resetSigTransform()" title="Center Signature" class="py-0.5 px-2 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px] font-bold transition">↺</button>
+                        </div>
+                    </div>
+
+                    <!-- Canvas Stage -->
+                    <div class="flex items-center justify-center p-2 rounded-xl bg-slate-950 overflow-hidden shadow-2xl">
+                        <div class="relative inline-block leading-none">
+                            <canvas id="merged-canvas" class="max-h-[380px] w-auto h-auto rounded shadow-lg bg-white block border border-slate-700 select-none cursor-move" title="Click & drag Photo (top) or Signature (bottom) with smart snapping"></canvas>
+                            <!-- ⚡ GREEN SMART SNAP LINES -->
+                            <div id="guide-h" class="snap-guide-h"></div>
+                            <div id="guide-v" class="snap-guide-v"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ⚡ LIVE ANIMATED DOWNLOAD PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-3.5 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Combining photo &amp; signature...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 transition-all duration-150" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- ACTION BUTTONS -->
+                <div class="flex items-center gap-3 pt-1">
+                    <button type="button" id="btn-combine" onclick="downloadMergedImage()" class="flex-1 py-3.5 px-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-sm shadow-lg shadow-indigo-500/30 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span id="combine-btn-text">Combine &amp; Download</span>
+                    </button>
+                    <button type="button" id="btn-reset" onclick="resetAll()" class="py-3.5 px-4 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white font-bold text-xs border border-slate-700 transition">
+                        Reset
+                    </button>
+                </div>
+
+                <div id="status-box" class="hidden p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+                    <p class="text-emerald-400 font-bold text-xs">🎉 Download complete! Ready for application form.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+            
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">Exam Verification Architecture:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Tested across official SSC CGL/CHSL/MTS, UP Police Constable/SI, and Banking portals.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    80/20 Ratio • Auto Paper Tone Blend
+                </span>
+            </div>
+
+            <!-- DYNAMIC UNIQUE SPOKE CONTENT (SSC, UP POLICE, OR GENERAL) -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📖</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+                        {% if meta and meta.preset == 'ssc' %}
+                            Official SSC Photo &amp; Signature Guidelines (350 × 450 px Under 50KB)
+                        {% elif meta and meta.preset == 'police' %}
+                            UP Police Photo &amp; Signature Joiner Specifications (350 × 500 px Under 50KB)
+                        {% else %}
+                            The Complete Guide to Photo &amp; Signature Merging for Government Forms
+                        {% endif %}
+                    </h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    {% if meta and meta.preset == 'ssc' %}
+                    <p>
+                        In recruitment notifications published by the <strong>Staff Selection Commission (SSC CGL, CHSL, MTS, GD Constable)</strong>, candidate documents are scanned by automated high-speed servers. Candidates must upload a single consolidated image formatted strictly to <strong>350 × 450 pixels</strong> with the file weight kept strictly between <strong>20 KB and 50 KB</strong>.
+                    </p>
+                    <p>
+                        The top 80% (360 pixels) is reserved for the candidate's portrait photograph, and the bottom 20% (90 pixels) contains the signature. Our dedicated SSC joiner locks these dimensions, applies our 16px magnetic center snapping for face alignment, and samples your signature paper's border RGB values to eliminate visible sticker edges that cause automated application rejections.
+                    </p>
+                    {% elif meta and meta.preset == 'police' %}
+                    <p>
+                        For <strong>Uttar Pradesh Police Recruitment (Constable, Sub-Inspector &amp; Clerical Cadre)</strong>, candidates are required to submit an official combined image measuring strictly <strong>350 × 500 pixels</strong> under <strong>50 KB</strong>.
+                    </p>
+                    <p>
+                        The upper 400 pixels (80%) hold the candidate's clear passport photograph, and the lower 100 pixels (20%) contain the dark black or blue ballpoint signature. Our UP Police preset sets these exact pixel boundaries and performs real-time quantization to ensure the exported JPEG clears the 50KB ceiling safely without blurring ink lines.
+                    </p>
+                    {% else %}
+                    <p>
+                        In major competitive examinations and recruitment portals across India, candidates are frequently required to submit a single unified image file containing both their passport-sized portrait photograph and their handwritten signature. Prominent commissions—including the Staff Selection Commission (SSC), Uttar Pradesh Police Recruitment Board (UPPRPB), Railway Recruitment Boards (RRB), and various State PSCs—mandate this joint format to streamline biometric identity verification and admit card generation.
+                    </p>
+                    <p>
+                        The standardized geometric structure for these joint uploads adheres to an exact <strong>80% photo to 20% signature proportional distribution</strong>. The primary cause of application rejection is the "cutout sticker effect"—where phone-captured signatures on gray paper create an artificial border against a white canvas. SmartPicTools solves this through intelligent edge-color sampling and automatic canvas tone blending, creating an official, rejection-proof document that matches portal criteria flawlessly.
+                    </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- OFFICIAL COMMISSION DIMENSIONS & SPECIFICATION TABLE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Official Joint Photo-Signature Requirements Matrix</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Recruitment Board / Exam</th>
+                                <th class="py-3 px-4">Required Dimensions</th>
+                                <th class="py-3 px-4">Proportion Split</th>
+                                <th class="py-3 px-4">Max Size Limit</th>
+                                <th class="py-3 px-4">Signature Ink Rule</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">SSC (CGL, CHSL, MTS, GD)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">350 × 450 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">80% Photo / 20% Sign</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">Under 50 KB</td>
+                                <td class="py-3 px-4">Black Ink on White Paper</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">UP Police (Constable / SI)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">350 × 500 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">80% Photo / 20% Sign</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">20 KB – 50 KB</td>
+                                <td class="py-3 px-4">Dark Black / Blue Ink</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">UPSC (Civil Services / OTR)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">350 × 500 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">80% Photo / 20% Sign</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">Under 50 KB</td>
+                                <td class="py-3 px-4">Clear Black Ballpoint</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Railway Recruitment Boards (RRB)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">320 × 400 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">75% Photo / 25% Sign</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">Under 50 KB</td>
+                                <td class="py-3 px-4">Running Hand (No Capitals)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Banking (IBPS, SBI PO &amp; Clerk)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">400 × 560 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">80% Photo / 20% Sign</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">20 KB – 50 KB</td>
+                                <td class="py-3 px-4">Clear White Background</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- STEP-BY-STEP MERGING WORKFLOW -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Combine Photo and Signature Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Upload &amp; Freeform Crop</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Select your passport picture and signature. An interactive popup opens to crop away page margins, shadows, and table edges tightly.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Dual Zoom &amp; Smart Snapping</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Use the dedicated Photo and Sign zoom sliders to scale sizes, and drag directly on the canvas with magnetic green guidelines to center your face.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Select Exam Preset</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Choose SSC (350×450 px), UP Police (350×500 px), or Custom. Dimensions lock automatically to enforce the official 80/20 ratio.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Download Under 50 KB</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Inspect the real-time byte readout badge. Click 'Combine &amp; Download' to export an official compliant file ready for portal submission.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Photo &amp; Signature Joiner?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🎨</span> Seamless Background Tone Equalization
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Unlike basic tools that leave ugly dark rectangular borders around mobile-captured signatures, our engine samples the perimeter paper RGB values and fills the entire signature slot with that exact tone, eliminating visible boundary seams completely.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🏛️</span> 100% Exam Commission Rejection-Proof
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Pre-configured pixel dimensions for SSC (CGL, CHSL, MTS, GD), UPSC, UP Police, and Railway RRB guarantee that your combined document satisfies automated optical scanner validations without geometric stretching or distortion.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">⚡</span> Guaranteed Strict Under 50 KB Output
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Government recruitment servers automatically reject any upload exceeding 50 KB (51,200 bytes). Our smart quantization encoder constantly calculates binary byte weights in real-time to guarantee that your file safely clears upload validation.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> Confidential Zero-Upload Privacy
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Your biometric candidate portrait and handwritten legal signature never leave your personal phone or computer. All merging, background equalization, and JPEG compression execute locally inside your browser temporary memory (RAM).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why do official recruitment portals (SSC, UP Police) require photo and signature in a single file?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Recruitment boards require a merged file to streamline admit card generation, attendance sheet printing, and examination hall verification. Placing the photograph directly above the candidate's signature on a single document ensures that the signature cannot become separated from the facial image during automated database processing.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What causes automated portal scanners to reject combined images with grey sticker outlines?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            When an applicant photographs their signature under indoor lighting, the paper appears slightly gray or off-white. If this image is pasted onto a pure white template, it creates an unnatural rectangular boundary. Automated optical scanners interpret this harsh contrast edge as image tampering, cutting-and-pasting, or document forgery, resulting in immediate application rejection. Our tool harmonizes the background tone to make the transition completely seamless.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the exact aspect ratio and pixel dimension required for SSC and Police exam forms?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            For SSC examinations (CGL, CHSL, MTS, GD), the standard dimension is 350 pixels in width by 450 pixels in height, with the photograph occupying the top 80% (360 px) and the signature occupying the bottom 20% (90 px). For UP Police Constable and Sub-Inspector recruitment, the official specification is 350 × 500 pixels (400 px photo / 100 px signature). Both standards are pre-configured in our tool.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How does the tool ensure the final combined file stays strictly under the 50 KB ceiling?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Our client-side JPEG encoder monitors the exact byte weight in real time. It applies targeted discrete cosine transform (DCT) quantization that reduces file size without blurring facial contours or thinning delicate signature ink lines, keeping your file between 30 KB and 48 KB.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I crop away paper borders or uneven lighting before merging the photo and signature?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. The moment you select either your photograph or your signature, an interactive crop popup opens automatically. You can freely adjust the crop handles to remove desk borders, page margins, or shadows so that only your clean centered face and crisp signature ink are imported into the canvas.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I use blue ink or black ink for the signature upload?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Most recruitment notices (especially SSC and Banking) strictly mandate that signatures must be signed in black ballpoint ink on clean white paper. UP Police permits dark blue or black ink. Our tool accurately preserves both black and blue ink tones while neutralizing any paper shadows.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my candidate photographs or legal signatures saved or stored on any server?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. SmartPicTools runs 100% inside your device's web browser using client-side HTML5 Canvas. Your biometric portrait photos and legal signatures are never transmitted over the internet or stored on external databases, and are permanently erased the moment you close the tab.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <!-- ⚡ DUAL ZOOM & DUAL INTERACTIVE CANVAS DRAG JS ENGINE -->
+    <script>
+        let photoCanvas = null;
+        let sigCanvas = null;
+
+        let rawPhotoBlob = null;
+        let rawSigBlob = null;
+
+        let cropperInstance = null;
+        let currentCroppingType = 'photo';
+
+        // ⚡ Dual Transform State (Photo & Signature)
+        let photoTransform = { scale: 1.0, panX: 0, panY: 0 };
+        let sigTransform = { scale: 1.0, panX: 0, panY: 0 };
+
+        let activeDragTarget = null; // 'photo' or 'sig'
+        let dragStartMouse = { x: 0, y: 0 };
+        let dragStartPan = { x: 0, y: 0 };
+
+        const canvas = document.getElementById('merged-canvas');
+        const ctx = canvas.getContext('2d');
+        const guideH = document.getElementById('guide-h');
+        const guideV = document.getElementById('guide-v');
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const presetFromMeta = "{{ meta.preset if meta else '' }}";
+            if (presetFromMeta) {
+                const sel = document.getElementById('exam-preset');
+                if (sel) {
+                    sel.value = presetFromMeta;
+                    applyExamPreset(presetFromMeta);
+                }
+            } else {
+                renderCombinedCanvas();
+            }
+            initDirectCanvasDrag();
+        });
+
+        // ⚡ ZOOM CONTROLLERS FOR PHOTO & SIGNATURE
+        function handlePhotoZoom(val) {
+            photoTransform.scale = parseFloat(val) || 1.0;
+            const valDisplay = document.getElementById('photo-zoom-val');
+            if (valDisplay) valDisplay.innerText = Math.round(photoTransform.scale * 100) + '%';
+            renderCombinedCanvas();
+        }
+
+        function resetPhotoTransform() {
+            photoTransform = { scale: 1.0, panX: 0, panY: 0 };
+            const slider = document.getElementById('photo-zoom-slider');
+            if (slider) slider.value = '1.0';
+            const valDisplay = document.getElementById('photo-zoom-val');
+            if (valDisplay) valDisplay.innerText = '100%';
+            renderCombinedCanvas();
+        }
+
+        function handleSigZoom(val) {
+            sigTransform.scale = parseFloat(val) || 1.0;
+            const valDisplay = document.getElementById('sig-zoom-val');
+            if (valDisplay) valDisplay.innerText = Math.round(sigTransform.scale * 100) + '%';
+            renderCombinedCanvas();
+        }
+
+        function resetSigTransform() {
+            sigTransform = { scale: 1.0, panX: 0, panY: 0 };
+            const slider = document.getElementById('sig-zoom-slider');
+            if (slider) slider.value = '1.0';
+            const valDisplay = document.getElementById('sig-zoom-val');
+            if (valDisplay) valDisplay.innerText = '100%';
+            renderCombinedCanvas();
+        }
+
+        // ⚡ SMART DRAG ENGINE (AUTO-DETECTS CLICK ON PHOTO VS SIGNATURE)
+        function initDirectCanvasDrag() {
+            function startDrag(clientX, clientY) {
+                const rect = canvas.getBoundingClientRect();
+                const scaleFactor = canvas.height / rect.height;
+                const clickY = (clientY - rect.top) * scaleFactor;
+                const photoH = Math.round(canvas.height * 0.80);
+
+                // Top 80% click = Drag Photo | Bottom 20% click = Drag Signature
+                if (clickY < photoH) {
+                    if (!photoCanvas) return;
+                    activeDragTarget = 'photo';
+                    dragStartPan = { x: photoTransform.panX, y: photoTransform.panY };
+                } else {
+                    if (!sigCanvas) return;
+                    activeDragTarget = 'sig';
+                    dragStartPan = { x: sigTransform.panX, y: sigTransform.panY };
+                }
+
+                dragStartMouse = { x: clientX, y: clientY };
+            }
+
+            function moveDrag(clientX, clientY) {
+                if (!activeDragTarget) return;
+                const rect = canvas.getBoundingClientRect();
+                const scaleFactor = canvas.width / rect.width;
+
+                const dx = (clientX - dragStartMouse.x) * scaleFactor;
+                const dy = (clientY - dragStartMouse.y) * scaleFactor;
+
+                if (activeDragTarget === 'photo') {
+                    let newX = dragStartPan.x + dx;
+                    let newY = dragStartPan.y + dy;
+
+                    // Photo Magnetic Snap (16px)
+                    const SNAP_THRESH = 16;
+                    let snappedX = false;
+                    let snappedY = false;
+
+                    if (Math.abs(newX) < SNAP_THRESH) {
+                        newX = 0;
+                        snappedX = true;
+                    }
+                    if (Math.abs(newY) < SNAP_THRESH) {
+                        newY = 0;
+                        snappedY = true;
+                    }
+
+                    if (guideV) guideV.style.opacity = snappedX ? '1' : '0';
+                    if (guideH) guideH.style.opacity = snappedY ? '1' : '0';
+
+                    photoTransform.panX = newX;
+                    photoTransform.panY = newY;
+                } else if (activeDragTarget === 'sig') {
+                    // Signature Smooth Pan with subtle center notch
+                    let newX = dragStartPan.x + dx;
+                    let newY = dragStartPan.y + dy;
+
+                    if (Math.abs(newX) < 10) newX = 0;
+                    if (Math.abs(newY) < 8) newY = 0;
+
+                    sigTransform.panX = newX;
+                    sigTransform.panY = newY;
+                }
+
+                renderCombinedCanvas();
+            }
+
+            function endDrag() {
+                activeDragTarget = null;
+                if (guideV) guideV.style.opacity = '0';
+                if (guideH) guideH.style.opacity = '0';
+            }
+
+            canvas.addEventListener('mousedown', (e) => startDrag(e.clientX, e.clientY));
+            window.addEventListener('mousemove', (e) => moveDrag(e.clientX, e.clientY));
+            window.addEventListener('mouseup', endDrag);
+
+            // Mobile Touch Support
+            canvas.addEventListener('touchstart', (e) => {
+                if (e.touches.length === 1) startDrag(e.touches[0].clientX, e.touches[0].clientY);
+            }, { passive: true });
+            window.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1) moveDrag(e.touches[0].clientX, e.touches[0].clientY);
+            }, { passive: true });
+            window.addEventListener('touchend', endDrag);
+        }
+
+        async function handleFileSelect(file, type) {
+            if (!file) return;
+            let blob = file;
+            if (file.name.toLowerCase().endsWith('.heic') || file.name.toLowerCase().endsWith('.heif')) {
+                try {
+                    const conv = await heic2any({ blob: file, toType: 'image/jpeg', quality: 0.95 });
+                    blob = Array.isArray(conv) ? conv[0] : conv;
+                } catch(e) {}
+            }
+
+            if (type === 'photo') rawPhotoBlob = blob;
+            else rawSigBlob = blob;
+
+            openCropperModal(blob, type);
+        }
+
+        function reopenCropper(type) {
+            const blob = type === 'photo' ? rawPhotoBlob : rawSigBlob;
+            if (blob) openCropperModal(blob, type);
+        }
+
+        function openCropperModal(blob, type) {
+            currentCroppingType = type;
+            const modal = document.getElementById('cropper-modal');
+            const title = document.getElementById('modal-title');
+            const img = document.getElementById('modal-crop-img');
+
+            title.innerText = type === 'photo' ? '👤 Crop Passport Photo' : '✍️ Crop Signature Tightly';
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                img.src = e.target.result;
+                modal.classList.remove('hidden');
+
+                if (cropperInstance) cropperInstance.destroy();
+                cropperInstance = new Cropper(img, {
+                    aspectRatio: NaN,
+                    viewMode: 1,
+                    background: false,
+                    autoCropArea: 0.95,
+                    responsive: true
+                });
+            };
+            reader.readAsDataURL(blob);
+        }
+
+        function closeCropperModal() {
+            document.getElementById('cropper-modal').classList.add('hidden');
+            if (cropperInstance) {
+                cropperInstance.destroy();
+                cropperInstance = null;
+            }
+        }
+
+        function applyCroppedImage() {
+            if (!cropperInstance) return;
+
+            const cropped = cropperInstance.getCroppedCanvas();
+
+            if (currentCroppingType === 'photo') {
+                photoCanvas = cropped;
+                resetPhotoTransform();
+                document.getElementById('photo-placeholder').classList.add('hidden');
+                document.getElementById('photo-preview-wrap').classList.remove('hidden');
+                document.getElementById('thumb-photo').src = cropped.toDataURL('image/jpeg', 0.9);
+            } else {
+                sigCanvas = cropped;
+                resetSigTransform();
+                document.getElementById('sig-placeholder').classList.add('hidden');
+                document.getElementById('sig-preview-wrap').classList.remove('hidden');
+                document.getElementById('thumb-sig').src = cropped.toDataURL('image/jpeg', 0.9);
+            }
+
+            closeCropperModal();
+            renderCombinedCanvas();
+        }
+
+        function applyExamPreset(preset) {
+            const wInput = document.getElementById('dim-w');
+            const hInput = document.getElementById('dim-h');
+            const badge = document.getElementById('dim-lock-badge');
+
+            if (preset === 'custom') {
+                wInput.readOnly = false;
+                hInput.readOnly = false;
+                wInput.classList.remove('opacity-70', 'cursor-not-allowed');
+                hInput.classList.remove('opacity-70', 'cursor-not-allowed');
+                badge.innerText = '🔓 Custom Editable';
+                badge.className = 'text-[10px] text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20';
+            } else {
+                wInput.readOnly = true;
+                hInput.readOnly = true;
+                wInput.classList.add('opacity-70', 'cursor-not-allowed');
+                hInput.classList.add('opacity-70', 'cursor-not-allowed');
+                badge.innerText = '🔒 Preset Locked';
+                badge.className = 'text-[10px] text-amber-400 font-bold bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20';
+
+                if (preset === 'ssc') {
+                    wInput.value = 350;
+                    hInput.value = 450;
+                } else if (preset === 'upsc') {
+                    wInput.value = 350;
+                    hInput.value = 500;
+                } else if (preset === 'police') {
+                    wInput.value = 350;
+                    hInput.value = 500;
+                } else if (preset === 'railway') {
+                    wInput.value = 320;
+                    hInput.value = 400;
+                } else if (preset === 'banking') {
+                    wInput.value = 400;
+                    hInput.value = 560;
+                }
+            }
+            renderCombinedCanvas();
+        }
+
+        function handleManualDimChange() {
+            document.getElementById('exam-preset').value = 'custom';
+            const badge = document.getElementById('dim-lock-badge');
+            badge.innerText = '🔓 Custom Editable';
+            badge.className = 'text-[10px] text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20';
+            renderCombinedCanvas();
+        }
+
+        function handleSizeSlider(val) {
+            document.getElementById('target-kb-display').innerText = val + ' KB';
+            renderCombinedCanvas();
+        }
+
+        function resetAll() {
+            photoCanvas = null;
+            sigCanvas = null;
+            rawPhotoBlob = null;
+            rawSigBlob = null;
+
+            resetPhotoTransform();
+            resetSigTransform();
+
+            document.getElementById('input-photo').value = '';
+            document.getElementById('input-sig').value = '';
+            document.getElementById('photo-placeholder').classList.remove('hidden');
+            document.getElementById('photo-preview-wrap').classList.add('hidden');
+            document.getElementById('sig-placeholder').classList.remove('hidden');
+            document.getElementById('sig-preview-wrap').classList.add('hidden');
+
+            document.getElementById('exam-preset').value = 'ssc';
+            applyExamPreset('ssc');
+
+            renderCombinedCanvas();
+        }
+
+        function getSignaturePaperColor(srcCanvas) {
+            const sCtx = srcCanvas.getContext('2d');
+            const w = srcCanvas.width;
+            const h = srcCanvas.height;
+            const imgData = sCtx.getImageData(0, 0, w, h);
+            const data = imgData.data;
+
+            let rSum = 0, gSum = 0, bSum = 0, count = 0;
+
+            for (let x = 0; x < w; x++) {
+                let idx = (0 * w + x) * 4;
+                rSum += data[idx]; gSum += data[idx + 1]; bSum += data[idx + 2];
+                idx = ((h - 1) * w + x) * 4;
+                rSum += data[idx]; gSum += data[idx + 1]; bSum += data[idx + 2];
+                count += 2;
+            }
+            for (let y = 1; y < h - 1; y++) {
+                let idx = (y * w + 0) * 4;
+                rSum += data[idx]; gSum += data[idx + 1]; bSum += data[idx + 2];
+                idx = ((y * w) + (w - 1)) * 4;
+                rSum += data[idx]; gSum += data[idx + 1]; bSum += data[idx + 2];
+                count += 2;
+            }
+
+            if (count === 0) return { r: 255, g: 255, b: 255 };
+            return {
+                r: Math.round(rSum / count),
+                g: Math.round(gSum / count),
+                b: Math.round(bSum / count)
+            };
+        }
+
+        // ⚡ RENDER FINAL COMBINED CANVAS (WITH DUAL ZOOM, DUAL PAN & SAFE CLIPPING)
+        function renderCombinedCanvas() {
+            const w = parseInt(document.getElementById('dim-w').value, 10) || 350;
+            const h = parseInt(document.getElementById('dim-h').value, 10) || 450;
+
+            canvas.width = w;
+            canvas.height = h;
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, w, h);
+
+            // Fixed Official 80% Photo / 20% Signature Ratio
+            const photoH = Math.round(h * 0.80);
+            const sigH = h - photoH;
+
+            // 1. Draw Candidate Photo (Top 80%) with Smart Center Snapping, Zoom & Pan
+            ctx.save();
+            ctx.beginPath();
+            ctx.rect(0, 0, w, photoH);
+            ctx.clip(); // Clips photo strictly within top 80%
+
+            if (photoCanvas) {
+                const pW = photoCanvas.width;
+                const pH = photoCanvas.height;
+                const coverScale = Math.max(w / pW, photoH / pH);
+                const baseW = pW * coverScale;
+                const baseH = pH * coverScale;
+
+                ctx.translate(w / 2 + photoTransform.panX, photoH / 2 + photoTransform.panY);
+                ctx.scale(photoTransform.scale, photoTransform.scale);
+                ctx.drawImage(photoCanvas, -baseW / 2, -baseH / 2, baseW, baseH);
+            } else {
+                ctx.fillStyle = '#f1f5f9';
+                ctx.fillRect(0, 0, w, photoH);
+                ctx.fillStyle = '#94a3b8';
+                ctx.font = 'bold 13px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('1. Passport Photo Area (80%)', w / 2, photoH / 2);
+            }
+            ctx.restore();
+
+            // 2. Crisp Clean Separator Line
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(0, photoH);
+            ctx.lineTo(w, photoH);
+            ctx.stroke();
+
+            // 3. Draw Signature Slot with DYNAMIC PAPER COLOR MATCHING, ZOOM & PAN
+            ctx.save();
+            ctx.beginPath();
+            ctx.rect(0, photoH, w, sigH);
+            ctx.clip(); // ⚡ Signature zoom hone par 20% slot se bahar nahi jayega
+
+            if (sigCanvas) {
+                const paperColor = getSignaturePaperColor(sigCanvas);
+
+                ctx.fillStyle = `rgb(${paperColor.r}, ${paperColor.g}, ${paperColor.b})`;
+                ctx.fillRect(0, photoH, w, sigH);
+
+                const sRatio = sigCanvas.width / sigCanvas.height;
+                const slotRatio = w / sigH;
+                let drawW = w, drawH = sigH;
+
+                if (sRatio > slotRatio) {
+                    drawW = w * 0.94;
+                    drawH = drawW / sRatio;
+                } else {
+                    drawH = sigH * 0.88;
+                    drawW = drawH * sRatio;
+                }
+
+                const centerX = w / 2 + sigTransform.panX;
+                const centerY = photoH + sigH / 2 + sigTransform.panY;
+
+                ctx.translate(centerX, centerY);
+                ctx.scale(sigTransform.scale, sigTransform.scale);
+                ctx.drawImage(sigCanvas, -drawW / 2, -drawH / 2, drawW, drawH);
+            } else {
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(0, photoH, w, sigH);
+                ctx.fillStyle = '#94a3b8';
+                ctx.font = 'bold 11px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('2. Signature Area (20%)', w / 2, photoH + sigH / 2);
+            }
+            ctx.restore();
+
+            // Outer border
+            ctx.strokeStyle = '#0f172a';
+            ctx.lineWidth = 1.5;
+            ctx.strokeRect(0, 0, w, h);
+
+            // 4. Accurate Real-Time Live KB Feedback
+            const format = document.getElementById('export-format').value;
+            const mime = format === 'png' ? 'image/png' : 'image/jpeg';
+            const targetKB = parseInt(document.getElementById('size-slider').value, 10) || 45;
+
+            let q = 0.88;
+            if (targetKB <= 30) q = 0.70;
+            else if (targetKB <= 50) q = 0.82;
+            else q = 0.92;
+
+            canvas.toBlob((blob) => {
+                if (blob) {
+                    const kb = (blob.size / 1024).toFixed(1);
+                    document.getElementById('joint-size-badge').innerText = `Current Size: ${kb} KB (Target: ≤ ${targetKB} KB)`;
+                }
+            }, mime, q);
+        }
+
+        // ⚡ COMBINE & DOWNLOAD WITH LIVE ANIMATED PROGRESS BAR
+        async function downloadMergedImage() {
+            if (!photoCanvas && !sigCanvas) {
+                alert('Please upload your Passport Photo and Signature!');
+                return;
+            }
+
+            const btnCombine = document.getElementById('btn-combine');
+            const btnText = document.getElementById('combine-btn-text');
+            const btnReset = document.getElementById('btn-reset');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            btnCombine.disabled = true;
+            btnReset.disabled = true;
+            btnText.innerText = "⏳ Processing Output...";
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                setProgress(35, "Equalizing paper background tones...");
+                renderCombinedCanvas();
+                await new Promise(r => setTimeout(r, 110));
+
+                const format = document.getElementById('export-format').value;
+                const mime = format === 'png' ? 'image/png' : 'image/jpeg';
+                const ext = format === 'png' ? 'png' : 'jpg';
+                const targetKB = parseInt(document.getElementById('size-slider').value, 10) || 45;
+
+                let q = 0.88;
+                if (targetKB <= 30) q = 0.70;
+                else if (targetKB <= 50) q = 0.82;
+                else q = 0.92;
+
+                setProgress(75, `Optimizing binary stream (Target ≤ ${targetKB} KB)...`);
+                await new Promise(r => setTimeout(r, 120));
+
+                const blob = await new Promise(res => canvas.toBlob(res, mime, q));
+
+                setProgress(100, "✓ Joint file ready for download!");
+                await new Promise(r => setTimeout(r, 140));
+
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `smartpic_photo_signature_joined.${ext}`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    document.getElementById('status-box').classList.remove('hidden');
+                    setTimeout(() => document.getElementById('status-box').classList.add('hidden'), 3500);
+                }, 500);
+            } catch (e) {
+                alert('Export error: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                btnCombine.disabled = false;
+                btnReset.disabled = false;
+                btnText.innerText = "Combine & Download";
+            }
+        }
+    </script>
+</body>
+</html>

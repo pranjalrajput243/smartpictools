@@ -1,0 +1,67 @@
+<footer class="border-t border-slate-800 bg-slate-950 pt-12 pb-8 px-4 sm:px-6 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800 items-start">
+
+            <!-- Brand, Privacy Note & Tool Category Buttons -->
+            <div class="md:col-span-7 space-y-4">
+                <a href="/" class="inline-flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-md shadow-indigo-500/20 group-hover:scale-105 transition">
+                        <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M54 14 L22 55 L47 55 L42 84 L76 44 L54 44 Z" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-lg font-extrabold tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                        <span class="block text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Browser Studio</span>
+                    </div>
+                </a>
+
+                <p class="text-xs text-slate-400 leading-relaxed max-w-xl">
+                    Browser-based image, exam document, and PDF tools built for local processing with zero permanent storage of user files.
+                </p>
+
+                <!-- Category Action Buttons (Instant Filter + Smooth Scroll) -->
+                <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                    <a href="/?cat=photo#tools-section" onclick="if(typeof setCategoryFilter==='function'){event.preventDefault();setCategoryFilter('photo');document.getElementById('tools-section')?.scrollIntoView({behavior:'smooth'});}" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 shadow-md shadow-indigo-500/20 transition active:scale-95 inline-flex items-center gap-1.5">
+                        <span>Image Tools</span>
+                        <span>↓</span>
+                    </a>
+                    <a href="/?cat=pdf#tools-section" onclick="if(typeof setCategoryFilter==='function'){event.preventDefault();setCategoryFilter('pdf');document.getElementById('tools-section')?.scrollIntoView({behavior:'smooth'});}" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 shadow-md shadow-indigo-500/20 transition active:scale-95 inline-flex items-center gap-1.5">
+                        <span>PDF Tools</span>
+                        <span>↓</span>
+                    </a>
+                    <a href="/?cat=utility#tools-section" onclick="if(typeof setCategoryFilter==='function'){event.preventDefault();setCategoryFilter('utility');document.getElementById('tools-section')?.scrollIntoView({behavior:'smooth'});}" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 shadow-md shadow-indigo-500/20 transition active:scale-95 inline-flex items-center gap-1.5">
+                        <span>Utility Tools</span>
+                        <span>↓</span>
+                    </a>
+                    <a href="/?cat=all#tools-section" onclick="if(typeof setCategoryFilter==='function'){event.preventDefault();setCategoryFilter('all');document.getElementById('tools-section')?.scrollIntoView({behavior:'smooth'});}" class="px-3.5 py-2 rounded-xl text-xs font-bold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 hover:bg-indigo-500/20 transition">
+                        All Tools
+                    </a>
+                </div>
+
+                <p class="text-[11px] text-slate-400 pt-1">
+                    Support: <a href="mailto:support@smartpictools.in" class="text-indigo-400 font-semibold hover:underline">support@smartpictools.in</a>
+                </p>
+            </div>
+
+            <!-- Company & Legal -->
+            <div class="md:col-span-5 md:pl-8 space-y-3.5">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-white">Company &amp; Legal</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm font-medium text-slate-300">
+                    <a href="/about" class="hover:text-indigo-400 transition">About Us</a>
+                    <a href="/privacy" class="hover:text-indigo-400 transition">Privacy Policy</a>
+                    <a href="/terms" class="hover:text-indigo-400 transition">Terms of Service</a>
+                    <a href="/disclaimer" class="hover:text-indigo-400 transition">Legal Disclaimer</a>
+                    <a href="/contact" class="hover:text-indigo-400 transition">Contact Us</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+            <p>© 2026 <strong class="text-slate-300">SmartPicTools.in</strong> — All rights reserved.</p>
+            <p>Free to use • No watermarks</p>
+        </div>
+    </div>
+</footer>

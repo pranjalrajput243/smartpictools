@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ HIGH-RANKING KEYWORDS FOR ROTATE & FLIP -->
+    <title>Rotate &amp; Flip Image Online Free - 90°, 180°, Mirror Flip | SmartPicTools</title>
+    <meta name="description" content="Rotate sideways photos 90 degrees left or right, or mirror flip horizontally and vertically online for free with instant live preview. 100% private in-browser.">
+    <meta name="keywords" content="rotate image online, flip image horizontally, mirror photo online, rotate photo 90 degrees, fix sideways image, invert image online free">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="https://smartpictools.in/rotate-image">
+    
+    <!-- ⚡ PERMANENT GOOGLE SEARCH CONSOLE VERIFICATION & ADSENSE -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartpictools.in/rotate-image">
+    <meta property="og:title" content="Rotate &amp; Flip Image Online Free - SmartPicTools">
+    <meta property="og:description" content="Fix sideways camera orientations or mirror reverse selfies in 0.05s directly in your browser.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T AUTHOR + FAQ RICH SNIPPET) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Image Rotate & Mirror Flip Studio",
+          "url": "https://smartpictools.in/rotate-image",
+          "description": "Rotate sideways photos 90 degrees clockwise or counter-clockwise, or mirror flip horizontally and vertically with zero server uploads.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why do photos taken on my phone appear sideways when uploaded to websites?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mobile cameras store orientation inside EXIF metadata tags rather than rotating pixels. Many older websites ignore EXIF tags. Saving via SmartPicTools permanently writes the upright pixel layout into the file."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between rotating 180 degrees and flipping vertically?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rotating 180 degrees turns the image completely upside down while preserving text orientation relative to the canvas. Flipping vertically mirrors pixels top-to-bottom across the horizontal centerline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I fix mirrored text in a front-camera selfie?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload the selfie and click 'Flip Horizontal (Mirror)' once. The studio instantaneously reverses pixels horizontally so t-shirt text, signboards, and written documents read cleanly left-to-right."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does rotating or flipping an image reduce its resolution or blur details?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Orthogonal 90-degree rotations and mirror flips remap exact pixel coordinates across swapped width/height axes, preserving crispness with zero cropping or scaling distortion."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .drag-neon-glow {
+            border-color: #6366f1 !important;
+            box-shadow: 0 0 35px rgba(99, 102, 241, 0.45) !important;
+            background-color: rgba(30, 27, 75, 0.4) !important;
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Transform Studio</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="max-w-4xl mx-auto w-full px-4 py-8 sm:py-12 flex-1">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Permanent Pixel Matrix Transform</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight mt-1">Rotate &amp; Flip Image</h1>
+            <p class="mt-2 text-slate-400 text-xs sm:text-sm">Fix sideways photos or create mirrored reflections in 0.05s with real-time live preview.</p>
+        </div>
+
+        <div class="bg-slate-900 rounded-3xl p-5 sm:p-10 border border-slate-800 shadow-2xl relative">
+            
+            <!-- HIDDEN FILE INPUT (Outside drop-area) -->
+            <input type="file" id="file-input" accept="image/*, .heic, .HEIC, .heif, .HEIF" class="hidden">
+
+            <div id="drop-area" role="button" tabindex="0" onclick="triggerFilePicker()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerFilePicker();}" class="border-2 border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/60 hover:bg-indigo-950/20 rounded-2xl p-8 sm:p-14 text-center cursor-pointer transition-all duration-300 select-none">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-3xl sm:text-4xl flex items-center justify-center mx-auto mb-4 shadow-inner">
+                    🔁
+                </div>
+                <h3 class="text-base sm:text-xl font-bold text-white mb-1.5">Select Photo to Rotate or Flip</h3>
+                <p class="text-xs sm:text-sm text-slate-400">Supports JPG, PNG, WEBP, and iPhone HEIC (100% Private In-Browser)</p>
+            </div>
+
+            <div id="workspace" class="hidden mt-6 space-y-6">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">⚡ Live Canvas Preview</span>
+                    <button type="button" onclick="triggerFilePicker()" class="text-xs font-bold text-indigo-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition">
+                        🔄 Change Photo
+                    </button>
+                </div>
+
+                <!-- LIVE CANVAS PREVIEW -->
+                <div class="bg-slate-950/80 p-3 sm:p-4 rounded-2xl border border-slate-800 flex items-center justify-center max-h-[340px] sm:max-h-[380px] overflow-hidden">
+                    <canvas id="preview-canvas" class="max-h-[300px] sm:max-h-[340px] w-auto rounded-xl object-contain shadow-2xl"></canvas>
+                </div>
+
+                <!-- TRANSFORM CONTROLS -->
+                <div class="bg-slate-950/80 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-4">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                        <button type="button" onclick="rotate(-90)" class="py-3 px-3 rounded-xl bg-slate-900 hover:bg-indigo-600 text-xs font-bold text-white border border-slate-700 hover:border-indigo-500 transition flex items-center justify-center gap-1.5 active:scale-95">
+                            ↶ Rotate Left 90°
+                        </button>
+                        <button type="button" onclick="rotate(90)" class="py-3 px-3 rounded-xl bg-slate-900 hover:bg-indigo-600 text-xs font-bold text-white border border-slate-700 hover:border-indigo-500 transition flex items-center justify-center gap-1.5 active:scale-95">
+                            ↷ Rotate Right 90°
+                        </button>
+                        <button type="button" onclick="flip('h')" class="py-3 px-3 rounded-xl bg-slate-900 hover:bg-purple-600 text-xs font-bold text-white border border-slate-700 hover:border-purple-500 transition flex items-center justify-center gap-1.5 active:scale-95">
+                            ⇄ Flip Horizontal
+                        </button>
+                        <button type="button" onclick="flip('v')" class="py-3 px-3 rounded-xl bg-slate-900 hover:bg-purple-600 text-xs font-bold text-white border border-slate-700 hover:border-purple-500 transition flex items-center justify-center gap-1.5 active:scale-95">
+                            ⇅ Flip Vertical
+                        </button>
+                    </div>
+                    <div class="flex items-center justify-between text-xs pt-2 border-t border-slate-800/80">
+                        <span id="status-readout" class="text-indigo-400 font-bold">Rotation: 0° | Mirror: None</span>
+                        <button type="button" onclick="resetTransform()" class="text-slate-400 hover:text-white font-bold underline">🔄 Reset</button>
+                    </div>
+                </div>
+
+                <!-- ⚡ LIVE DOWNLOAD PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-4 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Applying coordinate matrix...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 transition-all duration-150" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <button type="button" id="dl-btn" onclick="executeDownload()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-indigo-500/25 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                    <span id="dl-btn-text">📥 Download Transformed Image</span>
+                </button>
+            </div>
+
+            <div id="status-box" class="hidden mt-5 p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+                <p class="text-emerald-400 font-bold text-xs sm:text-sm">🎉 Success! Image transformed and downloaded directly to your device.</p>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+            
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">2D Pixel Coordinate Engine Verified:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Baked-in EXIF orientation flattening, orthogonal rotation, and lossless mirror reflection.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    Zero Server Storage • Client RAM
+                </span>
+            </div>
+
+            <!-- 1. COMPREHENSIVE ROTATION & MIRRORING TECHNICAL GUIDE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📖</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">The Complete Guide to Image Orientation &amp; EXIF Correction</h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    <p>
+                        Improper image orientation and backwards mirror reflections are among the most common formatting frustrations when working with digital photography, scanned documents, and mobile front-facing cameras. Modern smartphones and DSLR cameras frequently record portrait photographs sideways inside raw pixel memory and merely attach an invisible <strong>EXIF Orientation Metadata Tag</strong> instructing modern operating systems to visually spin the image during playback.
+                    </p>
+                    <p>
+                        When these photos are uploaded to legacy job application portals, government recruitment forms, older email clients, or e-commerce marketplaces that ignore EXIF orientation tags, the uploaded photo appears completely sideways or upside down. Similarly, mobile front-facing selfie cameras frequently save horizontal mirror-reversed images where background signboards, shirt logos, and handwritten notes appear completely backwards—which fails automated identity and document verification checks.
+                    </p>
+                    <p>
+                        Fixing orientation inside heavy desktop photo editors requires installing bloated software and exporting manually. SmartPicTools solves this instantaneously inside your browser through mathematical 2D affine canvas matrix transformations. Unlike basic metadata editors that only toggle an EXIF flag, our studio physically rotates and permanently flattens pixel coordinates into an upright JPEG, guaranteeing 100% consistent display across every device and upload portal.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. COORDINATE TRANSFORMATION MATRIX TABLE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Image Transformation Operations Matrix</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Transform Action</th>
+                                <th class="py-3 px-4">Geometric Matrix Effect</th>
+                                <th class="py-3 px-4">Dimension Behavior</th>
+                                <th class="py-3 px-4">Common Real-World Use Case</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Rotate Right 90° (CW)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">+90° Clockwise Turn</td>
+                                <td class="py-3 px-4">Width &amp; Height Swap</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Fix Sideways Portrait &amp; Scanned Certificates</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Rotate Left 90° (CCW)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">-90° Counter-Clockwise</td>
+                                <td class="py-3 px-4">Width &amp; Height Swap</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Align Horizontal Receipts &amp; Landscape Photos</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Rotate 180° (2x Click)</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">Full 180° Inversion</td>
+                                <td class="py-3 px-4">Dimensions Unchanged</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Fix Upside-Down Document &amp; PDF Captures</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Flip Horizontal (Mirror)</td>
+                                <td class="py-3 px-4 text-purple-400 font-bold">X-Axis Scale (-1, 1)</td>
+                                <td class="py-3 px-4">Dimensions Unchanged</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Fix Reversed Front-Camera Selfies &amp; Backwards Text</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Flip Vertical</td>
+                                <td class="py-3 px-4 text-purple-400 font-bold">Y-Axis Scale (1, -1)</td>
+                                <td class="py-3 px-4">Dimensions Unchanged</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Create Creative Water Reflection Effects</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3. STEP-BY-STEP WORKFLOW CARDS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Rotate &amp; Mirror Images Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Upload Sideways or Mirrored Photo</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Select any JPG, PNG, WEBP, or iPhone HEIC photo. Everything opens instantly in browser memory with zero remote server transfer.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Apply 90° Rotation or Mirror Flip</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Tap <strong>Rotate Left 90°</strong> or <strong>Rotate Right 90°</strong> to align upright, or click <strong>Flip Horizontal</strong> to fix backwards selfie text.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Verify Live Matrix Readout</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Inspect the live canvas preview and coordinate status indicator (e.g. <code>Rotation: 90° | Mirror: None</code>), or hit Reset anytime.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Download Upright High-Res JPEG</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click 'Download Transformed Image' to watch the progress bar permanently bake your orientation into a sharp, portal-safe file.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Transform Studio?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🎯</span> Permanent Pixel-Baked EXIF Fix
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Instead of tweaking fragile EXIF metadata tags that exam portals ignore, our canvas matrix physically rewrites upright pixel layouts so images appear right-side-up everywhere.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">💎</span> Exact 1:1 Resolution Preservation
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Orthogonal 90-degree rotations and horizontal/vertical reflections remap pixels cleanly without shrinking dimensions, cropping borders, or softening edges.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">⚡</span> Instant Multi-Transform Preview
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Combine rotations and horizontal/vertical mirror flips seamlessly in real time with 0.05s hardware-accelerated canvas rendering before saving.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> 100% Private Local Processing
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Your private portraits, scanned certificates, and identity documents remain inside your browser's temporary memory (RAM) with zero server uploads.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH BLUE ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why do photos taken on my phone appear sideways when uploaded to websites?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Smartphones store sensor images horizontally and attach an invisible EXIF Orientation metadata tag telling apps to rotate them visually. Older upload portals ignore EXIF tags, showing the photo sideways. Exporting via SmartPicTools permanently bakes the upright orientation into the pixels themselves.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How do I fix mirrored text in a front-camera selfie?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Upload the selfie and click <strong>⇄ Flip Horizontal</strong> once. The engine mirrors the pixels left-to-right instantaneously so signboards, name badges, and printed t-shirt text read cleanly and accurately.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the difference between rotating 180 degrees and flipping vertically?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Rotating 180 degrees (clicking Rotate Left or Right twice) turns an upside-down photo right-side up while keeping left and right sides normal. Flipping vertically creates a mirror reflection across the top-bottom axis, which mirrors text backwards vertically.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Does rotating or flipping an image reduce its resolution or blur details?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            No. Exact 90-degree rotations and orthogonal flips swap canvas width and height axes without interpolating or blurring pixels, exporting at crisp 92% JPEG quality.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I rotate and flip Apple iPhone HEIC photos directly?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. Select any <code>.heic</code> or <code>.heif</code> photo from your iPhone or computer—it is decoded client-side in your browser, rotated or flipped cleanly, and saved as a universal JPEG ready for any portal.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I combine rotation and mirror flipping together on the same photo?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. You can rotate any number of 90-degree steps and toggle horizontal or vertical flips simultaneously while watching the live canvas and status readout update in real time.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my rotated or mirrored photos stored on your servers?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. All image decoding and 2D matrix transformations execute strictly inside your device's browser memory (RAM) with zero server transmission or storage.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <script>
+        let currentFile = null;
+        let loadedImg = new Image();
+        let angle = 0;
+        let flipH = 1;
+        let flipV = 1;
+        const canvas = document.getElementById('preview-canvas');
+        const ctx = canvas.getContext('2d');
+        const dropArea = document.getElementById('drop-area');
+        const fileInput = document.getElementById('file-input');
+
+        function triggerFilePicker() {
+            fileInput.value = '';
+            fileInput.click();
+        }
+
+        ['dragenter', 'dragover'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.add('drag-neon-glow');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.remove('drag-neon-glow');
+            }, false);
+        });
+
+        dropArea.addEventListener('drop', (e) => {
+            if (e.dataTransfer && e.dataTransfer.files.length > 0) handleFile(e.dataTransfer.files[0]);
+        });
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) handleFile(e.target.files[0]);
+        });
+
+        async function handleFile(file) {
+            currentFile = file;
+            let displayBlob = file;
+
+            if (file.name.toLowerCase().endsWith('.heic') || file.name.toLowerCase().endsWith('.heif')) {
+                try {
+                    const conv = await heic2any({ blob: file, toType: 'image/jpeg', quality: 0.92 });
+                    displayBlob = Array.isArray(conv) ? conv[0] : conv;
+                } catch (e) {}
+            }
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                loadedImg.onload = () => {
+                    angle = 0; flipH = 1; flipV = 1;
+                    document.getElementById('drop-area').classList.add('hidden');
+                    document.getElementById('workspace').classList.remove('hidden');
+                    document.getElementById('status-box').classList.add('hidden');
+                    renderPreview();
+                };
+                loadedImg.src = e.target.result;
+            };
+            reader.readAsDataURL(displayBlob);
+        }
+
+        function animateCanvas(startTransform) {
+            canvas.style.transition = 'none';
+            canvas.style.transform = startTransform;
+            void canvas.offsetWidth; // Force instant reflow
+            canvas.style.transition = 'transform 0.32s cubic-bezier(0.22, 1, 0.36, 1)';
+            canvas.style.transform = 'none';
+        }
+
+        function rotate(deg) {
+            angle += deg;
+            renderPreview();
+            animateCanvas(`rotate(${-deg}deg) scale(0.94)`);
+        }
+
+        function flip(dir) {
+            if (dir === 'h') {
+                flipH *= -1;
+                renderPreview();
+                animateCanvas('scaleX(-1)');
+            }
+            if (dir === 'v') {
+                flipV *= -1;
+                renderPreview();
+                animateCanvas('scaleY(-1)');
+            }
+        }
+
+        function resetTransform() {
+            angle = 0; flipH = 1; flipV = 1;
+            renderPreview();
+            animateCanvas('scale(0.92)');
+        }
+
+        function renderPreview() {
+            if (!loadedImg.src || !loadedImg.naturalWidth) return;
+            const rad = angle * Math.PI / 180;
+            const isSwapped = Math.abs(angle % 180) === 90;
+
+            canvas.width = isSwapped ? loadedImg.naturalHeight : loadedImg.naturalWidth;
+            canvas.height = isSwapped ? loadedImg.naturalWidth : loadedImg.naturalHeight;
+
+            ctx.save();
+            ctx.translate(canvas.width / 2, canvas.height / 2);
+            ctx.rotate(rad);
+            ctx.scale(flipH, flipV);
+            ctx.drawImage(loadedImg, -loadedImg.naturalWidth / 2, -loadedImg.naturalHeight / 2);
+            ctx.restore();
+
+            let deg = ((angle % 360) + 360) % 360;
+            let mTxt = (flipH === -1 && flipV === -1) ? 'H & V' : (flipH === -1 ? 'Horizontal' : (flipV === -1 ? 'Vertical' : 'None'));
+            document.getElementById('status-readout').innerText = `Rotation: ${deg}° | Mirror: ${mTxt}`;
+        }
+
+        async function executeDownload() {
+            if (!loadedImg.src) return;
+
+            const dlBtn = document.getElementById('dl-btn');
+            const dlBtnText = document.getElementById('dl-btn-text');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            dlBtn.disabled = true;
+            dlBtnText.innerText = "⏳ Transforming...";
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                setProgress(40, "Baking upright pixel coordinates...");
+                renderPreview();
+                await new Promise(r => setTimeout(r, 120));
+
+                setProgress(80, "Encoding high-resolution JPEG...");
+                const blob = await new Promise(res => canvas.toBlob(res, 'image/jpeg', 0.92));
+
+                setProgress(100, "✓ Image ready for download!");
+                await new Promise(r => setTimeout(r, 150));
+
+                const rawName = currentFile ? (currentFile.name.substring(0, currentFile.name.lastIndexOf('.')) || currentFile.name) : 'photo';
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `smartpic_transformed_${rawName}.jpg`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 3000);
+
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    document.getElementById('status-box').classList.remove('hidden');
+                }, 500);
+            } catch (e) {
+                alert('Export error: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                dlBtn.disabled = false;
+                dlBtnText.innerText = "📥 Download Transformed Image";
+            }
+        }
+    </script>
+</body>
+</html>

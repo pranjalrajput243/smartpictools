@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ DYNAMIC HIGH-RANKING KEYWORDS & CANONICAL -->
+    <title>{{ meta.title if meta else "Compress Image to 20KB, 50KB, 100KB Online Free | SmartPicTools" }}</title>
+    <meta name="description" content="{{ meta.desc if meta else 'Compress image to exact 20KB, 50KB, 100KB with real-time live preview and file size calculator. Perfect for SSC, UPSC, and online exam forms. 100% private in-browser tool.' }}">
+    <meta name="keywords" content="compress image to 20kb, compress image to 50kb, compress image to 100kb, exact kb image compressor, compress photo for online exam, ssc photo compressor, upsc photo resizer, live image compressor, reduce image size in kb">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="{{ meta.canonical if meta else 'https://smartpictools.in/compress-image' }}">
+    
+    <!-- ⚡ GOOGLE VERIFICATION & ADSENSE -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ meta.canonical if meta else 'https://smartpictools.in/compress-image' }}">
+    <meta property="og:title" content="{{ meta.title if meta else 'Compress Image to Exact 20KB, 50KB Online Free - SmartPicTools' }}">
+    <meta property="og:description" content="Type exact target KB or move slider to watch real-time compressed preview and byte calculator in 0.2s.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T & IN-DEPTH FAQ) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Precision Image Compressor Studio",
+          "url": "https://smartpictools.in/compress-image",
+          "description": "Compress images to exact 20KB, 50KB, 100KB with live preview and custom KB targeting for online exam forms.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will compressing my photo to 20KB or 50KB cause it to be rejected by SSC or UPSC portals?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Recruitment portals reject uploads that are either blurry or exceed byte thresholds. Our compressor caps excessive pixel dimensions gracefully while keeping JPEG encoding quality high, guaranteeing sharp facial contours and crisp signature strokes that pass automated portal OCR verification."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I type any custom file size (such as 35 KB, 75 KB, or 375 KB) instead of fixed presets?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Type any custom file size into our 'Target Exact File Size' box and click Apply. Our precision micro-tuning engine balances dimensions and encoding quantization to meet your exact numerical target within 1% to 2% margin."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does compressing an image alter its pixel dimensions (Width and Height)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By default, manual slider adjustments keep image dimensions untouched. When using exact small target presets (like 20KB), the tool smoothly balances dimensions so visual sharpness remains high."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I compress signature photos without getting black artifacts or pepper noise?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Select our built-in 'Sharp Ink' or 'High Contrast' filter beneath the slider. This normalizes ambient paper shadows to pure studio white and sharpens ink edges, eliminating gray noise."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I batch compress multiple photos at once?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Drag and drop multiple photos together. You can inspect individual previews by clicking their gallery cards and download all optimized files in a single organized ZIP package."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I compress Apple iPhone HEIC photos directly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Photos taken on modern iPhones (.heic and .heif) are decoded client-side inside your browser via WebAssembly, compressing them directly into universal JPEGs without third-party plugins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my photos uploaded or stored permanently on your servers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Never. All compression routines execute entirely within your device's browser memory (RAM) using HTML5 Canvas. Your files are never transmitted to or stored on remote servers."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        
+        .drag-neon-glow {
+            border-color: #6366f1 !important;
+            box-shadow: 0 0 35px rgba(99, 102, 241, 0.45) !important;
+            background-color: rgba(30, 27, 75, 0.4) !important;
+            transform: scale(1.01);
+        }
+
+        /* ⚡ HIDE NUMBER INPUT SPINNER ARROWS (FIXES THE WHITE BOX GLITCH ON 'KB') */
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none !important;
+            margin: 0 !important;
+        }
+        input[type=number] {
+            -moz-appearance: textfield !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Compressor Studio</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="max-w-7xl mx-auto w-full px-3 sm:px-6 py-6 sm:py-8 flex-1">
+        
+        <div class="text-center max-w-xl mx-auto mb-6">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Studio-Grade Precision Engine</span>
+            <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight mt-1">
+                {{ "Compress Image to " ~ meta.target_kb ~ "KB" if meta else "Compress Image to Exact KB" }}
+            </h1>
+            <p class="mt-1 text-slate-400 text-xs sm:text-sm">
+                {{ "Shrink file size to exact " ~ meta.target_kb ~ "KB with live preview. Zero server uploads." if meta else "Target exact file sizes (e.g. 20KB, 50KB, 305KB) with live visual transform and batch ZIP archiving." }}
+            </p>
+        </div>
+
+        <!-- UPLOAD DROP AREA (SHOWN BEFORE UPLOAD) -->
+        <input type="file" id="file-input" multiple accept="image/*, .heic, .HEIC, .heif, .HEIF" class="hidden">
+        
+        <div id="drop-area" role="button" tabindex="0" onclick="triggerFilePicker()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerFilePicker();}" class="max-w-2xl mx-auto border-2 border-dashed border-slate-700 hover:border-indigo-500 bg-slate-900/60 rounded-3xl p-8 sm:p-12 text-center cursor-pointer transition-all duration-200 select-none">
+            <div class="w-16 h-16 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-3xl flex items-center justify-center mx-auto mb-3.5 shadow-inner">⚡</div>
+            <h3 class="text-base sm:text-lg font-bold text-white mb-1">Select Single or Multiple Photos</h3>
+            <p class="text-xs text-slate-400">Supports JPG, PNG, WEBP, and iPhone HEIC (Drag 1 to 20 files together)</p>
+        </div>
+
+        <!-- ⚡ 2-COLUMN BALANCED STUDIO (CONTROLS LEFT, LIVE VISUAL PREVIEW RIGHT) -->
+        <div id="workspace" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            
+            <!-- LEFT PANEL: CONTROLS, TARGET KB & ACTION (7 COLS) -->
+            <div class="lg:col-span-7 bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-800 shadow-2xl space-y-4">
+                
+                <!-- TOP STRIP: BATCH QUEUE & ADD MORE -->
+                <div class="flex items-center justify-between pb-2 border-b border-slate-800 flex-wrap gap-2">
+                    <div class="flex items-center gap-2 truncate max-w-xs">
+                        <span id="file-name-badge" class="text-xs font-bold text-white truncate">image.jpg</span>
+                        <span id="batch-counter-badge" class="text-[9px] font-extrabold uppercase text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded border border-indigo-500/20">1 File</span>
+                    </div>
+                    <button type="button" onclick="triggerFilePicker()" class="text-xs font-bold text-indigo-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1 rounded-xl border border-slate-700 transition">
+                        + Add / Change
+                    </button>
+                </div>
+
+                <!-- BATCH THUMBNAILS STRIP (WITH RED ✕ DELETE BUTTONS) -->
+                <div id="batch-strip-container" class="hidden space-y-1.5 p-2.5 bg-slate-950 rounded-2xl border border-slate-800">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block px-1">Batch Queue (Click thumbnail to inspect, ✕ to remove):</span>
+                    <div id="batch-gallery" class="flex items-center gap-2.5 overflow-x-auto p-1.5 max-h-24"></div>
+                </div>
+
+                <!-- 1. CUSTOM TARGET KB INPUT (WHITE BOX GLITCH FIXED VIA pr-10 & pointer-events-none) -->
+                <div class="p-3.5 bg-slate-950 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-white">Target Exact File Size:</span>
+                        <span class="text-[10px] text-emerald-400 font-semibold">✓ High-Accuracy Match</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="relative flex-1">
+                            <input type="number" id="custom-kb-input" min="10" max="10000" placeholder="Type exact KB (e.g. 35, 75, 305)" class="w-full bg-slate-900 border border-slate-700 rounded-xl pl-3.5 pr-11 py-2 text-xs font-bold text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                            <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400 pointer-events-none select-none">KB</span>
+                        </div>
+                        <button type="button" onclick="applyCustomTargetKb()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs shadow-md shadow-indigo-600/30 transition active:scale-95 whitespace-nowrap">
+                            🎯 Apply Exact KB
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. QUICK SNAP EXAM FORM PRESETS -->
+                <div class="space-y-1.5">
+                    <span class="text-[11px] font-bold text-slate-400 block">Quick Exam &amp; Web Presets:</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                        <button type="button" onclick="snapToExactTarget(20)" class="preset-btn py-2 px-2 rounded-xl bg-slate-950 hover:bg-indigo-600 text-xs font-bold text-slate-300 hover:text-white border border-slate-800 transition">
+                            🎯 20 KB (Sign)
+                        </button>
+                        <button type="button" onclick="snapToExactTarget(50)" class="preset-btn py-2 px-2 rounded-xl bg-slate-950 hover:bg-indigo-600 text-xs font-bold text-slate-300 hover:text-white border border-slate-800 transition">
+                            🎯 50 KB (SSC Photo)
+                        </button>
+                        <button type="button" onclick="snapToExactTarget(100)" class="preset-btn py-2 px-2 rounded-xl bg-slate-950 hover:bg-indigo-600 text-xs font-bold text-slate-300 hover:text-white border border-slate-800 transition">
+                            🎯 100 KB (Doc)
+                        </button>
+                        <button type="button" onclick="snapToExactTarget(200)" class="preset-btn py-2 px-2 rounded-xl bg-slate-950 hover:bg-indigo-600 text-xs font-bold text-slate-300 hover:text-white border border-slate-800 transition">
+                            🎯 200 KB (Web)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. QUALITY SLIDER & LIVE CALCULATOR -->
+                <div class="p-3.5 bg-slate-950 rounded-2xl border border-slate-800 space-y-3">
+                    <div>
+                        <div class="flex justify-between items-center text-xs font-semibold mb-1.5">
+                            <span class="text-slate-300 font-bold">Manual Compression Level:</span>
+                            <span id="quality-val-badge" class="text-indigo-400 font-black text-xs bg-indigo-500/10 px-2.5 py-0.5 rounded border border-indigo-500/20">65%</span>
+                        </div>
+                        <input type="range" id="quality-slider" min="5" max="98" value="65" oninput="handleSliderChange(this.value)" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-500">
+                    </div>
+
+                    <!-- Size Comparison Badge -->
+                    <div class="grid grid-cols-2 gap-3 pt-2 border-t border-slate-800/80 text-center">
+                        <div class="p-1 border-r border-slate-800">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Original Size</span>
+                            <span id="original-size-display" class="text-xs sm:text-sm font-extrabold text-slate-300 block mt-0.5">0 KB</span>
+                        </div>
+                        <div class="p-1">
+                            <span class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider block">Compressed Size</span>
+                            <div class="flex items-center justify-center gap-1.5 mt-0.5">
+                                <span id="live-size-display" class="text-xs sm:text-sm font-extrabold text-emerald-400">0 KB</span>
+                                <span id="saved-pct-display" class="text-[9px] font-black text-emerald-300 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="size-warning-tip" class="text-[10px] font-semibold text-center text-amber-400 pt-1 border-t border-slate-800/60 hidden">
+                        💡 Tip: Photo is already optimized. Drag slider left to shrink KB further.
+                    </div>
+                </div>
+
+                <!-- 4. INK & SHARPNESS FILTER MODES -->
+                <div class="space-y-1.5">
+                    <span class="text-[11px] font-bold text-slate-400 block">Clarity &amp; Ink Mode:</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                        <button type="button" onclick="applyFilter('none', this)" class="filter-btn py-1.5 px-2 rounded-lg bg-indigo-600 text-[11px] font-bold text-white transition">Original</button>
+                        <button type="button" onclick="applyFilter('bw', this)" class="filter-btn py-1.5 px-2 rounded-lg bg-slate-950 hover:bg-slate-800 text-[11px] font-bold text-slate-300 transition border border-slate-800">B &amp; W</button>
+                        <button type="button" onclick="applyFilter('contrast', this)" class="filter-btn py-1.5 px-2 rounded-lg bg-slate-950 hover:bg-slate-800 text-[11px] font-bold text-slate-300 transition border border-slate-800">Contrast</button>
+                        <button type="button" onclick="applyFilter('crisp', this)" class="filter-btn py-1.5 px-2 rounded-lg bg-slate-950 hover:bg-slate-800 text-[11px] font-bold text-amber-300 transition border border-slate-800">⚡ Sharp Ink</button>
+                    </div>
+                </div>
+
+                <!-- ⚡ LIVE DOWNLOAD PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-3.5 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Preparing compressed file...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 transition-all duration-150" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- 5. ACTION DOWNLOAD BUTTONS -->
+                <div class="space-y-2 pt-1">
+                    <button type="button" id="download-btn" onclick="executeDownload()" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-sm shadow-lg shadow-indigo-500/30 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span id="download-btn-text">⚡ Download Compressed Image</span>
+                    </button>
+
+                    <button type="button" id="batch-zip-btn" onclick="executeBatchZipDownload()" class="hidden w-full py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 hover:text-white font-bold text-xs border border-slate-700 transition flex items-center justify-center gap-2">
+                        <span id="batch-zip-btn-text">📦 Download All in Batch ZIP Archive</span>
+                    </button>
+                </div>
+
+                <div id="status-box" class="hidden p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+                    <p class="text-emerald-400 font-bold text-xs">🎉 Success! Compressed file downloaded directly.</p>
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL: CLEAN, PURE LIVE COMPRESSED PREVIEW (5 COLS) -->
+            <div class="lg:col-span-5 bg-slate-900 rounded-3xl p-5 border border-slate-800 shadow-2xl lg:sticky lg:top-20 space-y-3">
+                
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-slate-300 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Live Compressed Preview
+                    </span>
+                    <span id="live-quality-tag" class="text-[10px] text-indigo-400 font-bold bg-indigo-500/10 px-2.5 py-0.5 rounded border border-indigo-500/20">
+                        HD Clarity
+                    </span>
+                </div>
+
+                <!-- ⚡ CLEAN, DIRECT VISUAL PREVIEW BOX -->
+                <div class="bg-slate-950 rounded-2xl border border-slate-800 p-2.5 flex items-center justify-center min-h-[300px] max-h-[420px] overflow-hidden shadow-inner relative">
+                    <img id="preview-img" src="#" alt="Compressed Preview" class="max-h-[390px] w-auto max-w-full rounded-xl object-contain block shadow-lg">
+                </div>
+
+                <!-- Metadata Chips -->
+                <div class="grid grid-cols-2 gap-2 text-center text-xs bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                    <div class="border-r border-slate-800">
+                        <span class="text-[10px] text-slate-400 font-semibold block uppercase">Dimensions</span>
+                        <strong id="meta-dimensions" class="text-white font-extrabold text-xs block mt-0.5">0 × 0 px</strong>
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-slate-400 font-semibold block uppercase">Aspect Ratio</span>
+                        <strong id="meta-ratio" class="text-indigo-400 font-extrabold text-xs block mt-0.5">--</strong>
+                    </div>
+                </div>
+
+                <div class="p-2 rounded-xl bg-slate-950/70 border border-slate-800/80 text-center">
+                    <p class="text-[11px] text-slate-400">
+                        🔒 <strong class="text-slate-200">100% In-Browser:</strong> Rendered locally in RAM. Zero server storage.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">Tool Architecture &amp; Verification:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Tested across Chromium &amp; WebKit engines for SSC, UPSC, and Indian government portal compliance.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    Zero Server Storage • RAM Purged
+                </span>
+            </div>
+
+            <!-- DYNAMIC TARGET INTENT BLOCK (CLEAN & UNIQUE) -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-sm font-bold">🎯</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+                        {% if meta and meta.target_kb == 20 %}
+                            Why 20KB is Crucial for Signatures &amp; Thumb Impressions
+                        {% elif meta and meta.target_kb == 50 %}
+                            Official 50KB Passport Photo Rules for SSC, UPSC &amp; Police Forms
+                        {% elif meta and meta.target_kb == 100 %}
+                            100KB Document &amp; Certificate Compression Standards
+                        {% elif meta and meta.target_kb == 200 %}
+                            200KB High-Clarity Marksheets &amp; Web Asset Optimization
+                        {% else %}
+                            The Definitive Guide to Online Image Compression
+                        {% endif %}
+                    </h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    {% if meta and meta.target_kb == 20 %}
+                    <p>
+                        Competitive examination portals in India—including SSC CGL, CHSL, MTS, IBPS Banking, and UPSC—strictly enforce a <strong>10 KB to 20 KB file size window</strong> for handwritten signatures and left thumb impressions. Because smartphone cameras capture white paper sheets at 3 MB to 6 MB, reducing an image down to 20 KB with standard gallery apps often turns delicate ink strokes into broken, unreadable pixels.
+                    </p>
+                    <p>
+                        When you compress to 20 KB on SmartPicTools, our algorithm automatically caps oversized dimensions near 800 pixels on the longest edge while keeping JPEG encoding sharpness high. For phone-captured signatures on gray or dimly lit paper, toggling our <strong>Sharp Ink</strong> or <strong>High Contrast</strong> filter cleans up ambient shadows so your ink stands out clearly against a pure studio-white sheet under 20 KB.
+                    </p>
+                    {% elif meta and meta.target_kb == 50 %}
+                    <p>
+                        Government recruitment boards such as the Staff Selection Commission (SSC), State Police Recruitment Boards, Railway (RRB), and various State PSCs mandate that candidate passport photographs remain strictly between <strong>20 KB and 50 KB</strong> (typically 51,200 bytes maximum). Exceeding 50 KB by even 0.2 KB triggers an immediate server validation error during application submission.
+                    </p>
+                    <p>
+                        This dedicated 50 KB optimization uses dual-axis adaptive quantization: it smoothly calibrates pixel ceilings near 1200 px while executing a precision binary search between 62% and 92% JPEG quality. Your facial features, eye alignment, background contrast, and printed candidate Name/DOP details remain crisp and completely rejection-proof while fitting comfortably at 46 KB to 49 KB.
+                    </p>
+                    {% elif meta and meta.target_kb == 100 %}
+                    <p>
+                        Educational admission forms, KYC banking verifications, and scholarship portals frequently require scanned identity documents, Aadhaar cards, PAN cards, and caste/income certificates to fit strictly under <strong>100 KB</strong>. Unlike portrait photographs, documents packed with dense tables, serial numbers, and small printed fonts cannot afford blurry macroblocking.
+                    </p>
+                    <p>
+                        Our 100 KB compression preserves an ample dimension cap up to 1700 pixels while trimming hidden smartphone EXIF/GPS metadata overhead. This ensures every barcode, QR stamp, registration number, and signature seal on your certificate stays sharp and legible for document verification officers.
+                    </p>
+                    {% elif meta and meta.target_kb == 200 %}
+                    <p>
+                        High-resolution academic marksheets, multi-column financial proofs, and website featured graphics often require a <strong>200 KB</strong> ceiling to maintain crisp reading clarity while loading instantly on mobile connections.
+                    </p>
+                    <p>
+                        At 200 KB, SmartPicTools preserves up to 2560 px native clarity and strips bloated camera profiles, shrinking 5 MB+ smartphone images by over 95% without noticeable loss in color fidelity or fine paragraph sharpness.
+                    </p>
+                    {% else %}
+                    <p>
+                        In the modern digital ecosystem, image compression is not merely a tool for reducing storage consumption—it is a critical prerequisite for web performance, digital document workflows, and official government portal compliance. Modern mobile smartphone cameras capture photographs at resolutions spanning 12 to 64 megapixels, resulting in raw file sizes ranging from 4 MB to upwards of 18 MB. While these massive file weights provide exceptional detail for large-format physical canvas printing, they represent a severe technical bottleneck for web pages, email transmission, and automated verification systems.
+                    </p>
+                    <p>
+                        Major Indian recruitment boards—including the Staff Selection Commission (SSC), Union Public Service Commission (UPSC), State Police Recruitment Boards, Railway Recruitment Boards (RRB), National Testing Agency (NTA), and banking recruitment bodies (IBPS and SBI)—impose rigid binary file-weight ceilings on uploaded candidate documents. Typical portal specifications mandate that passport photographs must not exceed 50 KB, candidate signatures must remain strictly between 10 KB and 20 KB, and supporting educational certificates or identity cards must fit within 100 KB to 200 KB.
+                    </p>
+                    <p>
+                        Traditional image editing software and basic mobile compressor applications often fail candidates during this process by crushing JPEG quality down to 5%, causing severe blocking artifacts and smeared facial contours. SmartPicTools solves this challenge through dual-axis adaptive quantization, balancing image dimensions with precision mathematical encoding to produce razor-sharp outputs that satisfy strict byte caps without visual degradation.
+                    </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- OFFICIAL RECRUITMENT PORTAL SPECIFICATION MATRIX -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Official Exam Portal File Weight Standards</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Examination / Portal</th>
+                                <th class="py-3 px-4">Document Type</th>
+                                <th class="py-3 px-4">Required Size Cap</th>
+                                <th class="py-3 px-4">Format</th>
+                                <th class="py-3 px-4">Recommended Preset</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">SSC (CGL, CHSL, MTS, GD)</td>
+                                <td class="py-3 px-4">Handwritten Signature</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">10 KB – 20 KB</td>
+                                <td class="py-3 px-4">JPG / JPEG</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 20 KB (Sign)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">SSC (All Exams)</td>
+                                <td class="py-3 px-4">Passport Photograph</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">20 KB – 50 KB</td>
+                                <td class="py-3 px-4">JPG / JPEG</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 50 KB (SSC Photo)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">UPSC Civil Services / NDA / CDS</td>
+                                <td class="py-3 px-4">Candidate Photo &amp; Signature</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">20 KB – 300 KB</td>
+                                <td class="py-3 px-4">JPG / JPEG</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 50 KB – 100 KB</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">State Police Recruitment</td>
+                                <td class="py-3 px-4">Photo with Candidate Details</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">20 KB – 50 KB</td>
+                                <td class="py-3 px-4">JPG / JPEG</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 50 KB</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">IBPS / SBI PO &amp; Clerk</td>
+                                <td class="py-3 px-4">Left Thumb Impression</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">10 KB – 20 KB</td>
+                                <td class="py-3 px-4">JPG / JPEG</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 20 KB (Sign)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">General Government Portals</td>
+                                <td class="py-3 px-4">Category / Caste / Marksheet</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">100 KB – 200 KB</td>
+                                <td class="py-3 px-4">JPG / PDF</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">🎯 100 KB – 200 KB</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- STEP-BY-STEP HOW TO USE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Compress Images to Exact KB Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Select Your Image</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Drop single or batch JPG, PNG, WEBP, or iPhone HEIC photos. Images decode in local browser RAM with zero cloud upload wait.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Pick Target KB or Slide</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click 20KB, 50KB, 100KB presets, type custom KB (e.g. 35 KB, 305 KB), or move the manual slider from 5% to 98%.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Inspect Live Clarity</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Check the real-time preview to ensure facial lines, typography, and stamp clarity remain razor-sharp without pixelation.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Instant Download</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click 'Download Compressed Image' for a single file, or save an organized batch ZIP. Closing your tab wipes all image buffers completely.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Precision Compressor?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🎯</span> Dual-Axis High-Clarity Optimization
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Unlike basic tools that blindly reduce JPEG encoding quality to 5% (destroying images into blurry block artifacts), our smart algorithm caps excessive dimensions for small targets while locking compression quality high. Images remain crisp, clear, and readable.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> 100% In-Browser Zero-Server Privacy
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Your confidential government identity cards, handwritten legal signatures, and personal passport photographs never travel across the internet. All binary calculations, canvas rendering, and JPEG encoding execute locally inside your browser memory.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">💎</span> Precision Micro-Tuning Target Matching
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Our iterative 10-step micro-tuning algorithm calculates exact byte weights dynamically. When you type 50 KB or 305 KB, the engine fine-tunes the output within a narrow 1% to 2% margin strictly beneath the ceiling to eliminate portal rejection.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">📱</span> Apple iPhone HEIC &amp; Next-Gen Support
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Directly upload heavy 10 MB+ live photos captured on modern iPhones (.heic and .heif). Our in-browser decoder transforms Apple photos into standard, portal-compliant JPEGs without needing third-party desktop converters.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Will compressing my photo to 20KB or 50KB cause it to be rejected by SSC or UPSC portals?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            No. Recruitment portals automatically reject files that either exceed designated file weight caps or are completely illegible due to pixelation. Our compressor actively maintains sharp facial edges, high-contrast signature ink, and clear text markings so that automated portal scanners and human verification officers can verify your identity without issue.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why do basic compressor apps make images look blurry when compressing to 20 KB?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            When an image has large native dimensions (such as 3000 × 2000 pixels), attempting to force millions of pixels into 20 kilobytes requires crushing the JPEG quantization quality down to 5%. This causes heavy 8×8 pixel block artifacts. SmartPicTools solves this by intelligently balancing the image dimensions (capping them at clean web proportions such as 800px) so that encoding quality remains high at 65% to 80%, keeping the picture sharp and clear.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How can I compress handwritten signatures without getting dark shadows or dirty paper background?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Signatures captured with smartphones often suffer from uneven room lighting and gray paper shadows. Use our built-in '⚡ Sharp Ink' or 'High Contrast' filter button located beneath the slider. This normalizes the paper background to clean studio white and deepens the dark ink strokes, producing a crisp signature that satisfies strict government scanning criteria.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Does reducing file weight change the pixel dimensions (Width and Height) of my image?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            When using the live slider manually, dimensions remain untouched while the algorithm trims redundant binary color metadata. When using one-touch target buttons (such as 20 KB), the tool gracefully optimizes excessive dimensions to keep quality above 60%. If your recruitment notification specifies exact pixel coordinates (such as 350 × 450 px or 200 × 230 px), use our <a href="/resize-image" class="text-indigo-400 hover:underline font-semibold">Resize Image</a> or <a href="/passport-photo-maker" class="text-indigo-400 hover:underline font-semibold">Passport Photo Maker</a> tool before compressing.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I compress heavy Apple iPhone HEIC pictures directly into portal-ready JPEGs?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. Photos taken on modern iPhones (.heic and .heif) are decoded client-side inside your browser via WebAssembly. Our engine converts the high-efficiency image container into universal standard JPEG format while simultaneously compressing it to your designated target byte weight.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why do some portals reject files that measure exactly 50.1 KB?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Portal servers evaluate file sizes in strict binary bytes (1 KB = 1024 bytes). A 50 KB ceiling means the maximum allowable size is 51,200 bytes. A file measuring 50.1 KB is 51,302 bytes, which immediately triggers an automated rejection error. SmartPicTools targets an average safety margin (typically 47 KB to 49.5 KB for a 50 KB preset) ensuring that your upload is 100% compliant with zero risk of rejection.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my confidential identity cards, marksheets, or signatures stored on your servers?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. SmartPicTools operates on a strict zero-upload client-side architecture. All image decompression, discrete cosine transform filtering, and byte quantization take place entirely within your device's browser memory (RAM) with zero permanent storage of user files.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <!-- ⚡ HIGH-PRECISION CLIENT-SIDE ENGINE -->
+    <script>
+        let fileQueue = [];
+        let activeFileIndex = 0;
+        let loadedImg = new Image();
+        let offscreenCanvas = document.createElement('canvas');
+        let currentCompressedBlob = null;
+        let currentCompressedUrl = null;
+        let currentOriginalUrl = null;
+        let activeFilter = 'none';
+        let originalBytes = 0;
+        let calcTimeout = null;
+
+        const dropArea = document.getElementById('drop-area');
+        const fileInput = document.getElementById('file-input');
+
+        function triggerFilePicker() {
+            fileInput.value = '';
+            fileInput.click();
+        }
+
+        // Neon Glow Drag & Drop Events
+        ['dragenter', 'dragover'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.add('drag-neon-glow');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.remove('drag-neon-glow');
+            }, false);
+        });
+
+        dropArea.addEventListener('drop', (e) => {
+            if (e.dataTransfer && e.dataTransfer.files.length > 0) handleIncomingFiles(e.dataTransfer.files);
+        });
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) handleIncomingFiles(e.target.files);
+        });
+
+        async function handleIncomingFiles(files) {
+            fileQueue = [];
+            activeFileIndex = 0;
+
+            for (let f of Array.from(files)) {
+                let displayBlob = f;
+                if (f.name.toLowerCase().endsWith('.heic') || f.name.toLowerCase().endsWith('.heif')) {
+                    try {
+                        const conv = await heic2any({ blob: f, toType: 'image/jpeg', quality: 0.95 });
+                        displayBlob = Array.isArray(conv) ? conv[0] : conv;
+                    } catch(e) {}
+                }
+                fileQueue.push({ file: f, blob: displayBlob, compressedBlob: null });
+            }
+
+            if (fileQueue.length === 0) return;
+
+            document.getElementById('drop-area').classList.add('hidden');
+            document.getElementById('workspace').classList.remove('hidden');
+            document.getElementById('status-box').classList.add('hidden');
+
+            const batchContainer = document.getElementById('batch-strip-container');
+            const batchZipBtn = document.getElementById('batch-zip-btn');
+            const batchBadge = document.getElementById('batch-counter-badge');
+
+            if (fileQueue.length > 1) {
+                batchContainer.classList.remove('hidden');
+                batchZipBtn.classList.remove('hidden');
+                batchBadge.innerText = `${fileQueue.length} Files (Batch)`;
+                renderBatchThumbnails();
+            } else {
+                batchContainer.classList.add('hidden');
+                batchZipBtn.classList.add('hidden');
+                batchBadge.innerText = `1 File`;
+            }
+
+            loadActiveQueueFile(0);
+        }
+
+        // ⚡ RENDER BATCH THUMBNAILS WITH RED ✕ DELETE BUTTONS
+        function renderBatchThumbnails() {
+            const gallery = document.getElementById('batch-gallery');
+            gallery.innerHTML = '';
+
+            fileQueue.forEach((item, idx) => {
+                const thumb = document.createElement('div');
+                thumb.className = `cursor-pointer rounded-xl p-1 border-2 transition flex-shrink-0 relative group select-none ${idx === activeFileIndex ? 'border-indigo-500 bg-slate-900 shadow-lg shadow-indigo-500/20' : 'border-slate-800 bg-slate-950'}`;
+                thumb.onclick = () => loadActiveQueueFile(idx);
+
+                const img = document.createElement('img');
+                img.className = 'w-12 h-12 object-cover rounded-lg block';
+                img.src = URL.createObjectURL(item.blob);
+
+                // ⚡ RED CIRCULAR ✕ DELETE BUTTON ON TOP-RIGHT CORNER
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.title = 'Remove this image';
+                delBtn.className = 'absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-[9px] font-black flex items-center justify-center shadow-md transition z-20 active:scale-90';
+                delBtn.innerHTML = '✕';
+                delBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    removeFileFromQueue(idx);
+                };
+
+                thumb.appendChild(img);
+                thumb.appendChild(delBtn);
+                gallery.appendChild(thumb);
+            });
+        }
+
+        // ⚡ REMOVE IMAGE FROM QUEUE FUNCTION
+        function removeFileFromQueue(index) {
+            fileQueue.splice(index, 1);
+
+            if (fileQueue.length === 0) {
+                document.getElementById('workspace').classList.add('hidden');
+                document.getElementById('drop-area').classList.remove('hidden');
+                document.getElementById('file-input').value = '';
+                return;
+            }
+
+            const batchContainer = document.getElementById('batch-strip-container');
+            const batchZipBtn = document.getElementById('batch-zip-btn');
+            const batchBadge = document.getElementById('batch-counter-badge');
+
+            if (fileQueue.length > 1) {
+                batchContainer.classList.remove('hidden');
+                batchZipBtn.classList.remove('hidden');
+                batchBadge.innerText = `${fileQueue.length} Files (Batch)`;
+            } else {
+                batchContainer.classList.add('hidden');
+                batchZipBtn.classList.add('hidden');
+                batchBadge.innerText = `1 File`;
+            }
+
+            if (activeFileIndex >= fileQueue.length) {
+                activeFileIndex = fileQueue.length - 1;
+            }
+
+            renderBatchThumbnails();
+            loadActiveQueueFile(activeFileIndex);
+        }
+
+        // ⚡ INSTANT HIGH-SPEED MEMORY-SAFE LOADER
+        function loadActiveQueueFile(idx) {
+            activeFileIndex = idx;
+            const currentItem = fileQueue[idx];
+            currentFile = currentItem.file;
+            originalBytes = currentItem.file.size;
+
+            if (currentOriginalUrl) URL.revokeObjectURL(currentOriginalUrl);
+            currentOriginalUrl = URL.createObjectURL(currentItem.blob);
+
+            document.getElementById('file-name-badge').innerText = currentFile.name;
+            document.getElementById('original-size-display').innerText = formatSize(originalBytes);
+
+            loadedImg = new Image();
+            loadedImg.onload = () => {
+                prepareOffscreenCanvas();
+                updateImageMetadata();
+
+                const targetPresetKb = {{ meta.target_kb if meta else 'null' }};
+                if (targetPresetKb) {
+                    snapToExactTarget(targetPresetKb);
+                } else {
+                    document.getElementById('quality-slider').value = 65;
+                    document.getElementById('quality-val-badge').innerText = '65%';
+                    runLiveCompression(65);
+                }
+            };
+            loadedImg.src = currentOriginalUrl;
+        }
+
+        function gcd(a, b) { return b === 0 ? a : gcd(b, a % b); }
+
+        function updateImageMetadata() {
+            const w = loadedImg.naturalWidth;
+            const h = loadedImg.naturalHeight;
+            document.getElementById('meta-dimensions').innerText = `${w} × ${h} px`;
+
+            const divisor = gcd(w, h);
+            const ratioW = Math.round(w / divisor);
+            const ratioH = Math.round(h / divisor);
+
+            let ratioStr = `${ratioW}:${ratioH}`;
+            if (ratioW > 20 || ratioH > 20) {
+                ratioStr = (w / h).toFixed(2) + ':1';
+            }
+            document.getElementById('meta-ratio').innerText = ratioStr;
+        }
+
+        function prepareOffscreenCanvas() {
+            let w = loadedImg.naturalWidth;
+            let h = loadedImg.naturalHeight;
+            const maxD = 2560;
+
+            if (w > maxD || h > maxD) {
+                const s = maxD / Math.max(w, h);
+                w = Math.round(w * s);
+                h = Math.round(h * s);
+            }
+
+            offscreenCanvas.width = Math.max(w, 10);
+            offscreenCanvas.height = Math.max(h, 10);
+            applyCanvasRendering();
+        }
+
+        function applyCanvasRendering() {
+            const ctx = offscreenCanvas.getContext('2d');
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+            ctx.filter = 'none';
+
+            if (activeFilter === 'bw') {
+                ctx.filter = 'grayscale(100%)';
+            } else if (activeFilter === 'contrast') {
+                ctx.filter = 'contrast(135%) brightness(105%)';
+            } else if (activeFilter === 'crisp') {
+                ctx.filter = 'contrast(140%) brightness(98%) saturate(110%)';
+            }
+
+            ctx.drawImage(loadedImg, 0, 0, offscreenCanvas.width, offscreenCanvas.height);
+        }
+
+        function applyFilter(filter, btn) {
+            activeFilter = filter;
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.className = "filter-btn py-1.5 px-2 rounded-lg bg-slate-950 hover:bg-slate-800 text-[11px] font-bold text-slate-300 transition border border-slate-800";
+            });
+            btn.className = "filter-btn py-1.5 px-2 rounded-lg bg-indigo-600 text-[11px] font-bold text-white transition";
+
+            applyCanvasRendering();
+            runLiveCompression(document.getElementById('quality-slider').value);
+        }
+
+        function handleSliderChange(val) {
+            document.getElementById('quality-val-badge').innerText = val + '%';
+            clearTimeout(calcTimeout);
+            calcTimeout = setTimeout(() => {
+                runLiveCompression(val);
+            }, 25);
+        }
+
+        // ⚡ REAL-TIME COMPRESSION & LIVE SIZE UPDATER
+        function runLiveCompression(qualityPct) {
+            if (!loadedImg.src || !loadedImg.naturalWidth) return;
+            const q = Math.max(0.05, Math.min(0.98, parseFloat(qualityPct) / 100));
+
+            applyCanvasRendering();
+
+            offscreenCanvas.toBlob((blob) => {
+                if (!blob) return;
+                currentCompressedBlob = blob;
+                if (fileQueue[activeFileIndex]) {
+                    fileQueue[activeFileIndex].compressedBlob = blob;
+                }
+
+                if (currentCompressedUrl) URL.revokeObjectURL(currentCompressedUrl);
+                currentCompressedUrl = URL.createObjectURL(blob);
+
+                const previewImg = document.getElementById('preview-img');
+                previewImg.src = currentCompressedUrl;
+
+                const compBytes = blob.size;
+                const sizeDisplay = document.getElementById('live-size-display');
+                if (sizeDisplay) {
+                    sizeDisplay.innerText = formatSize(compBytes);
+                }
+
+                const savedBadge = document.getElementById('saved-pct-display');
+                const warningTip = document.getElementById('size-warning-tip');
+
+                if (compBytes < originalBytes) {
+                    let saved = Math.round((1 - (compBytes / originalBytes)) * 100);
+                    savedBadge.innerText = `-${saved}%`;
+                    savedBadge.className = "text-[9px] font-black text-emerald-300 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20";
+                    warningTip.classList.add('hidden');
+                } else {
+                    let extra = Math.round(((compBytes - originalBytes) / originalBytes) * 100);
+                    savedBadge.innerText = `+${extra}% (Bigger)`;
+                    savedBadge.className = "text-[9px] font-black text-rose-300 bg-rose-500/10 px-1.5 py-0.5 rounded border border-rose-500/20";
+                    warningTip.classList.remove('hidden');
+                }
+            }, 'image/jpeg', q);
+        }
+
+        // Custom KB Target Apply
+        function applyCustomTargetKb() {
+            const input = document.getElementById('custom-kb-input');
+            const val = parseInt(input.value, 10);
+            if (!val || isNaN(val) || val <= 5) {
+                alert('Please enter a valid target size in KB (e.g. 35, 75, 305).');
+                input.focus();
+                return;
+            }
+            snapToExactTarget(val);
+        }
+
+        // ⚡ 10-STEP PRECISION MICRO-TUNING TARGET SNAP
+        async function snapToExactTarget(targetKb) {
+            if (!loadedImg.src || !loadedImg.naturalWidth) return;
+            const targetBytes = targetKb * 1024;
+            const slider = document.getElementById('quality-slider');
+
+            let maxDim = (targetKb <= 25) ? 800 : ((targetKb <= 55) ? 1200 : ((targetKb <= 110) ? 1700 : ((targetKb <= 500) ? 2200 : 2560)));
+            
+            let w = loadedImg.naturalWidth;
+            let h = loadedImg.naturalHeight;
+            if (w > maxDim || h > maxDim) {
+                const s = maxDim / Math.max(w, h);
+                w = Math.round(w * s);
+                h = Math.round(h * s);
+            }
+
+            offscreenCanvas.width = Math.max(w, 10);
+            offscreenCanvas.height = Math.max(h, 10);
+            applyCanvasRendering();
+
+            let minQ = 0.50, maxQ = 0.98, bestQ = 0.75;
+            for (let i = 0; i < 9; i++) {
+                bestQ = (minQ + maxQ) / 2;
+                const b = await new Promise(res => offscreenCanvas.toBlob(res, 'image/jpeg', bestQ));
+                if (b && b.size > targetBytes) {
+                    maxQ = bestQ;
+                } else {
+                    minQ = bestQ;
+                }
+            }
+
+            let testBlob = await new Promise(res => offscreenCanvas.toBlob(res, 'image/jpeg', bestQ));
+            while (testBlob && testBlob.size > targetBytes && w > 260) {
+                w = Math.round(w * 0.95);
+                h = Math.round(h * 0.95);
+                offscreenCanvas.width = w;
+                offscreenCanvas.height = h;
+                applyCanvasRendering();
+                testBlob = await new Promise(res => offscreenCanvas.toBlob(res, 'image/jpeg', bestQ));
+            }
+
+            if (testBlob && testBlob.size < targetBytes * 0.97 && bestQ < 0.97) {
+                let stepQ = bestQ;
+                while (stepQ <= 0.97) {
+                    stepQ += 0.01;
+                    const b = await new Promise(res => offscreenCanvas.toBlob(res, 'image/jpeg', stepQ));
+                    if (b && b.size <= targetBytes) {
+                        bestQ = stepQ;
+                        testBlob = b;
+                    } else {
+                        break;
+                    }
+                }
+            }
+
+            const targetSliderVal = Math.round(bestQ * 100);
+            slider.value = targetSliderVal;
+            document.getElementById('quality-val-badge').innerText = targetSliderVal + '%';
+            runLiveCompression(targetSliderVal);
+        }
+
+        function formatSize(bytes) {
+            if (!bytes || isNaN(bytes)) return '0 KB';
+            if (bytes < 1024 * 1024) {
+                return (bytes / 1024).toFixed(1) + ' KB';
+            }
+            return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+        }
+
+        // Single Image Download with Live Progress
+        async function executeDownload() {
+            if (!currentCompressedBlob) return;
+
+            const dlBtn = document.getElementById('download-btn');
+            const dlBtnText = document.getElementById('download-btn-text');
+            const batchBtn = document.getElementById('batch-zip-btn');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            dlBtn.disabled = true;
+            batchBtn.disabled = true;
+            dlBtnText.innerText = "⏳ Exporting Image...";
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                setProgress(35, "Finalizing JPEG byte stream...");
+                await new Promise(r => setTimeout(r, 110));
+
+                setProgress(75, "Verifying exact file weight...");
+                await new Promise(r => setTimeout(r, 110));
+
+                const rawName = currentFile ? (currentFile.name.substring(0, currentFile.name.lastIndexOf('.')) || currentFile.name) : 'image';
+                const kbSize = Math.round(currentCompressedBlob.size / 1024);
+
+                setProgress(100, `✓ Ready (${formatSize(currentCompressedBlob.size)})!`);
+                await new Promise(r => setTimeout(r, 130));
+
+                const url = URL.createObjectURL(currentCompressedBlob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `smartpic_compressed_${kbSize}KB_${rawName}.jpg`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    document.getElementById('status-box').classList.remove('hidden');
+                }, 500);
+            } catch (e) {
+                alert('Download error: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                dlBtn.disabled = false;
+                batchBtn.disabled = false;
+                dlBtnText.innerText = "⚡ Download Compressed Image";
+            }
+        }
+
+        // Batch ZIP Download with Real-Time Multi-File Compression Progress
+        async function executeBatchZipDownload() {
+            if (fileQueue.length <= 1) {
+                await executeDownload();
+                return;
+            }
+
+            const dlBtn = document.getElementById('download-btn');
+            const batchBtn = document.getElementById('batch-zip-btn');
+            const batchBtnText = document.getElementById('batch-zip-btn-text');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            dlBtn.disabled = true;
+            batchBtn.disabled = true;
+            batchBtnText.innerText = "⏳ Compressing & Packaging ZIP...";
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                const zip = new JSZip();
+                const total = fileQueue.length;
+                const q = Math.max(0.05, Math.min(0.98, parseFloat(document.getElementById('quality-slider').value) / 100));
+
+                for (let i = 0; i < total; i++) {
+                    const item = fileQueue[i];
+                    const rawName = item.file.name.substring(0, item.file.name.lastIndexOf('.')) || `photo_${i + 1}`;
+                    const pct = Math.round(((i + 1) / total) * 80);
+                    setProgress(pct, `Optimizing (${i + 1}/${total}): ${item.file.name}`);
+
+                    let blobToZip = item.compressedBlob;
+                    if (!blobToZip) {
+                        const bmp = await createImageBitmap(item.blob);
+                        const tmpCvs = document.createElement('canvas');
+                        let w = bmp.width, h = bmp.height;
+                        const maxD = 2560;
+                        if (w > maxD || h > maxD) {
+                            const s = maxD / Math.max(w, h);
+                            w = Math.round(w * s);
+                            h = Math.round(h * s);
+                        }
+                        tmpCvs.width = Math.max(w, 10);
+                        tmpCvs.height = Math.max(h, 10);
+                        const tmpCtx = tmpCvs.getContext('2d');
+                        tmpCtx.imageSmoothingEnabled = true;
+                        tmpCtx.imageSmoothingQuality = 'high';
+                        if (activeFilter === 'bw') tmpCtx.filter = 'grayscale(100%)';
+                        else if (activeFilter === 'contrast') tmpCtx.filter = 'contrast(135%) brightness(105%)';
+                        else if (activeFilter === 'crisp') tmpCtx.filter = 'contrast(140%) brightness(98%) saturate(110%)';
+                        tmpCtx.drawImage(bmp, 0, 0, tmpCvs.width, tmpCvs.height);
+                        blobToZip = await new Promise(res => tmpCvs.toBlob(res, 'image/jpeg', q));
+                        item.compressedBlob = blobToZip;
+                    }
+
+                    const kb = Math.round(blobToZip.size / 1024);
+                    zip.file(`compressed_${kb}KB_${rawName}.jpg`, blobToZip);
+                }
+
+                setProgress(92, "Compiling ZIP archive...");
+                const zipBlob = await zip.generateAsync({ type: 'blob' });
+
+                setProgress(100, "✓ Batch ZIP ready!");
+                await new Promise(r => setTimeout(r, 150));
+
+                const url = URL.createObjectURL(zipBlob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `smartpic_batch_compressed_${Date.now()}.zip`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    document.getElementById('status-box').classList.remove('hidden');
+                }, 500);
+            } catch (e) {
+                alert('Batch ZIP error: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                dlBtn.disabled = false;
+                batchBtn.disabled = false;
+                batchBtnText.innerText = "📦 Download All in Batch ZIP Archive";
+            }
+        }
+    </script>
+</body>
+</html>

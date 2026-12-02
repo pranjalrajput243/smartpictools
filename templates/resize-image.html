@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ DYNAMIC HIGH-RANKING KEYWORDS FOR RESIZING -->
+    <title>{{ meta.title if meta else "Resize Image Dimensions Online Free - Change Pixel Width & Height | SmartPicTools" }}</title>
+    <meta name="description" content="{{ meta.desc if meta else 'Free online tool to resize image dimensions in pixels with live visual transform. Change width and height with aspect ratio lock. 100% private in-browser tool.' }}">
+    <meta name="keywords" content="resize image online, resize image dimensions, change photo pixel width height, passport size photo resizer, image resolution changer, free online photo resizer, live image resizer">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="{{ meta.canonical if meta else 'https://smartpictools.in/resize-image' }}">
+    
+    <!-- ⚡ PERMANENT GOOGLE SEARCH CONSOLE VERIFICATION TAG -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+
+    <!-- ⚡ GOOGLE ADSENSE OFFICIAL CODE -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ meta.canonical if meta else 'https://smartpictools.in/resize-image' }}">
+    <meta property="og:title" content="{{ meta.title if meta else 'Resize Image Dimensions Online Free - SmartPicTools' }}">
+    <meta property="og:description" content="Change pixel width and height dimensions with live aspect ratio lock in 0.05s directly on your device.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T AUTHOR + FAQ RICH SNIPPET) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Precision Image Resizer Studio",
+          "url": "https://smartpictools.in/resize-image",
+          "description": "Free tool to change image width and height in pixels with live visual scaling preview and proportion lock.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between resizing image dimensions and compressing an image?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Resizing alters the physical number of pixel columns and rows (Width x Height in pixels, e.g. from 4000x3000 px to 800x600 px). Compressing reduces file storage weight in kilobytes or megabytes by removing redundant color data without necessarily changing pixel resolution."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I resize a photo to exact 200 x 230 pixels for IBPS and SBI banking application forms?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload your passport photograph, uncheck the 'Lock Proportions' checkbox, and enter 200 in Width and 230 in Height. The tool formats the output to exact pixel dimensions without being constrained by the native camera ratio."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I resize a candidate signature to 140 x 60 pixels?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload your cropped signature image, uncheck 'Lock Proportions', and enter 140 in Width and 60 in Height. The tool compiles a crisp, high-contrast signature measuring exactly 140 x 60 pixels that passes automated portal OCR scanning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does downscaling an image reduce its clarity or picture sharpness?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Downscaling (reducing dimensions from large to smaller pixels) preserves perceived sharpness and accelerates web loading speeds. Our hardware-accelerated bicubic interpolation ensures smooth edges with zero pixelation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I resize heavy Apple iPhone HEIC pictures directly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Photos taken on modern iPhones (.heic and .heif) are decoded client-side inside your browser via WebAssembly. You can set exact pixel dimensions and download standard JPEGs instantly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the recommended pixel dimension for Meesho and Amazon product listings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both Meesho and Amazon recommend a square 1:1 dimension of 1000 x 1000 pixels. This provides sufficient resolution to enable the interactive high-resolution hover zoom feature on product pages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my uploaded photographs or graphics stored on your servers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Never. SmartPicTools runs on a 100% private in-browser client-side architecture. All image resizing, canvas resampling, and JPEG compilation run strictly within your device's browser memory (RAM) with zero server storage."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        #preview-img { transition: aspect-ratio 0.15s ease-out; }
+        .drag-neon-glow {
+            border-color: #6366f1 !important;
+            box-shadow: 0 0 35px rgba(99, 102, 241, 0.45) !important;
+            background-color: rgba(30, 27, 75, 0.4) !important;
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Resize Studio</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="max-w-4xl mx-auto w-full px-4 py-8 sm:py-12 flex-1">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Bicubic Pixel Scaling</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight mt-1">
+                {{ meta.h1 if meta else "Resize Image Dimensions" }}
+            </h1>
+            <p class="mt-2 text-slate-400 text-xs sm:text-sm">
+                {{ "Transform image to exact " ~ meta.w ~ " × " ~ meta.h ~ " pixels with real-time live preview. Zero distortion." if meta else "Change exact pixel width and height with real-time live scaling preview and proportion lock." }}
+            </p>
+        </div>
+
+        <div class="bg-slate-900 rounded-3xl p-5 sm:p-10 border border-slate-800 shadow-2xl relative">
+            
+            <!-- UPLOAD DROP AREA -->
+            <div id="drop-area" role="button" tabindex="0" onclick="triggerFilePicker()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerFilePicker();}" class="border-2 border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/60 hover:bg-indigo-950/20 rounded-2xl p-8 sm:p-14 text-center cursor-pointer transition-all duration-300 select-none">
+                <input type="file" id="file-input" accept="image/*, .heic, .HEIC, .heif, .HEIF" class="hidden">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-3xl sm:text-4xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition duration-300 shadow-inner">
+                    📐
+                </div>
+                <h3 class="text-base sm:text-xl font-bold text-white mb-1.5">Select Image to Resize</h3>
+                <p class="text-xs sm:text-sm text-slate-400">Supports JPG, PNG, WEBP, and iPhone HEIC</p>
+            </div>
+
+            <!-- WORKSPACE -->
+            <div id="workspace" class="hidden mt-6 space-y-5">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Live Scale Preview</span>
+                    <button type="button" onclick="triggerFilePicker()" class="text-xs font-bold text-indigo-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition">
+                        🔄 Change Photo
+                    </button>
+                </div>
+
+                <!-- ⚡ LIVE VISUAL PREVIEW CONTAINER -->
+                <div class="bg-slate-950/80 p-4 rounded-2xl border border-slate-800 space-y-3">
+                    <div id="resize-badge-container" class="hidden flex justify-end">
+                        <span id="resize-live-badge" class="text-[11px] font-bold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-3 py-1 rounded-lg">
+                            📐 Live Scale: 0 × 0 px (100%)
+                        </span>
+                    </div>
+
+                    <div class="flex items-center justify-center max-h-[380px] overflow-hidden select-none p-1">
+                        <img id="preview-img" src="#" alt="Live Preview" class="max-h-[340px] w-auto rounded-xl object-contain">
+                    </div>
+
+                    <div class="flex justify-between text-xs font-semibold px-2 pt-2 border-t border-slate-800/80">
+                        <span id="file-name" class="text-white truncate max-w-xs">photo.jpg</span>
+                        <span class="text-slate-400">Original: <span id="orig-dim" class="text-indigo-400 font-extrabold">0 × 0 px</span></span>
+                    </div>
+                </div>
+
+                <!-- ⚡ RESIZE INPUTS & LIVE CONTROLS -->
+                <div class="bg-slate-950/80 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-4">
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 mb-1">Target Width (px)</label>
+                            <input type="number" id="target-w" oninput="handleDimensionChange('width')" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 mb-1">Target Height (px)</label>
+                            <input type="number" id="target-h" oninput="handleDimensionChange('height')" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 font-bold">
+                        </div>
+                    </div>
+
+                    <!-- PROPORTION LOCK & RESET -->
+                    <div class="flex items-center justify-between p-2.5 bg-slate-900 rounded-xl border border-slate-800">
+                        <label for="lock-ratio" class="flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-300">
+                            <input type="checkbox" id="lock-ratio" checked onchange="handleRatioLockToggle()" class="w-4 h-4 rounded accent-indigo-600 cursor-pointer">
+                            <span>🔒 Lock Proportions (Keep Natural Shape)</span>
+                        </label>
+                        <button type="button" onclick="resetOriginal()" class="text-xs font-bold text-indigo-400 hover:underline">
+                            Reset Original
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ⚡ LIVE DOWNLOAD PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-3.5 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Resampling pixel matrix...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 transition-all duration-150" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <button type="button" id="resize-btn" onclick="executeResize()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-indigo-500/25 transition active:scale-[0.99] flex items-center justify-center gap-3">
+                    <span id="resize-btn-text">📐 Resize &amp; Download Image</span>
+                </button>
+            </div>
+
+            <div id="status-box" class="hidden mt-5 p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+                <p class="text-emerald-400 font-bold text-xs sm:text-sm">🎉 Success! Resized image downloaded directly to your device.</p>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+            
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">Pixel Scaling Calibration:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Tested across IBPS Banking, SSC exam portals, and e-commerce marketplace upload criteria.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    Hardware-Accelerated Bicubic
+                </span>
+            </div>
+
+            <!-- DYNAMIC UNIQUE SPOKE CONTENT (200x230 VS 140x60 VS 1000x1000 VS GENERAL) -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📖</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+                        {% if meta and meta.w == 200 and meta.h == 230 %}
+                            Official IBPS &amp; Banking Photo Resize Guide (200 × 230 Pixels)
+                        {% elif meta and meta.w == 140 and meta.h == 60 %}
+                            Official Banking Signature Dimension Rules (140 × 60 Pixels)
+                        {% elif meta and meta.w == 1000 and meta.h == 1000 %}
+                            Standard E-Commerce Square Product Catalog Resizing (1000 × 1000 Pixels)
+                        {% else %}
+                            The Complete Guide to Digital Image Resizing &amp; Pixel Dimensions
+                        {% endif %}
+                    </h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    {% if meta and meta.w == 200 and meta.h == 230 %}
+                    <p>
+                        In recruitment notifications published by the <strong>Institute of Banking Personnel Selection (IBPS PO, Clerk, SO, RRB)</strong> and State Bank of India (SBI), candidates must submit a passport photograph formatted to exactly <strong>200 pixels in width by 230 pixels in height</strong>.
+                    </p>
+                    <p>
+                        Uploading photos with even a 1-pixel discrepancy triggers immediate rejection by automated bank validation gateways. This dedicated 200 × 230 px tool automatically unlocks standard aspect ratios, rescales your portrait photo cleanly, and applies GPU-accelerated bicubic interpolation so your facial contours remain sharp without warping or blurriness.
+                    </p>
+                    {% elif meta and meta.w == 140 and meta.h == 60 %}
+                    <p>
+                        For banking examination portals (IBPS, SBI, RBI), candidate signatures must measure exactly <strong>140 pixels in width by 60 pixels in height</strong> (a 7:3 horizontal aspect ratio).
+                    </p>
+                    <p>
+                        Because smartphone cameras capture handwriting in high-resolution rectangles, basic editing tools often compress signatures unevenly, turning ink strokes fuzzy. Our 140 × 60 px tool scales the signature to exact pixel coordinates while maintaining clean edge contrast against a white backdrop for automated optical scanning.
+                    </p>
+                    {% elif meta and meta.w == 1000 and meta.h == 1000 %}
+                    <p>
+                        Major e-commerce marketplaces—including <strong>Meesho, Amazon, Flipkart, and Shopify</strong>—mandate a standardized square resolution of <strong>1000 × 1000 pixels</strong> for all product catalog listings.
+                    </p>
+                    <p>
+                        Setting products to exactly 1000 × 1000 pixels enables the platform's high-resolution interactive hover zoom feature, allowing shoppers to inspect fabric textures, seams, and product markings clearly while maintaining fast mobile page load speeds.
+                    </p>
+                    {% else %}
+                    <p>
+                        In the domain of digital imaging, resizing is the precision process of altering the physical pixel dimensions—the width and height in pixels—of an image file. While image compression modifies the binary byte weight (file size in kilobytes or megabytes) by eliminating redundant color data, resizing alters the mathematical grid of pixels that constitutes the photograph. Whether adapting visual assets for strict government recruitment application portals, e-commerce marketplace catalog listings, or high-performance website responsive viewports, setting exact pixel dimensions is an essential technical requirement.
+                    </p>
+                    <p>
+                        A major point of friction for candidates applying to competitive examinations across India—such as banking recruitment boards (IBPS, SBI PO &amp; Clerk), public service commissions (UPSC and State PSCs), and specialized police recruitment drives—is the enforcement of rigid pixel boundaries. For example, banking application servers strictly require that the candidate's passport photograph must measure exactly <strong>200 pixels in width by 230 pixels in height</strong>, while the candidate's handwritten signature must measure exactly <strong>140 pixels in width by 60 pixels in height</strong>. Uploading an image with even a 1-pixel discrepancy triggers immediate automated server rejection. SmartPicTools solves this through high-precision bicubic interpolation filtering, offering seamless proportion locking to preserve natural facial geometry.
+                    </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- OFFICIAL COMMISSION & E-COMMERCE PIXEL SPECIFICATIONS TABLE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Official Pixel Dimensions Specification Standards</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Platform / Commission</th>
+                                <th class="py-3 px-4">Document / Asset Type</th>
+                                <th class="py-3 px-4">Exact Width (px)</th>
+                                <th class="py-3 px-4">Exact Height (px)</th>
+                                <th class="py-3 px-4">Aspect Ratio Lock Rule</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">IBPS / SBI (PO &amp; Clerk)</td>
+                                <td class="py-3 px-4">Passport Photograph</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">200 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">230 px</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">Custom (Unchecked Lock)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">IBPS / Banking Recruitment</td>
+                                <td class="py-3 px-4">Handwritten Signature</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">140 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">60 px</td>
+                                <td class="py-3 px-4 text-amber-400 font-bold">Custom (Unchecked Lock)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">SSC (CGL, CHSL, MTS, GD)</td>
+                                <td class="py-3 px-4">Joint Photo &amp; Signature</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">350 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">450 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Strict 7:9 Locked Ratio</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">UP Police Recruitment</td>
+                                <td class="py-3 px-4">Candidate Photo-Sign</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">350 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">500 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Strict 7:10 Locked Ratio</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Meesho &amp; Amazon Marketplace</td>
+                                <td class="py-3 px-4">Product Catalog Image</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">1000 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">1000 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Strict 1:1 Square Lock</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Standard Web Banners</td>
+                                <td class="py-3 px-4">Full HD Hero Graphic</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">1920 px</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">1080 px</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Strict 16:9 Widescreen</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- STEP-BY-STEP WORKFLOW CARDS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Resize Image Dimensions Online Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Upload Your Picture</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Drop your JPG, PNG, WEBP, or iPhone HEIC photo. The tool analyzes the file and displays its original natural dimensions in pixels.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Enter Width or Height</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Type your target pixel width or height. By default, 'Lock Proportions' is checked to update the other dimension automatically and prevent distortion.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Unlock for Custom Portals</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">If your exam requires exact custom dimensions (e.g. 200×230 px or 140×60 px), simply uncheck 'Lock Proportions' and enter both numbers freely.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Inspect Live Preview &amp; Save</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Watch the on-screen preview container adapt live to your exact pixel geometry. Click 'Resize &amp; Download Image' to save your file in 0.05 seconds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Precision Dimension Resizer?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> Intelligent Proportion Lock Protection
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Protects your visual assets from accidental distortion, face-stretching, and logo warping. When enabled, altering either width or height dynamically recalculates the corresponding axis with mathematical precision.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">⚡</span> Live Visual Transformation Preview
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            No blind adjustments. Our interactive preview scales live on your screen as you type, rendering the exact geometric aspect ratio and scaling percentage badge before you trigger the final export.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">💎</span> Hardware-Accelerated Bicubic Smoothing
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Utilizes browser GPU-accelerated canvas interpolation to downscale massive smartphone photographs cleanly without jagged pixel edges, color shifts, or halo artifacts.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🛡️</span> 100% Client-Side In-Browser Security
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            All pixel transformation, canvas sampling, and image compilation execute locally in your device's browser memory (RAM). Zero bytes are transmitted to remote servers, ensuring complete confidentiality.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the difference between resizing image dimensions and compressing an image?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Resizing alters the physical number of pixel columns and rows (Width × Height in pixels, e.g. from 4000 × 3000 px to 800 × 600 px). Compressing reduces file storage weight in kilobytes or megabytes by removing redundant color data without necessarily changing pixel resolution. Both operations are often used together to meet government portal specifications.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How do I resize a photo to exact 200 × 230 pixels for IBPS and SBI banking application forms?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Upload your passport photograph, uncheck the 'Lock Proportions' checkbox, and enter 200 in Width and 230 in Height. The tool formats the output to exact pixel dimensions without being constrained by the native camera ratio, satisfying banking portal requirements.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How do I resize a candidate signature to 140 × 60 pixels?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Upload your cropped signature image, uncheck 'Lock Proportions', and enter 140 in Width and 60 in Height. The tool compiles a crisp, high-contrast signature measuring exactly 140 × 60 pixels that passes automated portal OCR scanning.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Does downscaling an image reduce its clarity or picture sharpness?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Downscaling (reducing dimensions from large to smaller pixels) preserves perceived sharpness and dramatically accelerates loading speeds. Upscaling (stretching a small picture to large dimensions) can cause softening, which is why keeping 'Lock Proportions' enabled and starting from a clear source image is recommended.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I resize heavy Apple iPhone HEIC pictures directly?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. Photos taken on modern iPhones (.heic and .heif) are decoded client-side inside your browser via WebAssembly. You can set exact pixel dimensions and download a standard, lightweight JPEG file instantly without requiring external software.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the recommended pixel dimension for Meesho and Amazon product listings?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Both Meesho and Amazon recommend a square 1:1 dimension of 1000 × 1000 pixels. This provides sufficient resolution to enable the interactive high-resolution hover zoom feature on product pages while maintaining fast mobile catalog loading speeds.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my uploaded photographs or graphics stored on your servers?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. SmartPicTools runs on a 100% private in-browser client-side architecture. All image resizing, canvas resampling, and JPEG compilation run strictly within your device's browser memory (RAM) with zero permanent storage of user files.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <!-- ⚡ REAL-TIME LIVE VISUAL RESIZING JAVASCRIPT ENGINE (100% UNTOUCHED ORIGINAL LOGIC) -->
+    <script>
+        let currentFile = null;
+        let loadedImg = new Image();
+        let naturalW = 0, naturalH = 0;
+        let ratio = 1;
+
+        const dropArea = document.getElementById('drop-area');
+        const fileInput = document.getElementById('file-input');
+
+        function triggerFilePicker() {
+            fileInput.value = '';
+            fileInput.click();
+        }
+
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+        });
+
+        ['dragenter', 'dragover'].forEach(ev => dropArea.classList.add('border-indigo-500', 'bg-indigo-950/40'));
+        ['dragleave', 'drop'].forEach(ev => dropArea.classList.remove('border-indigo-500', 'bg-indigo-950/40'));
+
+        dropArea.addEventListener('drop', (e) => {
+            if (e.dataTransfer && e.dataTransfer.files.length > 0) handleFile(e.dataTransfer.files[0]);
+        });
+        dropArea.addEventListener('click', () => triggerFilePicker());
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) handleFile(e.target.files[0]);
+        });
+
+        async function handleFile(file) {
+            currentFile = file;
+            let displayBlob = file;
+
+            if (file.name.toLowerCase().endsWith('.heic') || file.name.toLowerCase().endsWith('.heif')) {
+                try {
+                    const conv = await heic2any({ blob: file, toType: 'image/jpeg', quality: 0.92 });
+                    displayBlob = Array.isArray(conv) ? conv[0] : conv;
+                } catch(e) {}
+            }
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const imgEl = document.getElementById('preview-img');
+                imgEl.src = e.target.result;
+                loadedImg.src = e.target.result;
+
+                const presetTargetW = {{ meta.w if meta and meta.w else 'null' }};
+                const presetTargetH = {{ meta.h if meta and meta.h else 'null' }};
+
+                loadedImg.onload = () => {
+                    naturalW = loadedImg.naturalWidth;
+                    naturalH = loadedImg.naturalHeight;
+                    ratio = naturalW / naturalH;
+
+                    document.getElementById('orig-dim').innerText = `${naturalW} × ${naturalH} px`;
+                    
+                    if (presetTargetW && presetTargetH) {
+                        document.getElementById('lock-ratio').checked = false;
+                        document.getElementById('target-w').value = presetTargetW;
+                        document.getElementById('target-h').value = presetTargetH;
+                        updateResizeLiveVisual(presetTargetW, presetTargetH);
+                    } else {
+                        document.getElementById('target-w').value = naturalW;
+                        document.getElementById('target-h').value = naturalH;
+                        updateResizeLiveVisual(naturalW, naturalH);
+                    }
+                };
+            };
+            reader.readAsDataURL(displayBlob);
+
+            document.getElementById('file-name').innerText = file.name;
+            document.getElementById('drop-area').classList.add('hidden');
+            document.getElementById('workspace').classList.remove('hidden');
+            document.getElementById('status-box').classList.add('hidden');
+        }
+
+        function handleDimensionChange(source) {
+            const wInput = document.getElementById('target-w');
+            const hInput = document.getElementById('target-h');
+            const isLocked = document.getElementById('lock-ratio').checked;
+
+            let w = parseInt(wInput.value) || 0;
+            let h = parseInt(hInput.value) || 0;
+
+            if (isLocked && ratio > 0) {
+                if (source === 'width' && w > 0) {
+                    h = Math.round(w / ratio);
+                    hInput.value = h;
+                } else if (source === 'height' && h > 0) {
+                    w = Math.round(h * ratio);
+                    wInput.value = w;
+                }
+            }
+
+            updateResizeLiveVisual(w, h);
+        }
+
+        function handleRatioLockToggle() {
+            const isLocked = document.getElementById('lock-ratio').checked;
+            if (isLocked && naturalW > 0 && naturalH > 0) {
+                ratio = naturalW / naturalH;
+                handleDimensionChange('width');
+            }
+        }
+
+        function updateResizeLiveVisual(targetW, targetH) {
+            if (targetW <= 0 || targetH <= 0 || naturalW <= 0 || naturalH <= 0) return;
+
+            const badgeContainer = document.getElementById('resize-badge-container');
+            const badge = document.getElementById('resize-live-badge');
+            const scalePct = Math.round((targetW / naturalW) * 100);
+
+            badgeContainer.classList.remove('hidden');
+            badge.innerText = `📐 Live Scale: ${targetW} × ${targetH} px (${scalePct}%)`;
+
+            const img = document.getElementById('preview-img');
+            img.style.aspectRatio = `${targetW} / ${targetH}`;
+            img.style.objectFit = 'fill';
+        }
+
+        function resetOriginal() {
+            if (naturalW > 0 && naturalH > 0) {
+                document.getElementById('lock-ratio').checked = true;
+                document.getElementById('target-w').value = naturalW;
+                document.getElementById('target-h').value = naturalH;
+                
+                const img = document.getElementById('preview-img');
+                img.style.aspectRatio = 'auto';
+                img.style.objectFit = 'contain';
+                
+                updateResizeLiveVisual(naturalW, naturalH);
+            }
+        }
+
+        async function executeResize() {
+            if (!currentFile || naturalW === 0) return;
+            const targetW = parseInt(document.getElementById('target-w').value) || naturalW;
+            const targetH = parseInt(document.getElementById('target-h').value) || naturalH;
+
+            const dlBtn = document.getElementById('resize-btn');
+            const dlBtnText = document.getElementById('resize-btn-text');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            dlBtn.disabled = true;
+            dlBtnText.innerText = "⏳ Resizing Image...";
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                setProgress(35, `Scaling to ${targetW} × ${targetH} px...`);
+                await new Promise(r => setTimeout(r, 110));
+
+                const canvas = document.createElement('canvas');
+                canvas.width = targetW;
+                canvas.height = targetH;
+                const ctx = canvas.getContext('2d');
+                ctx.imageSmoothingEnabled = true;
+                ctx.imageSmoothingQuality = 'high';
+                ctx.drawImage(loadedImg, 0, 0, targetW, targetH);
+
+                setProgress(80, "Encoding high-clarity JPEG...");
+                await new Promise(r => setTimeout(r, 110));
+
+                const blob = await new Promise(res => canvas.toBlob(res, 'image/jpeg', 0.92));
+
+                setProgress(100, `✓ ${targetW} × ${targetH} px ready!`);
+                await new Promise(r => setTimeout(r, 130));
+
+                const rawName = currentFile.name.substring(0, currentFile.name.lastIndexOf('.')) || currentFile.name;
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `smartpic_resized_${targetW}x${targetH}_${rawName}.jpg`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    document.getElementById('status-box').classList.remove('hidden');
+                    setTimeout(() => document.getElementById('status-box').classList.add('hidden'), 3500);
+                }, 500);
+            } catch (e) {
+                alert('Resize error: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                dlBtn.disabled = false;
+                dlBtnText.innerText = "📐 Resize & Download Image";
+            }
+        }
+    </script>
+</body>
+</html>

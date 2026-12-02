@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ DYNAMIC HIGH-RANKING KEYWORDS FOR SPLIT PDF -->
+    <title>{{ meta.title if meta else "Split PDF Online Free - Extract Pages from PDF Document | SmartPicTools" }}</title>
+    <meta name="description" content="{{ meta.desc if meta else '100% free and private online PDF splitter. Extract specific pages or split PDF into separate files. Preserves 100% searchable text (Ctrl+F) and vector quality.' }}">
+    <meta name="keywords" content="split pdf online free, extract pages from pdf, separate pdf pages, split pdf into single pages, pdf page splitter, extract specific pdf pages, free online pdf separator">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="{{ meta.canonical if meta else 'https://smartpictools.in/split-pdf' }}">
+    
+    <!-- ⚡ PERMANENT GOOGLE SEARCH CONSOLE VERIFICATION TAG -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+
+    <!-- ⚡ GOOGLE ADSENSE OFFICIAL CODE -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+    
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ meta.canonical if meta else 'https://smartpictools.in/split-pdf' }}">
+    <meta property="og:title" content="{{ meta.title if meta else 'Split PDF Online Free - SmartPicTools' }}">
+    <meta property="og:description" content="Extract specific pages or split multi-page PDF documents into separate files with 100% searchable text intact.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T AUTHOR + FAQ RICH SNIPPET) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Split PDF Online Studio",
+          "url": "https://smartpictools.in/split-pdf",
+          "description": "Free in-browser tool to extract specific pages or split PDF documents into separate files keeping text searchable with Ctrl+F.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does splitting a PDF cause any quality loss or blur text and signatures?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our tool uses native object copying with PDF-Lib. The vector definitions, typography, embedded font streams, and high-resolution images are extracted with 100% lossless fidelity, preserving original print quality."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I extract multiple non-consecutive pages (e.g. Page 1, Page 5, and Page 12)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can either click on those exact pages in the visual grid or type comma-separated numbers like 1, 5, 12 in the range box. The tool will compile only those specific pages into your new PDF."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does text search (Ctrl+F) remain active in the extracted PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard web tools convert pages into pictures before recombining them, destroying text data. SmartPicTools extracts native PDF page structures directly, keeping character streams, search capabilities, and hyperlinks intact."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between 'Extract Selected Pages' and 'Split into Separate PDFs'?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "'Extract Selected Pages' merges your chosen pages into one single new PDF document. 'Split into Separate PDFs' exports each of your selected pages as individual 1-page PDF files bundled into a convenient ZIP archive."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I enter complex page ranges using the input box?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use commas to separate individual pages and hyphens to define ranges (e.g., '1-5, 8, 12-18'). The tool automatically validates your input, ignores invalid characters, updates the selection count, and highlights the corresponding cards in the visual grid."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there any page limit or file size restriction when splitting heavy PDF documents?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SmartPicTools is 100% free with no file size caps or daily quotas. You can split documents with 500+ pages without subscriptions, watermark stamps, or registration requirements."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my confidential bank statements, tax invoices, or legal contracts stored on your servers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Never. SmartPicTools operates strictly on a private client-side architecture. Everything runs inside your device's local browser memory, and all temporary buffers are erased the moment you close the tab."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- ⚡ PDF.JS & PDF-LIB & JSZIP LIBRARIES -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script>
+        if (typeof PDFLib === 'undefined' && typeof window.PDFLib === 'undefined') {
+            document.write('<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"><\/script>');
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        
+        /* ⚡ CLEAN COMPOSITOR-SAFE CARD SELECTION STATES */
+        .page-card {
+            opacity: 0.48;
+            border: 1.5px solid #334155;
+            background-color: #0f172a;
+            transition: border-color 0.15s ease, opacity 0.15s ease, background-color 0.15s ease;
+        }
+        .page-card .check-badge {
+            display: none;
+        }
+        .page-card.selected {
+            opacity: 1;
+            border-color: #6366f1;
+            background-color: rgba(99, 102, 241, 0.18);
+        }
+        .page-card.selected .check-badge {
+            display: flex;
+        }
+
+        .drag-neon-glow {
+            border-color: #6366f1 !important;
+            box-shadow: 0 0 35px rgba(99, 102, 241, 0.45) !important;
+            background-color: rgba(30, 27, 75, 0.4) !important;
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Split PDF</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="max-w-5xl mx-auto w-full px-4 py-8 sm:py-12 flex-1">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Native Vector Extraction</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white mt-1 tracking-tight">
+                {{ meta.h1 if meta else "Split PDF Online Free" }}
+            </h1>
+            <p class="mt-2 text-slate-400 text-xs sm:text-sm">Select specific pages to extract into a single PDF or split selected pages into separate files. 100% preserves searchable text (<strong class="text-indigo-400">Ctrl+F works</strong>).</p>
+        </div>
+
+        <div class="bg-slate-900 rounded-3xl p-5 sm:p-10 border border-slate-800 shadow-2xl relative space-y-6">
+            
+            <!-- UPLOAD DROP AREA -->
+            <input type="file" id="file-input" accept="application/pdf, .pdf" class="hidden">
+
+            <div id="drop-area" role="button" tabindex="0" onclick="triggerFilePicker()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerFilePicker();}" class="border-2 border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/60 hover:bg-indigo-950/20 rounded-2xl p-8 sm:p-14 text-center cursor-pointer transition-all duration-300 select-none">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-3xl sm:text-4xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">✂️</div>
+                <h3 class="text-base sm:text-xl font-bold text-white mb-1.5">Select PDF Document to Split</h3>
+                <p class="text-xs sm:text-sm text-slate-400">Supports single and multi-page PDFs up to 500+ pages (100% In-Browser Private)</p>
+            </div>
+
+            <!-- WORKSPACE (APPEARS AFTER UPLOAD) -->
+            <div id="workspace" class="hidden space-y-6">
+                
+                <!-- FILE STATS STRIP -->
+                <div class="bg-slate-950/90 p-4 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-lg">📄</div>
+                        <div>
+                            <span id="file-name-display" class="text-sm font-bold text-white block truncate max-w-xs sm:max-w-md">document.pdf</span>
+                            <div class="flex items-center gap-2 mt-0.5 text-xs text-slate-400">
+                                <span>Total Pages: <strong id="total-pages-badge" class="text-indigo-400 font-extrabold">0</strong></span>
+                                <span>•</span>
+                                <span>Selected: <strong id="selected-pages-count" class="text-emerald-400 font-bold">0</strong></span>
+                                <span>•</span>
+                                <span class="text-emerald-400 font-bold">✓ Native Vector PDF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" onclick="triggerFilePicker()" class="text-xs font-bold text-indigo-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition">
+                        🔄 Change PDF
+                    </button>
+                </div>
+
+                <!-- EXTRACTION MODE SELECTOR -->
+                <div class="bg-slate-950/80 p-4 rounded-2xl border border-slate-800 space-y-3">
+                    <label class="block text-xs font-bold text-slate-300">Choose Split Mode:</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex items-center gap-3 p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer hover:border-indigo-500/50 transition">
+                            <input type="radio" name="split-mode" value="extract" {{ 'checked' if not meta or meta.mode == 'extract' else '' }} onchange="handleModeChange('extract')" class="w-4 h-4 accent-indigo-600">
+                            <div>
+                                <span class="text-xs font-bold text-white block">Extract Selected Pages into 1 New PDF</span>
+                                <span class="text-[11px] text-slate-400">Combines only your chosen pages into one clean PDF document</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer hover:border-indigo-500/50 transition">
+                            <input type="radio" name="split-mode" value="all-separate" {{ 'checked' if meta and meta.mode == 'all-separate' else '' }} onchange="handleModeChange('all-separate')" class="w-4 h-4 accent-indigo-600">
+                            <div>
+                                <span class="text-xs font-bold text-white block">Split Selected Pages into Separate PDFs</span>
+                                <span class="text-[11px] text-slate-400">Exports each chosen page as an individual 1-page PDF in a ZIP</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- RANGE INPUT & QUICK SELECT TOOLBAR (VISIBLE IN BOTH MODES) -->
+                <div id="selection-toolbar" class="bg-slate-950/80 p-4 rounded-2xl border border-slate-800 space-y-3">
+                    <div class="flex items-center justify-between flex-wrap gap-2">
+                        <span class="text-xs font-bold text-slate-300">Click pages below to select, or enter ranges:</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="selectAllPages(true)" class="py-1 px-2.5 rounded-lg bg-slate-900 hover:bg-indigo-600 text-slate-300 hover:text-white text-xs font-bold border border-slate-700 transition">
+                                ✓ Select All
+                            </button>
+                            <button type="button" onclick="selectAllPages(false)" class="py-1 px-2.5 rounded-lg bg-slate-900 hover:bg-rose-600 text-slate-300 hover:text-white text-xs font-bold border border-slate-700 transition">
+                                ✕ Deselect All
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <input type="text" id="range-input" oninput="handleRangeInput(this.value)" placeholder="e.g. 1-5, 8, 12-15" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-white font-bold focus:outline-none focus:border-indigo-500">
+                        <span class="text-[11px] text-slate-400 whitespace-nowrap">Auto-syncs with grid</span>
+                    </div>
+                </div>
+
+                <!-- ⚡ VISUAL INTERACTIVE PAGE GRID (LIGHTWEIGHT IMG CARDS - ZERO GPU GLITCH) -->
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-slate-400 block px-1">Pages Overview (Click to select/deselect):</span>
+                    <div id="pages-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3.5 max-h-[460px] overflow-y-auto p-3.5 bg-slate-950 rounded-2xl border border-slate-800">
+                        <!-- Lightweight thumbnail cards rendered here -->
+                    </div>
+                </div>
+
+                <!-- PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-4 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Extracting native PDF pages...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-75" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- ACTION BUTTON -->
+                <button type="button" id="split-download-btn" onclick="executeSplitPdf()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-indigo-500/25 transition active:scale-[0.99] flex items-center justify-center gap-3">
+                    <span id="btn-text">✂️ Extract Selected Pages (Searchable PDF)</span>
+                </button>
+            </div>
+
+            <!-- SUCCESS BANNER -->
+            <div id="status-box" class="hidden p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center space-y-1">
+                <p class="text-emerald-400 font-bold text-sm">🎉 Success! Your split PDF has been downloaded directly to your device.</p>
+                <p class="text-[11px] text-slate-400">All vector text layers (Ctrl+F) and barcodes remain 100% sharp.</p>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+            
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">PDF Object Splitting Architecture:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Calibrated for native PDF-Lib structural extraction, vector font tree copying, and zero raster degradation.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    100% Vector • Ctrl+F Active
+                </span>
+            </div>
+
+            <!-- DYNAMIC UNIQUE SPOKE CONTENT -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📖</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">
+                        {% if meta and meta.mode == 'all-separate' %}
+                            Separate PDF Pages Guide (Split Selected Pages into Single Files)
+                        {% elif meta and meta.mode == 'extract' %}
+                            Extract Pages from PDF Online Guide (Save Selected Pages)
+                        {% else %}
+                            The Complete Guide to PDF Page Splitting &amp; Native Vector Extraction
+                        {% endif %}
+                    </h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    {% if meta and meta.mode == 'all-separate' %}
+                    <p>
+                        In accounting, HR payroll, and logistics operations, multi-page PDF documents often contain dozens of bundled individual statements—such as monthly employee salary slips, tax invoices, purchase orders, or shipping waybills. Manually printing and re-scanning each page to create standalone files is slow and inefficient.
+                    </p>
+                    <p>
+                        Our dedicated <strong>Separate PDF Pages</strong> tool splits all pages—or only the exact pages you select—into independent 1-page PDF files. The resulting standalone files are packaged cleanly into a structured, lightweight ZIP archive with zero quality loss and full Ctrl+F searchable text retained in every file.
+                    </p>
+                    {% elif meta and meta.mode == 'extract' %}
+                    <p>
+                        When handling dense academic research papers, medical diagnostic reports, multi-chapter eBooks, or bank statements, you often need only specific non-consecutive pages (for instance, pages 1, 5, and 12–15) to submit for a loan, visa, or college application.
+                    </p>
+                    <p>
+                        Our dedicated <strong>Extract Pages from PDF</strong> tool lets you visually select exact thumbnails or type standard range strings (e.g., <code>1-5, 8, 12-15</code>). Our native vector engine copies the exact structural page nodes and fonts into a brand-new, single consolidated PDF document without uploading files to remote servers.
+                    </p>
+                    {% else %}
+                    <p>
+                        A Portable Document Format (PDF) file is an intricate, highly structured database composed of cross-reference tables (XREFs), page tree dictionaries, embedded vector font streams (TrueType, Type 1, and CFF glyphs), vector graphics, and linear text content streams. In professional administrative, academic, financial, and legal workflows, users frequently encounter massive multi-page documents—such as comprehensive financial bank statements, corporate audit reports, digitized research dissertations, or bulk multi-party legal agreements—where only specific chapters, individual billing receipts, or signed annexures are required for submission.
+                    </p>
+                    <p>
+                        Standard online PDF splitters execute page extraction through destructive raster conversion. They convert target pages into compressed JPEG images, delete unwanted pages, and reassemble the remaining images into a synthetic PDF. This crude methodology destroys the underlying character encoding stream (preventing Ctrl+F text searching and keyboard copy-pasting), strips interactive document bookmarks, and degrades high-resolution vector signatures. SmartPicTools solves this through non-destructive native object copying powered by PDF-Lib directly in your browser, preserving 100% native vector typography, searchable text layers, and microscopic print clarity.
+                    </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- OFFICIAL EXTRACTION STANDARDS & MODE MATRIX TABLE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">PDF Page Extraction &amp; Splitting Standards</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Extraction Mode</th>
+                                <th class="py-3 px-4">Target Output Format</th>
+                                <th class="py-3 px-4">Page Range Syntax</th>
+                                <th class="py-3 px-4">Primary Application</th>
+                                <th class="py-3 px-4">Text &amp; Font Layer Fidelity</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Extract Selected Pages</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Single Consolidated PDF</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">e.g. 1-5, 8, 12-15</td>
+                                <td class="py-3 px-4">Chapters, Specific Bank Receipts, Signed Annexures</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">100% Native Vector (Ctrl+F Works)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Split into Separate PDFs</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Multi-File ZIP Archive</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">Selected or All Pages</td>
+                                <td class="py-3 px-4">Bulk Invoice Batches, Individual Salary Slips</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Standalone 1-Page Vector PDFs</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Custom Page Range</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Targeted Sub-Document</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">e.g. 20-45 (Continuous)</td>
+                                <td class="py-3 px-4">Academic Article Excerpts, Court Petitions</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">Lossless Typography Preservation</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- STEP-BY-STEP WORKFLOW CARDS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Split PDF Documents Online Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Upload Your PDF</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Drop your PDF file into the workspace. The in-browser engine decodes page structures and generates visual thumbnails cleanly.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Choose Split Mode</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Select 'Extract Selected Pages' to bundle chosen pages into 1 PDF, or choose 'Split into Separate PDFs' to export individual 1-page PDFs.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Select Visually or Type Range</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click page cards, use Select All / Deselect All, or type ranges like 1-5, 8, 12-20 in either split mode.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Download Native PDF or ZIP</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click the download button. PDF-Lib compiles native dictionary trees instantly: all text remains 100% selectable and searchable (Ctrl+F).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Native PDF Splitter?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔍</span> 100% Searchable Text (Ctrl+F Stays Active)
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Unlike destructive converters that flatten pages into compressed JPEGs, our engine performs direct structural object copying with PDF-Lib. Selectable text layers, embedded fonts, and hyperlinks remain completely intact.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">⚡</span> Visual Click-to-Select Grid with Smart Auto-Scroll
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            No guessing blind page numbers. High-resolution thumbnails let you visually inspect page headers, signatures, and invoices before extracting. Typing a page number in the range box automatically scrolls the grid to that exact card.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">📦</span> High-Speed Bulk ZIP Packaging
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Extract multiple custom sections into a merged document or split selected/all pages into individual files bundled into an organized, clean ZIP archive without file size restrictions or daily quotas.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> 100% Confidential Zero-Upload Privacy
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Your bank statements, financial audit records, and legal contracts never upload to external servers. All splitting and extraction routines run locally inside your device's browser memory (RAM).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Does splitting or extracting pages from a PDF reduce its visual quality or blur text?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            No. Our tool uses native structural object copying with PDF-Lib. The vector definitions, typography, embedded font streams, vector signatures, and high-resolution images are extracted with 100% lossless fidelity, preserving original print quality.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why does text search (Ctrl+F) and copy-paste remain active in the extracted PDF?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Standard web tools convert pages into pictures before recombining them, destroying text data. SmartPicTools extracts native PDF page structures directly, keeping character streams, search capabilities, and hyperlinks intact.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Can I extract multiple non-consecutive pages (e.g. Page 1, Page 5, and Page 22) into a single PDF?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. You can either click on those exact pages in the visual grid or type comma-separated numbers like '1, 5, 22' in the range box. The tool will compile only those specific pages into your new PDF.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the difference between 'Extract Selected Pages' and 'Split into Separate PDFs'?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            'Extract Selected Pages' merges your chosen pages into one single new PDF document. 'Split Selected Pages into Separate PDFs' exports each of your selected pages as individual 1-page PDF files and bundles them into a convenient ZIP archive for download.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>How do I enter complex page ranges using the input box?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Use commas to separate individual pages and hyphens to define ranges (e.g., '1-5, 8, 12-18'). The tool automatically validates your input, ignores invalid characters, updates the selection count, and highlights the corresponding cards in the visual grid.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Is there any page limit or file size restriction when splitting heavy PDF documents?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            SmartPicTools is 100% free with no file size caps or daily quotas. You can split documents with 500+ pages without subscriptions, watermark stamps, or registration requirements.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my confidential bank statements, tax invoices, or legal contracts stored on your servers?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. SmartPicTools operates strictly on a private client-side architecture. Everything runs inside your device's local browser memory, and all temporary buffers are erased the moment you close the tab.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <!-- ⚡ GLITCH-FREE SINGLE-CANVAS PRIORITY THUMBNAIL & NATIVE PDF-LIB ENGINE -->
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+        let originalPdfBytes = null;
+        let pdfjsDoc = null;
+        let originalFileName = 'document';
+        let totalPages = 0;
+        let selectedPages = new Set();
+        let currentMode = "{{ meta.mode if meta and meta.mode else 'extract' }}";
+
+        // ⚡ Single Offscreen Canvas + Priority Render Queue (Prevents Chromium GPU Compositor Glitches)
+        const offscreenThumbCanvas = document.createElement('canvas');
+        const offscreenThumbCtx = offscreenThumbCanvas.getContext('2d', { willReadFrequently: false });
+        let renderSessionId = 0;
+        let renderedPagesSet = new Set();
+        let priorityQueue = [];
+        let isRenderLoopRunning = false;
+        let gridObserver = null;
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const autoMode = "{{ meta.mode if meta and meta.mode else '' }}";
+            if (autoMode) {
+                handleModeChange(autoMode);
+            }
+        });
+
+        const dropArea = document.getElementById('drop-area');
+        const fileInput = document.getElementById('file-input');
+
+        function triggerFilePicker() {
+            fileInput.value = '';
+            fileInput.click();
+        }
+
+        ['dragenter', 'dragover'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.add('drag-neon-glow');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.remove('drag-neon-glow');
+            }, false);
+        });
+
+        dropArea.addEventListener('drop', (e) => {
+            if (e.dataTransfer && e.dataTransfer.files.length > 0) handleIncomingPdf(e.dataTransfer.files[0]);
+        });
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) handleIncomingPdf(e.target.files[0]);
+        });
+
+        async function handleIncomingPdf(file) {
+            if (!file || !file.name.toLowerCase().endsWith('.pdf')) {
+                alert('Please upload a valid PDF document (.pdf).');
+                return;
+            }
+
+            renderSessionId++;
+            renderedPagesSet.clear();
+            priorityQueue = [];
+            isRenderLoopRunning = false;
+            if (gridObserver) {
+                gridObserver.disconnect();
+                gridObserver = null;
+            }
+
+            originalFileName = file.name.substring(0, file.name.lastIndexOf('.')) || 'document';
+            document.getElementById('file-name-display').innerText = file.name;
+
+            try {
+                originalPdfBytes = await file.arrayBuffer();
+                pdfjsDoc = await pdfjsLib.getDocument({ data: originalPdfBytes.slice(0) }).promise;
+                totalPages = pdfjsDoc.numPages;
+
+                document.getElementById('total-pages-badge').innerText = totalPages;
+                document.getElementById('drop-area').classList.add('hidden');
+                document.getElementById('workspace').classList.remove('hidden');
+                document.getElementById('status-box').classList.add('hidden');
+
+                buildLightweightGrid();
+                selectAllPages(true);
+                startPriorityThumbnailRenderer(renderSessionId);
+            } catch(e) {
+                alert('Error loading PDF: ' + e.message);
+            }
+        }
+
+        // ⚡ BUILDS LIGHTWEIGHT DOM CARDS INSTANTANEOUSLY WITH ZERO GPU CANVAS OVERLOAD
+        function buildLightweightGrid() {
+            const grid = document.getElementById('pages-grid');
+            grid.innerHTML = '';
+            const frag = document.createDocumentFragment();
+
+            for (let p = 1; p <= totalPages; p++) {
+                const card = document.createElement('div');
+                card.id = `page-card-${p}`;
+                card.setAttribute('data-page', String(p));
+                card.className = "page-card selected relative p-2 rounded-xl cursor-pointer text-center select-none flex flex-col justify-between";
+                card.onclick = () => togglePageSelection(p);
+
+                const badge = document.createElement('div');
+                badge.className = "check-badge absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-indigo-600 text-white text-[10px] font-black items-center justify-center shadow z-10";
+                badge.innerText = "✓";
+
+                const thumbBox = document.createElement('div');
+                thumbBox.className = "w-full h-24 rounded-lg bg-white shadow-sm mb-1.5 flex items-center justify-center overflow-hidden p-1";
+
+                const img = document.createElement('img');
+                img.id = `page-thumb-${p}`;
+                img.alt = `Page ${p}`;
+                img.className = "max-w-full max-h-full object-contain hidden";
+
+                const loader = document.createElement('span');
+                loader.id = `page-loader-${p}`;
+                loader.className = "text-[10px] font-bold text-slate-400 animate-pulse";
+                loader.innerText = `P.${p}`;
+
+                thumbBox.appendChild(img);
+                thumbBox.appendChild(loader);
+
+                const label = document.createElement('span');
+                label.className = "text-[11px] font-bold text-slate-200 block";
+                label.innerText = `Page ${p}`;
+
+                card.appendChild(badge);
+                card.appendChild(thumbBox);
+                card.appendChild(label);
+                frag.appendChild(card);
+            }
+
+            grid.appendChild(frag);
+        }
+
+        // ⚡ OBSERVES VISIBLE PAGES FIRST + SEQUENTIAL SINGLE-CANVAS RENDERER
+        function startPriorityThumbnailRenderer(sessionId) {
+            const grid = document.getElementById('pages-grid');
+
+            if ('IntersectionObserver' in window) {
+                gridObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const p = parseInt(entry.target.getAttribute('data-page'), 10);
+                            if (p && !renderedPagesSet.has(p)) {
+                                if (!priorityQueue.includes(p)) {
+                                    priorityQueue.unshift(p);
+                                }
+                                processRenderQueue(sessionId);
+                            }
+                        }
+                    });
+                }, { root: grid, rootMargin: '120px' });
+
+                for (let p = 1; p <= totalPages; p++) {
+                    const card = document.getElementById(`page-card-${p}`);
+                    if (card) gridObserver.observe(card);
+                }
+            }
+
+            for (let p = 1; p <= totalPages; p++) {
+                if (!priorityQueue.includes(p)) priorityQueue.push(p);
+            }
+            processRenderQueue(sessionId);
+        }
+
+        async function processRenderQueue(sessionId) {
+            if (isRenderLoopRunning || sessionId !== renderSessionId) return;
+            isRenderLoopRunning = true;
+
+            while (priorityQueue.length > 0 && sessionId === renderSessionId) {
+                const pageNum = priorityQueue.shift();
+                if (!pageNum || renderedPagesSet.has(pageNum)) continue;
+
+                try {
+                    const page = await pdfjsDoc.getPage(pageNum);
+                    if (sessionId !== renderSessionId) break;
+
+                    const viewport = page.getViewport({ scale: 0.3 });
+                    offscreenThumbCanvas.width = Math.max(10, Math.floor(viewport.width));
+                    offscreenThumbCanvas.height = Math.max(10, Math.floor(viewport.height));
+
+                    offscreenThumbCtx.fillStyle = '#ffffff';
+                    offscreenThumbCtx.fillRect(0, 0, offscreenThumbCanvas.width, offscreenThumbCanvas.height);
+
+                    await page.render({ canvasContext: offscreenThumbCtx, viewport: viewport }).promise;
+                    if (sessionId !== renderSessionId) break;
+
+                    const dataUrl = offscreenThumbCanvas.toDataURL('image/jpeg', 0.80);
+                    const imgEl = document.getElementById(`page-thumb-${pageNum}`);
+                    const loaderEl = document.getElementById(`page-loader-${pageNum}`);
+
+                    if (imgEl) {
+                        imgEl.src = dataUrl;
+                        imgEl.classList.remove('hidden');
+                    }
+                    if (loaderEl) {
+                        loaderEl.classList.add('hidden');
+                    }
+                    renderedPagesSet.add(pageNum);
+                } catch (e) {}
+
+                await new Promise(r => setTimeout(r, 8));
+            }
+
+            isRenderLoopRunning = false;
+        }
+
+        function togglePageSelection(pageNum) {
+            if (selectedPages.has(pageNum)) {
+                selectedPages.delete(pageNum);
+            } else {
+                selectedPages.add(pageNum);
+            }
+            updateSelectionUI();
+        }
+
+        function selectAllPages(select) {
+            selectedPages.clear();
+            if (select) {
+                for (let p = 1; p <= totalPages; p++) selectedPages.add(p);
+            }
+            updateSelectionUI();
+        }
+
+        function updateSelectionUI() {
+            document.getElementById('selected-pages-count').innerText = selectedPages.size;
+
+            for (let p = 1; p <= totalPages; p++) {
+                const card = document.getElementById(`page-card-${p}`);
+                if (card) {
+                    card.classList.toggle('selected', selectedPages.has(p));
+                }
+            }
+
+            const sorted = Array.from(selectedPages).sort((a,b) => a - b);
+            document.getElementById('range-input').value = formatRangeString(sorted);
+            updateActionButtonLabel();
+        }
+
+        function formatRangeString(arr) {
+            if (!arr.length) return '';
+            let ranges = [];
+            let start = arr[0], end = arr[0];
+
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] === end + 1) {
+                    end = arr[i];
+                } else {
+                    ranges.push(start === end ? `${start}` : `${start}-${end}`);
+                    start = arr[i];
+                    end = arr[i];
+                }
+            }
+            ranges.push(start === end ? `${start}` : `${start}-${end}`);
+            return ranges.join(', ');
+        }
+
+        function handleRangeInput(str) {
+            selectedPages.clear();
+            const tokens = str.split(',');
+            for (let t of tokens) {
+                const token = t.trim();
+                if (!token) continue;
+                if (/^\d+$/.test(token)) {
+                    const p = parseInt(token, 10);
+                    if (p >= 1 && p <= totalPages) selectedPages.add(p);
+                } else if (/^\d+\s*-\s*\d+$/.test(token)) {
+                    const [sStr, eStr] = token.split('-').map(x => x.trim());
+                    const start = parseInt(sStr, 10);
+                    const end = parseInt(eStr, 10);
+                    if (start <= end) {
+                        for (let p = start; p <= end; p++) {
+                            if (p >= 1 && p <= totalPages) selectedPages.add(p);
+                        }
+                    }
+                }
+            }
+
+            document.getElementById('selected-pages-count').innerText = selectedPages.size;
+            for (let p = 1; p <= totalPages; p++) {
+                const card = document.getElementById(`page-card-${p}`);
+                if (card) {
+                    card.classList.toggle('selected', selectedPages.has(p));
+                }
+            }
+
+            if (selectedPages.size > 0) {
+                const minPage = Math.min(...selectedPages);
+                const targetCard = document.getElementById(`page-card-${minPage}`);
+                if (targetCard) {
+                    targetCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            }
+            updateActionButtonLabel();
+        }
+
+        // ⚡ KEEPS TOOLBAR VISIBLE IN BOTH MODES & UPDATES BUTTON LABEL LIVE
+        function handleModeChange(mode) {
+            currentMode = mode;
+            const toolbar = document.getElementById('selection-toolbar');
+            if (toolbar) toolbar.classList.remove('hidden');
+            updateActionButtonLabel();
+        }
+
+        function updateActionButtonLabel() {
+            const btnText = document.getElementById('btn-text');
+            if (!btnText) return;
+            const count = selectedPages.size;
+
+            if (currentMode === 'extract') {
+                btnText.innerText = count > 0
+                    ? `✂️ Extract ${count} Selected Page${count > 1 ? 's' : ''} (1 Consolidated PDF)`
+                    : "✂️ Extract Selected Pages (Searchable PDF)";
+            } else {
+                btnText.innerText = count > 0
+                    ? `📦 Split ${count} Selected Page${count > 1 ? 's' : ''} into Separate PDFs (ZIP)`
+                    : "📦 Split Selected Pages into Separate PDFs (ZIP)";
+            }
+        }
+
+        async function getPDFLibInstance() {
+            if (window.PDFLib) return window.PDFLib;
+            if (typeof PDFLib !== 'undefined') return PDFLib;
+            return null;
+        }
+
+        // ⚡ EXECUTE SPLIT / EXTRACT ENGINE (BOTH MODES RESPECT SELECTED PAGES)
+        async function executeSplitPdf() {
+            if (!originalPdfBytes) return;
+
+            if (selectedPages.size === 0) {
+                alert('Please select at least 1 page!');
+                return;
+            }
+
+            const Lib = await getPDFLibInstance();
+            if (!Lib) {
+                alert('PDF engine is loading. Please wait 2 seconds and click again.');
+                return;
+            }
+
+            const btn = document.getElementById('split-download-btn');
+            btn.disabled = true;
+
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+            progressContainer.classList.remove('hidden');
+            document.getElementById('status-box').classList.add('hidden');
+
+            const targetPages = Array.from(selectedPages).sort((a,b) => a - b);
+
+            try {
+                const { PDFDocument } = Lib;
+                const srcDoc = await PDFDocument.load(originalPdfBytes, { ignoreEncryption: true });
+
+                if (currentMode === 'extract') {
+                    progressStatus.innerText = `Copying ${targetPages.length} selected vector page(s)...`;
+                    progressBar.style.width = "45%";
+                    progressPct.innerText = "45%";
+                    await new Promise(r => setTimeout(r, 40));
+
+                    const newDoc = await PDFDocument.create();
+                    const pageIndices = targetPages.map(p => p - 1);
+                    const copiedPages = await newDoc.copyPages(srcDoc, pageIndices);
+                    copiedPages.forEach(p => newDoc.addPage(p));
+
+                    progressStatus.innerText = "Saving extracted PDF...";
+                    progressBar.style.width = "90%";
+                    progressPct.innerText = "90%";
+                    await new Promise(r => setTimeout(r, 40));
+
+                    const pdfBytes = await newDoc.save();
+                    const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+                    
+                    progressBar.style.width = "100%";
+                    progressPct.innerText = "100%";
+                    progressStatus.innerText = "✓ Download complete!";
+                    
+                    triggerDownload(blob, `${originalFileName}_extracted.pdf`);
+                } else {
+                    const zip = new JSZip();
+                    const totalTarget = targetPages.length;
+
+                    for (let i = 0; i < totalTarget; i++) {
+                        const p = targetPages[i];
+                        const singleDoc = await PDFDocument.create();
+                        const [copied] = await singleDoc.copyPages(srcDoc, [p - 1]);
+                        singleDoc.addPage(copied);
+                        const singleBytes = await singleDoc.save();
+                        zip.file(`${originalFileName}_page_${p}.pdf`, singleBytes);
+
+                        const pct = Math.round(((i + 1) / totalTarget) * 90);
+                        progressBar.style.width = `${pct}%`;
+                        progressPct.innerText = `${pct}%`;
+                        progressStatus.innerText = `Splitting Page ${p} (${i + 1} of ${totalTarget})...`;
+                        if (i % 10 === 0) await new Promise(r => setTimeout(r, 0));
+                    }
+
+                    progressStatus.innerText = "Packaging ZIP archive...";
+                    progressBar.style.width = "95%";
+                    progressPct.innerText = "95%";
+                    const zipContent = await zip.generateAsync({ type: 'blob' });
+                    
+                    progressBar.style.width = "100%";
+                    progressPct.innerText = "100%";
+                    progressStatus.innerText = "✓ Download complete!";
+                    
+                    triggerDownload(zipContent, `${originalFileName}_split_${totalTarget}_pages.zip`);
+                }
+
+                document.getElementById('status-box').classList.remove('hidden');
+            } catch(e) {
+                alert('PDF Extraction error: ' + e.message);
+            } finally {
+                btn.disabled = false;
+                setTimeout(() => progressContainer.classList.add('hidden'), 2500);
+            }
+        }
+
+        function triggerDownload(blob, filename) {
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 3000);
+        }
+    </script>
+</body>
+</html>

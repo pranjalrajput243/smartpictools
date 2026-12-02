@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ⚡ HIGH-RANKING KEYWORDS FOR FAVICON -->
+    <title>Image to Favicon Converter (.ICO &amp; .PNG) Online Free - 16px to 256px | SmartPicTools</title>
+    <meta name="description" content="Convert PNG, JPG, SVG, or HEIC logos into custom .ICO or .PNG website favicons (16x16 to 256x256) and Apple Touch Icons online for free with live preview.">
+    <meta name="keywords" content="favicon generator, image to ico converter, png to ico free, create website favicon, apple touch icon generator, convert logo to ico">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Pranjal Rajput - SmartPicTools">
+    <link rel="canonical" href="https://smartpictools.in/favicon-converter">
+    
+    <!-- ⚡ PERMANENT GOOGLE SEARCH CONSOLE VERIFICATION & ADSENSE -->
+    <meta name="google-site-verification" content="uUq17UUsROyHMRQ8jkqKqrjZmsJnkuxZMKKoJLw_X3E" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6941008868816067" crossorigin="anonymous"></script>
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartpictools.in/favicon-converter">
+    <meta property="og:title" content="Image to Favicon (.ICO &amp; .PNG) Converter Online Free - SmartPicTools">
+    <meta property="og:description" content="Custom 16px to 256px binary .ICO, transparent .PNG, and 180px Apple Touch Icon builder in your browser.">
+
+    <!-- ⚡ SCHEMA MARKUP (E-E-A-T AUTHOR + FAQ RICH SNIPPET) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "SmartPicTools Favicon (.ICO & .PNG) Converter",
+          "url": "https://smartpictools.in/favicon-converter",
+          "description": "Convert PNG, JPG, and SVG brand logos into genuine binary .ICO or transparent .PNG favicons (16px to 256px) and 180px Apple Touch Icons with alpha transparency.",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@type": "Person",
+            "name": "Pranjal Rajput",
+            "jobTitle": "Independent Web Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "U.P.",
+              "addressCountry": "IN"
+            }
+          },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should I download my favicon in .ICO or .PNG format?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both formats work well. Use .ICO (such as 48x48 or 256x256) for universal root compatibility across Windows and legacy browsers, and use .PNG (such as 96x96 or 180x180) for modern web browsers, Google Search icons, and Apple iOS shortcuts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will my transparent PNG logo keep its transparent background in the .ICO file?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. SmartPicTools embeds 32-bit RGBA PNG streams inside the binary .ICO wrapper, ensuring transparent logo backgrounds render cleanly over both dark and light browser themes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What size icon is required for Google Search results next to my website title?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google Search requires website favicons to be a multiple of 48px square (such as 48x48, 96x96, or 192x192). You can export exact 48x48, 96x96, or 192x192 sizes directly from the dropdown."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the Apple Touch Icon (180x180 PNG) used for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When iPhone or iPad users tap 'Add to Home Screen', iOS uses the 180x180 apple-touch-icon.png file as the crisp high-DPI home screen app shortcut icon."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .drag-neon-glow {
+            border-color: #6366f1 !important;
+            box-shadow: 0 0 35px rgba(99, 102, 241, 0.45) !important;
+            background-color: rgba(30, 27, 75, 0.4) !important;
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- CLEAN WORKSPACE HEADER -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 16 L24 54 L46 54 L42 84 L76 44 L54 44 Z" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-black tracking-tight text-white">SmartPic<span class="text-indigo-400">Tools</span></span>
+                    <span class="block text-[8px] sm:text-[9px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Favicon Engine</span>
+                </div>
+            </a>
+            <a href="/" class="py-1.5 px-3.5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-indigo-400 hover:text-white border border-slate-700 transition flex items-center gap-1.5 shadow-md">
+                <span>← All Tools</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="max-w-4xl mx-auto w-full px-4 py-8 sm:py-12 flex-1">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <span class="text-[10px] font-extrabold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-full border border-indigo-500/20">Binary .ICO &amp; High-DPI .PNG Builder</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight mt-1">Image to Favicon (.ICO / .PNG)</h1>
+            <p class="mt-2 text-slate-400 text-xs sm:text-sm">Convert PNG, JPG, or SVG logos into crisp .ICO or .PNG favicons (16px to 256px) and Apple Touch Icons.</p>
+        </div>
+
+        <div class="bg-slate-900 rounded-3xl p-5 sm:p-10 border border-slate-800 shadow-2xl relative">
+            
+            <!-- HIDDEN FILE INPUT (Outside drop-area) -->
+            <input type="file" id="file-input" accept="image/*, .svg, .heic, .HEIC, .heif, .HEIF, image/svg+xml" class="hidden">
+
+            <div id="drop-area" role="button" tabindex="0" onclick="triggerFilePicker()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerFilePicker();}" class="border-2 border-dashed border-slate-700 hover:border-indigo-500 bg-slate-950/60 hover:bg-indigo-950/20 rounded-2xl p-8 sm:p-14 text-center cursor-pointer transition-all duration-300 select-none">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-3xl sm:text-4xl flex items-center justify-center mx-auto mb-4 shadow-inner">
+                    ⭐
+                </div>
+                <h3 class="text-base sm:text-xl font-bold text-white mb-1.5">Select Website Logo / Image</h3>
+                <p class="text-xs sm:text-sm text-slate-400">Square 1:1 PNG with transparent background works best (Supports JPG, PNG, SVG, WEBP, HEIC)</p>
+            </div>
+
+            <div id="workspace" class="hidden mt-6 space-y-6">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">⚡ Live Multi-Size Preview</span>
+                    <button type="button" onclick="triggerFilePicker()" class="text-xs font-bold text-indigo-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition">
+                        🔄 Change Logo
+                    </button>
+                </div>
+
+                <!-- MULTI-SIZE PREVIEW GRID -->
+                <div class="bg-slate-950/80 p-5 rounded-2xl border border-slate-800 flex flex-wrap items-end justify-center gap-6 text-center" id="preview-grid">
+                    <div>
+                        <img id="prev-256" class="w-16 h-16 mx-auto rounded-xl border border-slate-700 bg-slate-900 p-1 object-contain" alt="256px Icon Preview">
+                        <span class="text-[10px] font-bold text-slate-400 block mt-1">256px</span>
+                    </div>
+                    <div>
+                        <img id="prev-128" class="w-12 h-12 mx-auto rounded-lg border border-slate-700 bg-slate-900 p-1 object-contain" alt="128px Icon Preview">
+                        <span class="text-[10px] font-bold text-slate-400 block mt-1">128px</span>
+                    </div>
+                    <div>
+                        <img id="prev-64" class="w-10 h-10 mx-auto rounded-lg border border-slate-700 bg-slate-900 p-1 object-contain" alt="64px Icon Preview">
+                        <span class="text-[10px] font-bold text-slate-400 block mt-1">64px</span>
+                    </div>
+                    <div>
+                        <img id="prev-32" class="w-8 h-8 mx-auto rounded border border-slate-700 bg-slate-900 p-0.5 object-contain" alt="32px Icon Preview">
+                        <span class="text-[10px] font-bold text-slate-400 block mt-1">32px</span>
+                    </div>
+                    <div>
+                        <img id="prev-16" class="w-5 h-5 mx-auto rounded border border-slate-700 bg-slate-900 object-contain" alt="16px Icon Preview">
+                        <span class="text-[10px] font-bold text-slate-400 block mt-1">16px</span>
+                    </div>
+                </div>
+
+                <!-- FORMAT (.ICO / .PNG) + SIZE DROPDOWNS & SHAPE STYLE -->
+                <div class="bg-slate-950/80 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div>
+                            <label for="ico-format-select" class="block text-xs font-bold text-slate-400 mb-1.5">Select Favicon Format:</label>
+                            <select id="ico-format-select" onchange="updatePrimaryBtnLabel()" class="w-full bg-slate-900 border border-slate-700 focus:border-indigo-500 rounded-xl px-3.5 py-3 text-sm text-white focus:outline-none font-bold">
+                                <option value="ico" selected>.ICO (Standard Website Icon)</option>
+                                <option value="png">.PNG (Transparent High-DPI Icon)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="ico-quality-select" class="block text-xs font-bold text-slate-400 mb-1.5">Select Output Size (Pixels):</label>
+                            <select id="ico-quality-select" onchange="updatePrimaryBtnLabel()" class="w-full bg-slate-900 border border-slate-700 focus:border-indigo-500 rounded-xl px-3.5 py-3 text-sm text-white focus:outline-none font-bold">
+                                <option value="256" selected>256 × 256 px (Ultra HD)</option>
+                                <option value="192">192 × 192 px (Android / PWA)</option>
+                                <option value="180">180 × 180 px (Apple Touch Icon)</option>
+                                <option value="128">128 × 128 px (Desktop HD)</option>
+                                <option value="96">96 × 96 px (Google Search)</option>
+                                <option value="64">64 × 64 px (Large Tab)</option>
+                                <option value="48">48 × 48 px (Standard)</option>
+                                <option value="32">32 × 32 px (Browser Tab)</option>
+                                <option value="16">16 × 16 px (Classic Mini)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-xs pt-2 border-t border-slate-800/80">
+                        <span class="text-slate-300 font-bold">Shape Style:</span>
+                        <label class="inline-flex items-center gap-2 cursor-pointer text-white font-bold select-none">
+                            <input type="checkbox" id="rounded-toggle" onchange="renderPreviews()" class="accent-indigo-500 w-4 h-4">
+                            <span>Rounded Corners (App Icon)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- ⚡ LIVE DOWNLOAD PROGRESS BAR -->
+                <div id="progress-container" class="hidden bg-slate-950/90 p-4 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-indigo-400" id="progress-status-text">Packaging icon binary...</span>
+                        <span class="text-white" id="progress-percentage-text">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+                        <div id="progress-bar-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 transition-all duration-150" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- DOWNLOAD BUTTONS -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <button type="button" id="ico-btn" onclick="executeSelectedDownload()" class="py-4 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-indigo-500/25 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span id="ico-btn-text">⭐ Download 256×256 .ICO</span>
+                    </button>
+                    <button type="button" id="apple-btn" onclick="downloadApple()" class="py-4 px-5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-extrabold text-xs sm:text-sm border border-slate-700 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span>📱 Quick Apple Icon (180x180 PNG)</span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="status-box" class="hidden mt-5 p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+                <p class="text-emerald-400 font-bold text-xs sm:text-sm">🎉 Success! Favicon icon file downloaded directly to your device.</p>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- ⚡ PRODUCT DOCUMENTATION, E-E-A-T & CLICKABLE DROPDOWN FAQS -->
+        <!-- ========================================================= -->
+        <section class="mt-16 border-t border-slate-800 pt-12 space-y-12 text-slate-300">
+            
+            <!-- E-E-A-T AUTHOR & LAB TESTING STAMP -->
+            <div class="bg-slate-900/60 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between flex-wrap gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 text-white font-extrabold flex items-center justify-center text-sm shadow-md">
+                        PR
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <strong class="text-white">Binary .ICO &amp; PNG Icon Architecture:</strong>
+                            <span class="text-emerald-400 font-bold">✓ Pranjal Rajput</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Constructs genuine PNG-in-ICO headers (16px to 256px) and Google Search 48px-safe transparent PNGs.</p>
+                    </div>
+                </div>
+                <span class="text-[11px] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20 font-bold">
+                    Zero Server Storage • Client RAM
+                </span>
+            </div>
+
+            <!-- 1. COMPREHENSIVE FAVICON ENGINEERING GUIDE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📖</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">The Complete Guide to Website Favicons, .ICO vs .PNG &amp; Google Search Icons</h2>
+                </div>
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl">
+                    <p>
+                        A favicon (short for "favorite icon") is a critical visual identity element displayed across browser tabs, bookmark bars, mobile home screens, and Google Search engine result snippets. While creating a website icon appears straightforward, modern cross-platform browsers, desktop operating systems, and search engine crawlers impose strict technical dimension and binary format requirements. Uploading an uncalibrated JPEG or wrong-aspect image frequently causes blurry tab graphics or prevents Google Search from displaying your site's emblem next to your domain title.
+                    </p>
+                    <p>
+                        Modern web standards rely on two primary icon formats: the classic <strong>Binary .ICO Container</strong> (which houses 32-bit transparent PNG streams recognized automatically at <code>/favicon.ico</code> across Windows, Chrome, Edge, and Firefox) and crisp <strong>Lossless .PNG Icons</strong> (used for Google Search snippets, Progressive Web App manifests, and Apple iOS shortcuts). Choosing the exact pixel dimension—such as 16×16 for browser tabs, 48×48 or 96×96 for Google Search results, 180×180 for iPhone Safari, and 256×256 for high-DPI desktop shortcuts—ensures razor-sharp clarity everywhere.
+                    </p>
+                    <p>
+                        Furthermore, Google Search Central officially specifies that site icons must be exact square multiples of 48px (such as 48×48, 96×96, or 192×192) to appear beside search snippets, while Apple iOS Safari requires a dedicated <strong>180×180 pixel Apple Touch Icon</strong>. SmartPicTools compiles both genuine binary <code>.ICO</code> files and transparent <code>.PNG</code> icons at your chosen pixel resolution entirely inside your browser's local RAM with full 32-bit alpha transparency support.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. OFFICIAL ICON SPECIFICATION MATRIX TABLE -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">📊</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Official Browser, Search &amp; Mobile Icon Dimensions Matrix</h2>
+                </div>
+                <div class="overflow-x-auto bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl">
+                    <table class="w-full text-left text-xs text-slate-300">
+                        <thead class="bg-slate-950/80 text-white uppercase text-[10px] tracking-wider border-b border-slate-800">
+                            <tr>
+                                <th class="py-3 px-4">Target Platform / Use</th>
+                                <th class="py-3 px-4">Required Dimensions</th>
+                                <th class="py-3 px-4">File Format</th>
+                                <th class="py-3 px-4">Standard Filename</th>
+                                <th class="py-3 px-4">Key Compliance Rule</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/60 font-medium">
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Desktop Browser Tabs</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">16×16 &amp; 32×32 px</td>
+                                <td class="py-3 px-4">Binary .ICO</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">favicon.ico</td>
+                                <td class="py-3 px-4">Placed in Website Root Directory</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Google Search Snippets</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">48×48, 96×96, 192×192 px</td>
+                                <td class="py-3 px-4">ICO / PNG</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">favicon.ico / favicon-96x96.png</td>
+                                <td class="py-3 px-4">Must be Exact Square Multiple of 48px</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Windows Desktop &amp; Tiles</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">128×128 &amp; 256×256 px</td>
+                                <td class="py-3 px-4">Binary .ICO (High-DPI)</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">favicon.ico</td>
+                                <td class="py-3 px-4">32-bit PNG Inside ICO Container</td>
+                            </tr>
+                            <tr class="hover:bg-slate-950/40 transition">
+                                <td class="py-3 px-4 text-white font-bold">Apple iPhone / iPad Safari</td>
+                                <td class="py-3 px-4 text-indigo-400 font-bold">180×180 px</td>
+                                <td class="py-3 px-4">Lossless PNG</td>
+                                <td class="py-3 px-4 text-emerald-400 font-bold">apple-touch-icon.png</td>
+                                <td class="py-3 px-4">Used for 'Add to Home Screen' Shortcuts</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3. STEP-BY-STEP WORKFLOW CARDS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-sm font-bold">⚡</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">How to Create a Website Favicon (.ICO or .PNG) Step-by-Step</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">1</div>
+                        <h3 class="font-bold text-white text-sm">Upload Your Square Brand Logo</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Select a square 1:1 PNG, SVG, JPG, WEBP, or HEIC logo. Transparent PNG logos produce the cleanest tab icons over light and dark themes.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">2</div>
+                        <h3 class="font-bold text-white text-sm">Inspect Multi-Size Preview Grid</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Verify visual sharpness across all generated pixel grids simultaneously—from 16px browser tabs up to 256px desktop shortcuts.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">3</div>
+                        <h3 class="font-bold text-white text-sm">Choose .ICO or .PNG &amp; Output Size</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Pick <strong>.ICO</strong> or <strong>.PNG</strong> format and select your exact pixel size (16px to 256px), plus toggle rounded corners if desired.</p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-2">
+                        <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white font-extrabold text-xs flex items-center justify-center">4</div>
+                        <h3 class="font-bold text-white text-sm">Download .ICO, .PNG &amp; Apple Icon</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Click the primary download button for your chosen format &amp; size, and grab the <strong>180×180 Apple Icon</strong> for iOS devices.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 4 TECHNICAL PILLARS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-bold">⭐</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Why Choose SmartPicTools Binary Favicon Studio?</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">📦</span> Genuine Binary .ICO &amp; PNG Support
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Unlike fake converters that just rename a file extension, our JavaScript binary encoder writes authentic Microsoft ICO directory headers or clean lossless PNGs at your exact selected resolution.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">💎</span> Crisp 32-Bit Alpha Transparency
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Every exported icon uses uncompressed 32-bit RGBA PNG streams inside both .PNG and .ICO outputs, keeping smooth anti-aliased edges across dark and light browser tabs.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔍</span> Built-In Google Search Compliance
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Supports exact 48×48px, 96×96px, and 192×192px dimensions so Google Search Console crawlers verify and render your website icon cleanly next to search results.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/80 p-6 rounded-3xl border border-slate-800 space-y-2 shadow-lg">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="text-indigo-400">🔒</span> 100% Client-Side RAM Execution
+                        </h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Your unreleased brand logos and startup trademarks stay completely inside your browser memory with zero remote server upload or storage.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⚡ 7 CLICKABLE DROPDOWN FAQS WITH BLUE ROTATING ARROWS -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-sm font-bold">❓</span>
+                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <!-- FAQ 1 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Should I download my favicon in .ICO or .PNG format?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Both formats are widely supported. Choose <strong>.ICO</strong> (such as 48×48 or 256×256) for universal root <code>/favicon.ico</code> compatibility across Windows and legacy browsers, and choose <strong>.PNG</strong> (such as 96×96, 180×180, or 192×192) for modern web browsers, Google Search snippets, and mobile shortcuts.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Will my transparent PNG logo keep its transparent background in the .ICO file?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Yes. SmartPicTools embeds lossless 32-bit RGBA PNG streams inside the binary .ICO wrapper, ensuring transparent backgrounds remain clean and smooth over both dark and light browser themes without jagged borders.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What HTML code do I need to add the favicon to my website?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Upload <code>favicon.ico</code> and <code>apple-touch-icon.png</code> to your website root folder, then add these two lines inside your HTML <code>&lt;head&gt;</code> tag:<br>
+                            <code>&lt;link rel="shortcut icon" href="/favicon.ico"&gt;</code><br>
+                            <code>&lt;link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"&gt;</code>
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Why does Google Search not show my favicon right away?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Google Search requires icons to be square multiples of 48px (such as 48×48, 96×96, or 192×192) and be crawlable (not blocked in robots.txt). After uploading your valid icon, Google typically takes a few days to a couple of weeks to refresh its search icon cache.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>What is the Apple Touch Icon (180x180 PNG) used for?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            When iPhone or iPad users tap "Add to Home Screen" in Safari, iOS looks specifically for the 180×180 pixel <code>apple-touch-icon.png</code> to render a sharp app-style icon instead of a blurry webpage screenshot.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Should I enable Rounded Corners for my website favicon?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            If your logo has a solid square background (like a gradient tile), enabling <strong>Rounded Corners (App Icon)</strong> gives your browser tab icon a sleek, modern app appearance. If your logo is already a floating cutout transparent emblem, leave Rounded Corners unchecked.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-slate-900/90 rounded-2xl border border-slate-800 p-4 sm:p-5 transition-all">
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-white text-xs sm:text-sm list-none select-none group-hover:text-indigo-400 transition">
+                            <span>Are my brand logos or startup icons uploaded to your server?</span>
+                            <span class="transform transition-transform duration-200 group-open:rotate-180 text-indigo-400 ml-2">▼</span>
+                        </summary>
+                        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
+                            Never. Every canvas resize pass and binary .ICO/.PNG packaging loop runs 100% locally inside your browser's temporary memory (RAM) with zero server transfer.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- REUSABLE FOOTER -->
+    {% include 'partials/footer.html' %}
+
+    <script>
+        let loadedImg = new Image();
+        const dropArea = document.getElementById('drop-area');
+        const fileInput = document.getElementById('file-input');
+
+        function triggerFilePicker() {
+            fileInput.value = '';
+            fileInput.click();
+        }
+
+        ['dragenter', 'dragover'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.add('drag-neon-glow');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(ev => {
+            window.addEventListener(ev, (e) => { e.preventDefault(); e.stopPropagation(); }, false);
+            dropArea.addEventListener(ev, (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                dropArea.classList.remove('drag-neon-glow');
+            }, false);
+        });
+
+        dropArea.addEventListener('drop', (e) => {
+            if (e.dataTransfer && e.dataTransfer.files.length > 0) handleFile(e.dataTransfer.files[0]);
+        });
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) handleFile(e.target.files[0]);
+        });
+
+        async function handleFile(file) {
+            let displayBlob = file;
+
+            if (file.name.toLowerCase().endsWith('.heic') || file.name.toLowerCase().endsWith('.heif')) {
+                try {
+                    const conv = await heic2any({ blob: file, toType: 'image/jpeg', quality: 0.92 });
+                    displayBlob = Array.isArray(conv) ? conv[0] : conv;
+                } catch (e) {}
+            }
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                loadedImg.onload = () => {
+                    document.getElementById('drop-area').classList.add('hidden');
+                    document.getElementById('workspace').classList.remove('hidden');
+                    document.getElementById('status-box').classList.add('hidden');
+                    renderPreviews();
+                };
+                loadedImg.src = e.target.result;
+            };
+            reader.readAsDataURL(displayBlob);
+        }
+
+        function drawRoundedClip(ctx, size, r) {
+            ctx.beginPath();
+            if (typeof ctx.roundRect === 'function') {
+                ctx.roundRect(0, 0, size, size, r);
+            } else {
+                ctx.moveTo(r, 0);
+                ctx.lineTo(size - r, 0);
+                ctx.quadraticCurveTo(size, 0, size, r);
+                ctx.lineTo(size, size - r);
+                ctx.quadraticCurveTo(size, size, size - r, size);
+                ctx.lineTo(r, size);
+                ctx.quadraticCurveTo(0, size, 0, size - r);
+                ctx.lineTo(0, r);
+                ctx.quadraticCurveTo(0, 0, r, 0);
+            }
+            ctx.closePath();
+            ctx.clip();
+        }
+
+        function createSizedCanvas(size) {
+            const canvas = document.createElement('canvas');
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext('2d');
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+
+            if (document.getElementById('rounded-toggle').checked) {
+                drawRoundedClip(ctx, size, size * 0.22);
+            }
+
+            const minDim = Math.min(loadedImg.naturalWidth, loadedImg.naturalHeight);
+            const sx = (loadedImg.naturalWidth - minDim) / 2;
+            const sy = (loadedImg.naturalHeight - minDim) / 2;
+            ctx.drawImage(loadedImg, sx, sy, minDim, minDim, 0, 0, size, size);
+            return canvas;
+        }
+
+        function renderPreviews() {
+            if (!loadedImg.src || !loadedImg.naturalWidth) return;
+            [256, 128, 64, 32, 16].forEach(sz => {
+                const cvs = createSizedCanvas(sz);
+                document.getElementById(`prev-${sz}`).src = cvs.toDataURL('image/png');
+            });
+        }
+
+        function updatePrimaryBtnLabel() {
+            const fmt = document.getElementById('ico-format-select').value;
+            const size = document.getElementById('ico-quality-select').value;
+            const btnText = document.getElementById('ico-btn-text');
+            if (fmt === 'ico') {
+                btnText.innerText = `⭐ Download ${size}×${size} .ICO`;
+            } else {
+                btnText.innerText = `📥 Download ${size}×${size} .PNG`;
+            }
+        }
+
+        async function executeSelectedDownload() {
+            const fmt = document.getElementById('ico-format-select').value;
+            const size = parseInt(document.getElementById('ico-quality-select').value, 10);
+            if (fmt === 'ico') {
+                await downloadICO([size]);
+            } else {
+                await downloadCustomPng(size);
+            }
+        }
+
+        async function downloadCustomPng(size) {
+            if (!loadedImg.src) return;
+            const icoBtn = document.getElementById('ico-btn');
+            const appleBtn = document.getElementById('apple-btn');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            icoBtn.disabled = true;
+            appleBtn.disabled = true;
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            try {
+                progressBar.style.width = "45%";
+                progressPct.innerText = "45%";
+                progressStatus.innerText = `Rendering ${size}×${size} HD PNG...`;
+                await new Promise(r => setTimeout(r, 100));
+
+                const cvs = createSizedCanvas(size);
+                const blob = await new Promise(res => cvs.toBlob(res, 'image/png'));
+
+                progressBar.style.width = "100%";
+                progressPct.innerText = "100%";
+                progressStatus.innerText = `✓ ${size}×${size} PNG ready!`;
+                await new Promise(r => setTimeout(r, 120));
+
+                const fname = size === 180 ? 'apple-touch-icon.png' : `favicon-${size}x${size}.png`;
+                triggerDl(blob, fname);
+            } catch (e) {
+                alert('Error exporting PNG: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                icoBtn.disabled = false;
+                appleBtn.disabled = false;
+            }
+        }
+
+        async function downloadICO(sizes = [256]) {
+            if (!loadedImg.src) return;
+            const icoBtn = document.getElementById('ico-btn');
+            const appleBtn = document.getElementById('apple-btn');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            icoBtn.disabled = true;
+            appleBtn.disabled = true;
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            const setProgress = (pct, msg) => {
+                progressBar.style.width = `${pct}%`;
+                progressPct.innerText = `${pct}%`;
+                progressStatus.innerText = msg;
+            };
+
+            try {
+                const pngBlobs = [];
+
+                for (let i = 0; i < sizes.length; i++) {
+                    const s = sizes[i];
+                    setProgress(Math.round(((i + 1) / sizes.length) * 70), `Rendering ${s}×${s} .ICO layer...`);
+                    const cvs = createSizedCanvas(s);
+                    const blob = await new Promise(res => cvs.toBlob(res, 'image/png'));
+                    pngBlobs.push(new Uint8Array(await blob.arrayBuffer()));
+                }
+
+                setProgress(85, "Building binary .ICO header...");
+                await new Promise(r => setTimeout(r, 100));
+
+                const numImages = sizes.length;
+                const headerSize = 6;
+                const dirEntrySize = 16;
+                let totalSize = headerSize + (numImages * dirEntrySize);
+                pngBlobs.forEach(b => totalSize += b.length);
+
+                const icoBuffer = new ArrayBuffer(totalSize);
+                const view = new DataView(icoBuffer);
+                const uint8 = new Uint8Array(icoBuffer);
+
+                view.setUint16(0, 0, true);
+                view.setUint16(2, 1, true);
+                view.setUint16(4, numImages, true);
+
+                let currentOffset = headerSize + (numImages * dirEntrySize);
+                for (let i = 0; i < numImages; i++) {
+                    const entryOffset = headerSize + (i * dirEntrySize);
+                    const s = sizes[i];
+                    const pngData = pngBlobs[i];
+
+                    view.setUint8(entryOffset + 0, s >= 256 ? 0 : s);
+                    view.setUint8(entryOffset + 1, s >= 256 ? 0 : s);
+                    view.setUint8(entryOffset + 2, 0);
+                    view.setUint8(entryOffset + 3, 0);
+                    view.setUint16(entryOffset + 4, 1, true);
+                    view.setUint16(entryOffset + 6, 32, true);
+                    view.setUint32(entryOffset + 8, pngData.length, true);
+                    view.setUint32(entryOffset + 12, currentOffset, true);
+
+                    uint8.set(pngData, currentOffset);
+                    currentOffset += pngData.length;
+                }
+
+                setProgress(100, "✓ Binary favicon.ico ready!");
+                await new Promise(r => setTimeout(r, 140));
+
+                const finalBlob = new Blob([icoBuffer], { type: 'image/x-icon' });
+                triggerDl(finalBlob, 'favicon.ico');
+            } catch (e) {
+                alert('Error generating .ICO: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                icoBtn.disabled = false;
+                appleBtn.disabled = false;
+            }
+        }
+
+        async function downloadApple() {
+            if (!loadedImg.src) return;
+            const icoBtn = document.getElementById('ico-btn');
+            const appleBtn = document.getElementById('apple-btn');
+            const progressContainer = document.getElementById('progress-container');
+            const progressBar = document.getElementById('progress-bar-fill');
+            const progressStatus = document.getElementById('progress-status-text');
+            const progressPct = document.getElementById('progress-percentage-text');
+
+            icoBtn.disabled = true;
+            appleBtn.disabled = true;
+            document.getElementById('status-box').classList.add('hidden');
+            progressContainer.classList.remove('hidden');
+
+            try {
+                progressBar.style.width = "45%";
+                progressPct.innerText = "45%";
+                progressStatus.innerText = "Rendering 180×180 Apple Touch Icon...";
+                await new Promise(r => setTimeout(r, 100));
+
+                const cvs = createSizedCanvas(180);
+                const blob = await new Promise(res => cvs.toBlob(res, 'image/png'));
+
+                progressBar.style.width = "100%";
+                progressPct.innerText = "100%";
+                progressStatus.innerText = "✓ apple-touch-icon.png ready!";
+                await new Promise(r => setTimeout(r, 120));
+                triggerDl(blob, 'apple-touch-icon.png');
+            } catch (e) {
+                alert('Error exporting Apple Icon: ' + e.message);
+                progressContainer.classList.add('hidden');
+            } finally {
+                icoBtn.disabled = false;
+                appleBtn.disabled = false;
+            }
+        }
+
+        function triggerDl(blob, filename) {
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 3000);
+
+            setTimeout(() => {
+                document.getElementById('progress-container').classList.add('hidden');
+                document.getElementById('status-box').classList.remove('hidden');
+            }, 500);
+        }
+    </script>
+</body>
+</html>
