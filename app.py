@@ -35,370 +35,126 @@ def home():
     return render_template('index.html')
 
 # ==========================================
-# ⚡ 1. EXACT KB IMAGE COMPRESSOR
+# ⚡ THE 15 MASTER STANDALONE TOOLS
 # ==========================================
 @app.route('/compress-image')
 def compress_route():
     return render_template('compress-image.html')
 
-@app.route('/compress-image-to-<int:target_kb>kb')
-def compress_exact_kb_route(target_kb):
-    if target_kb in [20, 50, 100, 200]:
-        use_case = "Signature & Thumb Impression" if target_kb == 20 else ("Official SSC/UPSC Photo" if target_kb == 50 else "Online Application Forms")
-        meta = {
-            'target_kb': target_kb,
-            'title': f"Compress Image to {target_kb}KB Online Free - Exact Size for {use_case} | SmartPicTools",
-            'desc': f"Compress image to exact {target_kb}KB online free with live preview. Perfect for {use_case}. 100% private in-browser tool with zero server uploads.",
-            'canonical': f"https://smartpictools.in/compress-image-to-{target_kb}kb"
-        }
-        return render_template('compress-image.html', meta=meta)
-    return redirect('/compress-image', code=301)
-
-# ==========================================
-# ⚡ 2. PASSPORT PHOTO MAKER (300 DPI)
-# ==========================================
 @app.route('/passport-photo-maker')
 def passport_photo_page():
     return render_template('passport-photo-maker.html')
 
-@app.route('/passport-photo-3.5x4.5-cm')
-@app.route('/2x2-inch-visa-photo-maker')
-@app.route('/passport-photo-4x6-sheet')
-def passport_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'passport-photo-3.5x4.5-cm': {
-            'size_preset': '3.5x4.5',
-            'sheet_type': 'single',
-            'title': 'Passport Photo 3.5 x 4.5 cm Maker Online Free - SSC, UPSC 300 DPI | SmartPicTools',
-            'desc': 'Create official 3.5 x 4.5 cm passport size photos online for SSC, UPSC, and Indian exam forms. 300 DPI Ultra HD, 100% private in-browser.',
-            'h1': 'Passport Photo 3.5 × 4.5 cm Maker',
-            'canonical': 'https://smartpictools.in/passport-photo-3.5x4.5-cm'
-        },
-        '2x2-inch-visa-photo-maker': {
-            'size_preset': '2x2',
-            'sheet_type': 'single',
-            'title': '2x2 Inch Visa Photo Maker Online Free - US, Schengen & OCI (51x51mm) | SmartPicTools',
-            'desc': 'Free online 2x2 inch (51x51 mm) photo creator for US Visa, Schengen, OCI, and international passports in 300 DPI studio quality.',
-            'h1': '2 × 2 Inch Visa Photo Maker',
-            'canonical': 'https://smartpictools.in/2x2-inch-visa-photo-maker'
-        },
-        'passport-photo-4x6-sheet': {
-            'size_preset': '3.5x4.5',
-            'sheet_type': '4x6',
-            'title': 'Create Passport Size Photo 4x6 Printable Sheet Online Free | SmartPicTools',
-            'desc': 'Generate printable 4x6 inch passport photo sheets with zero-gap single-cut borders. Print 8+ photos in 300 DPI studio quality for under ₹10.',
-            'h1': 'Passport Photo 4×6 Sheet Maker',
-            'canonical': 'https://smartpictools.in/passport-photo-4x6-sheet'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('passport-photo-maker.html', meta=meta)
-
-# ==========================================
-# ⚡ 3. PHOTO & SIGNATURE JOINER
-# ==========================================
 @app.route('/photo-signature-joiner')
 def photo_signature_joiner_page():
     return render_template('photo-signature-joiner.html')
 
-@app.route('/ssc-photo-signature-joiner')
-@app.route('/up-police-photo-signature-joiner')
-def photo_sig_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'ssc-photo-signature-joiner': {
-            'preset': 'ssc',
-            'title': 'SSC Photo and Signature Joiner Online Free - 350x450 px Under 50KB | SmartPicTools',
-            'desc': 'Combine photo and signature for SSC CGL, CHSL, MTS, and GD forms. Official 350x450 px with 80/20 ratio and auto 50KB compression.',
-            'h1': 'SSC Photo & Signature Joiner (350 × 450 px)',
-            'canonical': 'https://smartpictools.in/ssc-photo-signature-joiner'
-        },
-        'up-police-photo-signature-joiner': {
-            'preset': 'police',
-            'title': 'UP Police Photo and Signature Joiner Online Free - 350x500 px Under 50KB | SmartPicTools',
-            'desc': 'Join passport photo and signature for UP Police Constable and SI recruitment. Official 350x500 px under 50KB in 300 DPI clarity.',
-            'h1': 'UP Police Photo & Signature Joiner (350 × 500 px)',
-            'canonical': 'https://smartpictools.in/up-police-photo-signature-joiner'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('photo-signature-joiner.html', meta=meta)
-
-# ==========================================
-# ⚡ 4. ADD NAME & DATE ON PHOTO (DOP)
-# ==========================================
 @app.route('/add-name-date-on-photo')
 def add_name_date_route():
     return render_template('add-name-date-on-photo.html')
 
-@app.route('/ssc-photo-name-and-date-maker')
-@app.route('/up-police-photo-name-date-maker')
-def name_date_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'ssc-photo-name-and-date-maker': {
-            'title': 'SSC Photo Name and Date Maker Online Free - CGL, CHSL, GD DOP | SmartPicTools',
-            'desc': 'Free online tool to add candidate name and Date of Photo (DOP) on passport photo for SSC CGL, CHSL, MTS, and GD in 300 DPI Ultra HD.',
-            'h1': 'SSC Photo Name & Date Maker (DOP)',
-            'placeholder_date': 'e.g. DOP: 01-11-2026',
-            'canonical': 'https://smartpictools.in/ssc-photo-name-and-date-maker'
-        },
-        'up-police-photo-name-date-maker': {
-            'title': 'UP Police Photo Name and Date Maker Online Free - 300 DPI HD | SmartPicTools',
-            'desc': 'Generate candidate passport photo with legal name and capture date for UP Police Constable and SI recruitment forms. 100% private in-browser.',
-            'h1': 'UP Police Photo Name & Date Maker',
-            'placeholder_date': 'e.g. DOP: 01-11-2026',
-            'canonical': 'https://smartpictools.in/up-police-photo-name-date-maker'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('add-name-date-on-photo.html', meta=meta)
-
-# ==========================================
-# ⚡ 5. CROP IMAGE ASPECT RATIOS
-# ==========================================
 @app.route('/crop-image')
 def crop_route():
     return render_template('crop-image.html')
 
-@app.route('/crop-image-1-1')
-@app.route('/crop-image-16-9')
-@app.route('/crop-image-9-16')
-def crop_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'crop-image-1-1': {
-            'ratio': 1.0,
-            'preset_key': '1',
-            'title': 'Crop Image 1:1 Square Online Free - Professional Aspect Ratio | SmartPicTools',
-            'desc': 'Crop photos into perfect 1:1 square aspect ratio online for free. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Crop Image 1:1 (Square)',
-            'canonical': 'https://smartpictools.in/crop-image-1-1'
-        },
-        'crop-image-16-9': {
-            'ratio': 16 / 9,
-            'preset_key': '16/9',
-            'title': 'Crop Image 16:9 Horizontal Online Free - Landscape Ratio | SmartPicTools',
-            'desc': 'Crop photos into standard 16:9 horizontal landscape aspect ratio online for free. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Crop Image 16:9 (Horizontal)',
-            'canonical': 'https://smartpictools.in/crop-image-16-9'
-        },
-        'crop-image-9-16': {
-            'ratio': 9 / 16,
-            'preset_key': '9/16',
-            'title': 'Crop Image 9:16 Vertical Online Free - Fullscreen Aspect Ratio | SmartPicTools',
-            'desc': 'Crop photos into 9:16 vertical fullscreen aspect ratio online for free. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Crop Image 9:16 (Vertical)',
-            'canonical': 'https://smartpictools.in/crop-image-9-16'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('crop-image.html', meta=meta)
-
-# ==========================================
-# ⚡ 6. RESIZE IMAGE DIMENSIONS
-# ==========================================
 @app.route('/resize-image')
 def resize_route():
     return render_template('resize-image.html')
 
-@app.route('/resize-image-200x230')
-@app.route('/resize-image-140x60')
-@app.route('/resize-image-1000x1000')
-def resize_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'resize-image-200x230': {
-            'w': 200,
-            'h': 230,
-            'title': 'Resize Image to 200x230 Pixels Online Free - IBPS & Banking | SmartPicTools',
-            'desc': 'Resize photo to exact 200 x 230 pixels online for free. Official dimensions for IBPS, SBI PO, and Clerk application forms. 100% private in-browser.',
-            'h1': 'Resize Image to 200 × 230 Pixels',
-            'canonical': 'https://smartpictools.in/resize-image-200x230'
-        },
-        'resize-image-140x60': {
-            'w': 140,
-            'h': 60,
-            'title': 'Resize Signature to 140x60 Pixels Online Free - Banking Form | SmartPicTools',
-            'desc': 'Resize signature image to exact 140 x 60 pixels online for free. Official specification for IBPS, Banking, and SSC exam forms without blur.',
-            'h1': 'Resize Signature to 140 × 60 Pixels',
-            'canonical': 'https://smartpictools.in/resize-image-140x60'
-        },
-        'resize-image-1000x1000': {
-            'w': 1000,
-            'h': 1000,
-            'title': 'Resize Image to 1000x1000 Pixels Online Free - Square Catalog | SmartPicTools',
-            'desc': 'Resize product images to exact 1000 x 1000 pixels square format online for free. Perfect for e-commerce and online product catalogs.',
-            'h1': 'Resize Image to 1000 × 1000 Pixels',
-            'canonical': 'https://smartpictools.in/resize-image-1000x1000'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('resize-image.html', meta=meta)
-
-# ==========================================
-# ⚡ 7. ALL-IN-ONE IMAGE CONVERTER (10 FORMATS)
-# ==========================================
 @app.route('/convert-image')
 def convert_route():
     return render_template('convert-image.html')
 
-# ==========================================
-# ⚡ 8. IMAGE TO PDF MAKER
-# ==========================================
 @app.route('/image-to-pdf')
 def image_to_pdf_alias():
     return render_template('image-to-pdf.html')
 
-@app.route('/photo-to-pdf-maker')
-@app.route('/jpg-to-pdf-a4')
-def image_to_pdf_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'photo-to-pdf-maker': {
-            'fit_mode': 'fit',
-            'title': 'Photo to PDF Maker Online Free - 0% White Borders | SmartPicTools',
-            'desc': 'Convert and merge multiple photos into single PDF online for free with edge-to-edge full fit and zero white margins. 100% private in-browser.',
-            'h1': 'Photo to PDF Maker (Edge-to-Edge)',
-            'canonical': 'https://smartpictools.in/photo-to-pdf-maker'
-        },
-        'jpg-to-pdf-a4': {
-            'fit_mode': 'a4',
-            'title': 'Convert JPG to PDF A4 Online Free - Standard Document Size | SmartPicTools',
-            'desc': 'Convert JPG, PNG, and images to standard A4 PDF document online for free. Official size for college assignments, office, and official submissions.',
-            'h1': 'Convert JPG to PDF (A4 Document Size)',
-            'canonical': 'https://smartpictools.in/jpg-to-pdf-a4'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('image-to-pdf.html', meta=meta)
-
-# ==========================================
-# ⚡ 9. CROP PDF & SHIPPING LABELS
-# ==========================================
 @app.route('/crop-pdf')
 def crop_pdf_page():
     return render_template('crop-pdf.html')
 
-@app.route('/crop-pdf-to-4x6')
-@app.route('/trim-pdf-margins')
-@app.route('/crop-pdf-top-half')
-def crop_pdf_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'crop-pdf-to-4x6': {
-            'preset': 'standard-label',
-            'title': 'Crop PDF to 4x6 Online Free - Thermal Shipping Label Cropper | SmartPicTools',
-            'desc': 'Crop A4 PDF shipping labels to 4x6 inch thermal printer format online for free. Preserves 100% sharp barcodes and searchable text.',
-            'h1': 'Crop PDF to 4×6 (Shipping Label)',
-            'canonical': 'https://smartpictools.in/crop-pdf-to-4x6'
-        },
-        'trim-pdf-margins': {
-            'preset': 'trim',
-            'title': 'Trim PDF Margins Online Free - Remove White Borders | SmartPicTools',
-            'desc': 'Trim unwanted white margins from multi-page PDFs, books, and documents online for free. Preserves 100% searchable text (Ctrl+F works).',
-            'h1': 'Trim PDF Margins (Remove White Space)',
-            'canonical': 'https://smartpictools.in/trim-pdf-margins'
-        },
-        'crop-pdf-top-half': {
-            'preset': 'top-half',
-            'title': 'Crop PDF Top Half Online Free - A4 Half Sheet Cutter | SmartPicTools',
-            'desc': 'Crop the top half of A4 PDF documents and shipping manifests online for free. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Crop PDF Top Half (A4 Half Sheet)',
-            'canonical': 'https://smartpictools.in/crop-pdf-top-half'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('crop-pdf.html', meta=meta)
-
-# ==========================================
-# ⚡ 10. SPLIT & EXTRACT PDF PAGES
-# ==========================================
 @app.route('/split-pdf')
 def split_pdf_page():
     return render_template('split-pdf.html')
 
-@app.route('/extract-pages-from-pdf')
-@app.route('/separate-pdf-pages')
-def split_pdf_spokes_route():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'extract-pages-from-pdf': {
-            'mode': 'extract',
-            'title': 'Extract Pages from PDF Online Free - Save Selected Pages | SmartPicTools',
-            'desc': 'Extract specific pages or page ranges from PDF document online for free. 100% preserves searchable text (Ctrl+F) and vector quality.',
-            'h1': 'Extract Pages from PDF Online Free',
-            'canonical': 'https://smartpictools.in/extract-pages-from-pdf'
-        },
-        'separate-pdf-pages': {
-            'mode': 'all-separate',
-            'title': 'Separate PDF Pages Online Free - Split into Single Files | SmartPicTools',
-            'desc': 'Split multi-page PDF into individual 1-page PDF files bundled in a clean ZIP archive. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Separate PDF Pages (Split All into Single Files)',
-            'canonical': 'https://smartpictools.in/separate-pdf-pages'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('split-pdf.html', meta=meta)
-
-# ==========================================
-# ⚡ 11. PROTECT & UNLOCK PDF (AES-256)
-# ==========================================
 @app.route('/pdf-password')
-@app.route('/protect-pdf')
-@app.route('/unlock-pdf')
 def pdf_password_page():
-    endpoint = request.path.strip('/')
-    spokes = {
-        'protect-pdf': {
-            'mode': 'lock',
-            'title': 'Protect PDF with Password Online Free - AES-256 Encryption | SmartPicTools',
-            'desc': 'Secure your confidential PDF documents with military-grade AES-256 password encryption online for free. 100% private with zero data exposure.',
-            'h1': 'Protect PDF with Password Online',
-            'canonical': 'https://smartpictools.in/protect-pdf'
-        },
-        'unlock-pdf': {
-            'mode': 'unlock',
-            'title': 'Unlock PDF Online Free - Remove Password Permanently | SmartPicTools',
-            'desc': 'Permanently remove passwords from bank statements, salary slips, and encrypted PDFs in 0.05s. 100% private in-browser tool with zero server uploads.',
-            'h1': 'Unlock PDF Online (Remove Password)',
-            'canonical': 'https://smartpictools.in/unlock-pdf'
-        }
-    }
-    meta = spokes.get(endpoint)
-    return render_template('pdf-password.html', meta=meta)
+    return render_template('pdf-password.html')
 
-# ==========================================
-# ⚡ 12. QR CODE & BARCODE GENERATOR
-# ==========================================
 @app.route('/qr-code-generator')
 def qr_route():
     return render_template('qr-code-generator.html')
 
-# ==========================================
-# ⚡ 13. ADD WATERMARK TO PHOTO
-# ==========================================
 @app.route('/add-watermark')
 def watermark_route():
     return render_template('add-watermark.html')
 
-# ==========================================
-# ⚡ 14. ROTATE & FLIP IMAGE
-# ==========================================
 @app.route('/rotate-image')
 def rotate_route():
     return render_template('rotate-image.html')
 
-# ==========================================
-# ⚡ 15. FAVICON (.ICO / .PNG) CONVERTER
-# ==========================================
 @app.route('/favicon-converter')
 def favicon_converter_page():
     return render_template('favicon-converter.html')
 
 # ==========================================
-# ⚡ 301 PERMANENT REDIRECTS (PREVENTS 404s FOR OLD SPOKES)
+# ⚡ ULTRA-SAFE 301 REDIRECTS (SPOKES TO MASTER TOOLS)
+# ==========================================
+@app.route('/compress-image-to-<int:target_kb>kb')
+def redirect_compress_spokes(target_kb):
+    return redirect('/compress-image', code=301)
+
+@app.route('/passport-photo-3.5x4.5-cm')
+@app.route('/2x2-inch-visa-photo-maker')
+@app.route('/passport-photo-4x6-sheet')
+def redirect_passport_spokes():
+    return redirect('/passport-photo-maker', code=301)
+
+@app.route('/ssc-photo-signature-joiner')
+@app.route('/up-police-photo-signature-joiner')
+def redirect_photo_sig_spokes():
+    return redirect('/photo-signature-joiner', code=301)
+
+@app.route('/ssc-photo-name-and-date-maker')
+@app.route('/up-police-photo-name-date-maker')
+def redirect_name_date_spokes():
+    return redirect('/add-name-date-on-photo', code=301)
+
+@app.route('/crop-image-1-1')
+@app.route('/crop-image-16-9')
+@app.route('/crop-image-9-16')
+def redirect_crop_spokes():
+    return redirect('/crop-image', code=301)
+
+@app.route('/resize-image-200x230')
+@app.route('/resize-image-140x60')
+@app.route('/resize-image-1000x1000')
+def redirect_resize_spokes():
+    return redirect('/resize-image', code=301)
+
+@app.route('/photo-to-pdf-maker')
+@app.route('/jpg-to-pdf-a4')
+def redirect_image_to_pdf_spokes():
+    return redirect('/image-to-pdf', code=301)
+
+@app.route('/crop-pdf-to-4x6')
+@app.route('/trim-pdf-margins')
+@app.route('/crop-pdf-top-half')
+def redirect_crop_pdf_spokes():
+    return redirect('/crop-pdf', code=301)
+
+@app.route('/extract-pages-from-pdf')
+@app.route('/separate-pdf-pages')
+def redirect_split_pdf_spokes():
+    return redirect('/split-pdf', code=301)
+
+@app.route('/protect-pdf')
+@app.route('/unlock-pdf')
+def redirect_pdf_password_spokes():
+    return redirect('/pdf-password', code=301)
+
+# ==========================================
+# ⚡ 301 PERMANENT REDIRECTS (LEGACY HUBS & CONVERTERS)
 # ==========================================
 @app.route('/convert-from-<path:subpath>')
 @app.route('/<src>-to-<tgt>')
@@ -703,7 +459,7 @@ def serve_favicon_svg():
     return Response(FAVICON_SVG_DATA, mimetype='image/svg+xml')
 
 # ==========================================
-# ⚡ 100% PURE CLEAN SITEMAP & ROBOTS (SEARCH CONSOLE READY)
+# ⚡ ULTRA-SAFE 21 PURE SITEMAP & ROBOTS
 # ==========================================
 @app.route('/sitemap.xml')
 def sitemap():
@@ -711,42 +467,16 @@ def sitemap():
     urls = [
         ('https://smartpictools.in/', '1.0'),
         ('https://smartpictools.in/compress-image', '0.9'),
-        ('https://smartpictools.in/compress-image-to-20kb', '0.9'),
-        ('https://smartpictools.in/compress-image-to-50kb', '0.9'),
-        ('https://smartpictools.in/compress-image-to-100kb', '0.9'),
-        ('https://smartpictools.in/compress-image-to-200kb', '0.9'),
         ('https://smartpictools.in/passport-photo-maker', '0.9'),
-        ('https://smartpictools.in/passport-photo-3.5x4.5-cm', '0.9'),
-        ('https://smartpictools.in/2x2-inch-visa-photo-maker', '0.9'),
-        ('https://smartpictools.in/passport-photo-4x6-sheet', '0.9'),
         ('https://smartpictools.in/photo-signature-joiner', '0.9'),
-        ('https://smartpictools.in/ssc-photo-signature-joiner', '0.9'),
-        ('https://smartpictools.in/up-police-photo-signature-joiner', '0.9'),
         ('https://smartpictools.in/add-name-date-on-photo', '0.9'),
-        ('https://smartpictools.in/ssc-photo-name-and-date-maker', '0.9'),
-        ('https://smartpictools.in/up-police-photo-name-date-maker', '0.9'),
         ('https://smartpictools.in/crop-image', '0.9'),
-        ('https://smartpictools.in/crop-image-1-1', '0.9'),
-        ('https://smartpictools.in/crop-image-16-9', '0.9'),
-        ('https://smartpictools.in/crop-image-9-16', '0.9'),
         ('https://smartpictools.in/resize-image', '0.9'),
-        ('https://smartpictools.in/resize-image-200x230', '0.9'),
-        ('https://smartpictools.in/resize-image-140x60', '0.9'),
-        ('https://smartpictools.in/resize-image-1000x1000', '0.9'),
         ('https://smartpictools.in/convert-image', '0.9'),
         ('https://smartpictools.in/image-to-pdf', '0.9'),
-        ('https://smartpictools.in/photo-to-pdf-maker', '0.9'),
-        ('https://smartpictools.in/jpg-to-pdf-a4', '0.9'),
         ('https://smartpictools.in/crop-pdf', '0.9'),
-        ('https://smartpictools.in/crop-pdf-to-4x6', '0.9'),
-        ('https://smartpictools.in/trim-pdf-margins', '0.9'),
-        ('https://smartpictools.in/crop-pdf-top-half', '0.9'),
         ('https://smartpictools.in/split-pdf', '0.9'),
-        ('https://smartpictools.in/extract-pages-from-pdf', '0.9'),
-        ('https://smartpictools.in/separate-pdf-pages', '0.9'),
         ('https://smartpictools.in/pdf-password', '0.9'),
-        ('https://smartpictools.in/protect-pdf', '0.9'),
-        ('https://smartpictools.in/unlock-pdf', '0.9'),
         ('https://smartpictools.in/qr-code-generator', '0.9'),
         ('https://smartpictools.in/add-watermark', '0.9'),
         ('https://smartpictools.in/rotate-image', '0.9'),
